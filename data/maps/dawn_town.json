@@ -1,0 +1,425 @@
+{
+  "id": "dawn_town",
+  "name": "晨曦镇",
+  "bgm": "overworld",
+  "floor": [
+    0.32,
+    0.68,
+    0.34
+  ],
+  "path": [
+    0.78,
+    0.68,
+    0.45
+  ],
+  "tiles": [
+    "##########################################",
+    "#........................................#",
+    "#...................>....................#",
+    "#...................>....................#",
+    "#........................................#",
+    "#........................................#",
+    "#...........==...........................#",
+    "#...........==...........................#",
+    "#...........==...........................#",
+    "#...........==...........................#",
+    "#...........==..==========...............#",
+    "#...........==..==========...............#",
+    "#...........==..==========.........GGGGG.#",
+    "#...........==..==========.........GGGGG.#",
+    "#...===============================GGGG>.#",
+    ">=..===============================GGGGG.#",
+    ">=..........==..==========.........GGGGG.#",
+    ">=..........==.....................GGGGG.#",
+    "#...........==...........................#",
+    "#...........==...........................#",
+    "#...........==...........................#",
+    "#...........==...........................#",
+    "#...........==...........................#",
+    "#........................................#",
+    "#........................................#",
+    "#........................................#",
+    "#........................................#",
+    "#...................>....................#",
+    "#..................====..................#",
+    "###################>>>>###################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    20,
+    16
+  ],
+  "encounter_rate": 0.14,
+  "encounters": {
+    "G": [
+      {
+        "species": "caterpie",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 30
+      },
+      {
+        "species": "oddish",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 20
+      },
+      {
+        "species": "pidgey",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 22
+      },
+      {
+        "species": "seel",
+        "min_lv": 4,
+        "max_lv": 7,
+        "weight": 15
+      },
+      {
+        "species": "growlithe",
+        "min_lv": 5,
+        "max_lv": 8,
+        "weight": 10
+      },
+      {
+        "species": "gastly",
+        "min_lv": 5,
+        "max_lv": 8,
+        "weight": 5
+      },
+      {
+        "species": "sentret",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 12
+      },
+      {
+        "species": "zigzagoon",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 12
+      },
+      {
+        "species": "fletchling",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 8
+      },
+      {
+        "species": "weedle",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 20
+      },
+      {
+        "species": "rattata",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 20
+      },
+      {
+        "species": "bellsprout",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 12
+      },
+      {
+        "species": "wurmple",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 10
+      },
+      {
+        "species": "lotad",
+        "min_lv": 4,
+        "max_lv": 7,
+        "weight": 8
+      },
+      {
+        "species": "seedot",
+        "min_lv": 4,
+        "max_lv": 7,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 20,
+      "y": 2,
+      "to": "emerald_forest",
+      "tx": 18,
+      "ty": 31,
+      "label": "↑翠绿森林"
+    },
+    {
+      "x": 20,
+      "y": 28,
+      "to": "warm_beach",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓暖沙海滩"
+    },
+    {
+      "x": 39,
+      "y": 14,
+      "to": "stone_route",
+      "tx": 2,
+      "ty": 9,
+      "label": "→岩途"
+    },
+    {
+      "x": 1,
+      "y": 16,
+      "to": "mist_grove",
+      "tx": 32,
+      "ty": 13,
+      "label": "←迷雾林间"
+    },
+    {
+      "x": 20,
+      "y": 28,
+      "to": "trainer_house",
+      "tx": 16,
+      "ty": 2,
+      "label": "↓训练家之家"
+    },
+    {
+      "x": 21,
+      "y": 28,
+      "to": "trainer_house",
+      "tx": 16,
+      "ty": 2,
+      "label": "↓训练家之家"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "prof",
+      "x": 18,
+      "y": 12,
+      "name": "博士·青木",
+      "sprite": "char_prof.png",
+      "kind": "starter_prof"
+    },
+    {
+      "id": "healer",
+      "x": 9,
+      "y": 10,
+      "name": "看护员",
+      "sprite": "char_healer.png",
+      "kind": "healer"
+    },
+    {
+      "id": "seller",
+      "x": 22,
+      "y": 17,
+      "name": "旅行商人",
+      "sprite": "char_seller.png",
+      "kind": "seller"
+    },
+    {
+      "id": "pc",
+      "x": 12,
+      "y": 11,
+      "name": "灵兽中心终端",
+      "sprite": "char_young_girl.png",
+      "kind": "pc",
+      "lines": [
+        "欢迎使用灵兽仓库。",
+        "可在菜单里管理队伍与仓库。"
+      ]
+    },
+    {
+      "id": "hint",
+      "x": 16,
+      "y": 18,
+      "name": "路人",
+      "sprite": "char_girl.png",
+      "kind": "talk",
+      "lines": [
+        "东边岩途通往湖畔镇。",
+        "菜单可打开仓库与世界地图。",
+        "N 键也可打开世界地图。"
+      ]
+    },
+    {
+      "id": "west_hint",
+      "x": 4,
+      "y": 16,
+      "name": "旅人",
+      "sprite": "char_girl.png",
+      "kind": "talk",
+      "lines": [
+        "西边迷雾林间刚开了小路。",
+        "南边海滩再往里是珊瑚湾。",
+        "N飞已访问地，B管理仓库。"
+      ]
+    },
+    {
+      "id": "dt_quest",
+      "x": 26,
+      "y": 16,
+      "name": "图鉴收集者",
+      "sprite": "char_girl.png",
+      "kind": "talk",
+      "lines": [
+        "帮我填满图鉴吧！",
+        "各地分布可以按 V 键查看。",
+        "世界地图 N 键，小地图 M 键。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "gym1",
+      "x": 32,
+      "y": 12,
+      "name": "岩火馆主·赤岩",
+      "sprite": "gym_leader.png",
+      "kind": "gym",
+      "lines_before": [
+        "我是晨曦镇岩火馆主赤岩！",
+        "用热血与岩石粉碎你的挑战！"
+      ],
+      "lines_after": [
+        "不错……岩火徽章归你了！",
+        "下个馆在湖憩镇，去见水心馆主吧。"
+      ],
+      "party": [
+        {
+          "species": "geodude",
+          "level": 12
+        },
+        {
+          "species": "growlithe",
+          "level": 13
+        },
+        {
+          "species": "slugma",
+          "level": 14
+        },
+        {
+          "species": "onix",
+          "level": 15
+        }
+      ],
+      "flag": "beat_gym",
+      "badge": "岩火徽章",
+      "money": 1200
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_hospital.png",
+      "x": 10,
+      "y": 9,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_house_large.png",
+      "x": 32,
+      "y": 10,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_house_small.png",
+      "x": 22,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_arean_fire.png",
+      "x": 32,
+      "y": 13,
+      "s": 0.22
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 7,
+      "y": 20,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 20,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree_bushy.png",
+      "x": 38,
+      "y": 22,
+      "s": 0.266
+    },
+    {
+      "tex": "obj_house_small_alt.png",
+      "x": 26,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree_small.png",
+      "x": 14,
+      "y": 22,
+      "s": 0.252
+    },
+    {
+      "tex": "obj_teal_tree_small.png",
+      "x": 34,
+      "y": 18,
+      "s": 0.252
+    },
+    {
+      "tex": "obj_gate_pillar.png",
+      "x": 18,
+      "y": 2,
+      "s": 0.315
+    },
+    {
+      "tex": "obj_gate_pillar.png",
+      "x": 21,
+      "y": 3,
+      "s": 0.315
+    }
+  ],
+  "spots": [
+    {
+      "id": "dawn_town_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_dawn_town_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "dawn_town_item2",
+      "x": 34,
+      "y": 22,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_dawn_town_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

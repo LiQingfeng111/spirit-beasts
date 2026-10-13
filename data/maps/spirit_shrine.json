@@ -1,0 +1,405 @@
+{
+  "name": "圣灵祠",
+  "bgm": "overworld",
+  "floor": [
+    0.45,
+    0.5,
+    0.62
+  ],
+  "path": [
+    0.7,
+    0.72,
+    0.8
+  ],
+  "tiles": [
+    "###############>>>>###############",
+    "#..............====..............#",
+    "#................=...............#",
+    "#................=...............#",
+    "#...GGGGGGGGG....=..GGGGGGGGGG...#",
+    "#...GGGGGGGGG....=..GGGGGGGGGG...#",
+    "#...GGGGGGGGG....=..GGGGGGGGGG...#",
+    "#...GGGGGGGGG....=..GGGGGGGGGG...#",
+    "#...GGGGGGGGG....=..GGGGGGGGGG...#",
+    "#...GGGGGGGGG....=..GGGGGGGGGG...#",
+    "#................=..GGGGGGGGGG..=>",
+    "#................=..............=>",
+    "#.===============================>",
+    "#....GGGGGGGGGG..=GGGGGGGGGGGG..=>",
+    "#....GGGGGGGGGG..=GGGGGGGGGGGG...#",
+    "#....GGGGGGGGGG..=GGGGGGGGGGGG...#",
+    "#....GGGGGGGGGG..=GGGGGGGGGGGG...#",
+    "#....GGGGGGGGGG..=GGGGGGGGGGGG...#",
+    "#....GGGGGGGGGG..=GGGGGGGGGGGG...#",
+    "#....GGGGGGGGGG..=GGGGGGGGGGGG...#",
+    "#....GGGGGGGGGG..=GGGGGGGGGGGG...#",
+    "#................=...............#",
+    "#................=====...........#",
+    "#################>>>>>############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    17,
+    12
+  ],
+  "encounter_rate": 0.12,
+  "encounters": {
+    "G": [
+      {
+        "species": "ralts",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 16
+      },
+      {
+        "species": "abra",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "munna",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "spoink",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "chingling",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "clefairy",
+        "min_lv": 10,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "togepi",
+        "min_lv": 8,
+        "max_lv": 12,
+        "weight": 8
+      },
+      {
+        "species": "gardevoir",
+        "min_lv": 18,
+        "max_lv": 22,
+        "weight": 2
+      },
+      {
+        "species": "kadabra",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "drowzee",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "hypno",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "exeggcute",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 8
+      },
+      {
+        "species": "mr_mime",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "natu",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "xatu",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 3
+      },
+      {
+        "species": "espeon",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "kirlia",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "meditite",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "lunatone",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 16,
+      "y": 0,
+      "to": "dark_woods",
+      "tx": 18,
+      "ty": 25,
+      "label": "↑暗影林"
+    },
+    {
+      "x": 17,
+      "y": 0,
+      "to": "dark_woods",
+      "tx": 18,
+      "ty": 25,
+      "label": "↑暗影林"
+    },
+    {
+      "x": 33,
+      "y": 11,
+      "to": "fairy_glade",
+      "tx": 2,
+      "ty": 12,
+      "label": "→妖精林"
+    },
+    {
+      "x": 33,
+      "y": 12,
+      "to": "fairy_glade",
+      "tx": 2,
+      "ty": 12,
+      "label": "→妖精林"
+    },
+    {
+      "x": 18,
+      "y": 23,
+      "to": "moonlight_ridge",
+      "tx": 19,
+      "ty": 2,
+      "label": "↓月光岭"
+    },
+    {
+      "x": 20,
+      "y": 23,
+      "to": "mirror_cave",
+      "tx": 18,
+      "ty": 2,
+      "label": "↓镜面洞窟"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ss_priest",
+      "x": 14,
+      "y": 11,
+      "name": "祠官",
+      "sprite": "char_prof.png",
+      "kind": "healer",
+      "lines": [
+        "愿光与你同在。",
+        "东边妖精林很美。",
+        "在此可疗伤。"
+      ]
+    },
+    {
+      "id": "ss_monk",
+      "x": 20,
+      "y": 12,
+      "name": "修行者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "超能力在静默中觉醒。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ss_t1",
+      "x": 24,
+      "y": 8,
+      "name": "念力少年",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是念力少年！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "ralts",
+          "level": 14
+        },
+        {
+          "species": "kirlia",
+          "level": 16
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 850
+    },
+    {
+      "id": "ss_gym",
+      "x": 26,
+      "y": 14,
+      "name": "心灵馆主·澄",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "gym",
+      "lines_before": [
+        "读懂对手的心，才能胜利。"
+      ],
+      "lines_after": [
+        "心灵徽章，收下。"
+      ],
+      "party": [
+        {
+          "species": "alakazam",
+          "level": 24
+        },
+        {
+          "species": "gardevoir",
+          "level": 25
+        },
+        {
+          "species": "metagross",
+          "level": 26
+        }
+      ],
+      "flag": "beat_gym10",
+      "badge": "心灵徽章",
+      "money": 2100
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 5,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 10,
+      "y": 7,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 22,
+      "y": 5,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 27,
+      "y": 8,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 7,
+      "y": 15,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 21,
+      "y": 16,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 18,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 15,
+      "y": 10,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 16,
+      "y": 12,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 17,
+      "y": 11,
+      "s": 0.2,
+      "block": false
+    }
+  ],
+  "id": "spirit_shrine",
+  "spots": [
+    {
+      "id": "spirit_shrine_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_spirit_shrine_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "spirit_shrine_item2",
+      "x": 26,
+      "y": 16,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_spirit_shrine_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

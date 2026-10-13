@@ -1,0 +1,388 @@
+{
+  "name": "雪镇",
+  "bgm": "overworld",
+  "floor": [
+    0.75,
+    0.82,
+    0.9
+  ],
+  "path": [
+    0.85,
+    0.88,
+    0.92
+  ],
+  "tiles": [
+    "####################################",
+    "#..................................#",
+    "#.................=................#",
+    "#.................=................#",
+    "#...GGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#...GGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#...GGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#...GGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#...GGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#...GGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#...GGGGGGGGG.....=...GGGGGGGGGGG..#",
+    ">=................=...GGGGGGGGGGG..#",
+    ">=................=................#",
+    ">=================================.#",
+    ">=...GGGGGGGGGGG..=.GGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGG..=.GGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGG..=.GGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGG..=.GGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGG..=.GGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGG..=.GGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGG..=.GGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGG..=.GGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGG..=.GGGGGGGGGGGGG..#",
+    "#.................>................#",
+    "#...............====...............#",
+    "################>>>>################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    13
+  ],
+  "encounter_rate": 0.12,
+  "encounters": {
+    "G": [
+      {
+        "species": "swinub",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 20
+      },
+      {
+        "species": "snorunt",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 18
+      },
+      {
+        "species": "sneasel",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 12
+      },
+      {
+        "species": "spheal",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 14
+      },
+      {
+        "species": "cubchoo",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 12
+      },
+      {
+        "species": "snover",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 12
+      },
+      {
+        "species": "jynx",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 6
+      },
+      {
+        "species": "seel",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "dewgong",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "piloswine",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 5
+      },
+      {
+        "species": "glalie",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      },
+      {
+        "species": "sealeo",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "abomasnow",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      },
+      {
+        "species": "beartic",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      },
+      {
+        "species": "vanillite",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 10
+      },
+      {
+        "species": "cryogonal",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 3
+      },
+      {
+        "species": "bergmite",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 17,
+      "y": 25,
+      "to": "frost_peak",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓霜雪峰"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "frost_peak",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓霜雪峰"
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "to": "crystal_falls",
+      "tx": 34,
+      "ty": 12,
+      "label": "←晶辉瀑"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "crystal_falls",
+      "tx": 34,
+      "ty": 12,
+      "label": "←晶辉瀑"
+    },
+    {
+      "x": 18,
+      "y": 23,
+      "to": "icebound_port",
+      "tx": 19,
+      "ty": 2,
+      "label": "↓冰封港"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "st_mayor",
+      "x": 14,
+      "y": 12,
+      "name": "雪镇镇长",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "欢迎来到雪镇。",
+        "南边连着霜雪峰。"
+      ]
+    },
+    {
+      "id": "st_healer",
+      "x": 10,
+      "y": 11,
+      "name": "暖炉看护",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "先暖暖身子吧。"
+      ]
+    },
+    {
+      "id": "st_shop",
+      "x": 22,
+      "y": 13,
+      "name": "冬装商人",
+      "sprite": "char_seller.png",
+      "kind": "seller",
+      "lines": [
+        "热可可卖完了。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "st_t1",
+      "x": 26,
+      "y": 9,
+      "name": "滑雪少年",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是滑雪少年！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "swinub",
+          "level": 16
+        },
+        {
+          "species": "piloswine",
+          "level": 18
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 950
+    },
+    {
+      "id": "st_gym",
+      "x": 28,
+      "y": 16,
+      "name": "冰馆主·霜华",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "gym",
+      "lines_before": [
+        "冻结一切阻碍！"
+      ],
+      "lines_after": [
+        "冰霜徽章，送给你。"
+      ],
+      "party": [
+        {
+          "species": "glalie",
+          "level": 24
+        },
+        {
+          "species": "weavile",
+          "level": 25
+        },
+        {
+          "species": "walrein",
+          "level": 26
+        }
+      ],
+      "flag": "beat_gym12",
+      "badge": "冰霜徽章",
+      "money": 2000
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 5,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 10,
+      "y": 7,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 24,
+      "y": 5,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 30,
+      "y": 8,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 7,
+      "y": 16,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 14,
+      "y": 18,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 26,
+      "y": 17,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 31,
+      "y": 20,
+      "s": 0.24
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 16,
+      "y": 10,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 18,
+      "y": 12,
+      "s": 0.26
+    }
+  ],
+  "id": "snow_town",
+  "spots": [
+    {
+      "id": "snow_town_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_snow_town_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "snow_town_item2",
+      "x": 28,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_snow_town_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "name": "冰封港",
+  "bgm": "overworld",
+  "floor": [
+    0.65,
+    0.75,
+    0.85
+  ],
+  "path": [
+    0.7,
+    0.75,
+    0.8
+  ],
+  "tiles": [
+    "#################>>>>#################",
+    "#................====................#",
+    "#..................=.................#",
+    "#..GGGGGGGGGG......=....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.WWWWWWWWW.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.WWWWWWWWW.GGGGGGGGGGG..#",
+    "#.............WWWWWWWWW..............#",
+    "#.............WWWWWWWWW..............#",
+    "#.============WWWWWWWWW=============.#",
+    "#.............WWWWWWWWW..............#",
+    "#...GGGGGGGGGGWWWWWWWWWGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..................=.................#",
+    "#................====................#",
+    "#################>>>>#################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    10,
+    13
+  ],
+  "encounter_rate": 0.15,
+  "encounters": {
+    "G": [
+      {
+        "species": "seel",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "dewgong",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "swinub",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 16
+      },
+      {
+        "species": "piloswine",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 5
+      },
+      {
+        "species": "snorunt",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "glalie",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      },
+      {
+        "species": "spheal",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "sealeo",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "snover",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "abomasnow",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      },
+      {
+        "species": "cubchoo",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "beartic",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      },
+      {
+        "species": "vanillite",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 10
+      },
+      {
+        "species": "cryogonal",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 3
+      },
+      {
+        "species": "bergmite",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 18,
+      "y": 0,
+      "to": "snow_town",
+      "tx": 18,
+      "ty": 22,
+      "label": "↑雪镇"
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "to": "snow_town",
+      "tx": 18,
+      "ty": 22,
+      "label": "↑雪镇"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "frost_peak",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓霜雪峰"
+    },
+    {
+      "x": 19,
+      "y": 25,
+      "to": "frost_peak",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓霜雪峰"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ip_captain",
+      "x": 12,
+      "y": 12,
+      "name": "破冰船长",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "港口半年封冻。",
+        "冰系很活跃，带火系更稳。"
+      ]
+    },
+    {
+      "id": "ip_healer",
+      "x": 8,
+      "y": 11,
+      "name": "港区护士",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "暖一暖再走。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ip_t1",
+      "x": 28,
+      "y": 10,
+      "name": "滑雪者",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是滑雪者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "dewgong",
+          "level": 24
+        },
+        {
+          "species": "piloswine",
+          "level": 24
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1400
+    },
+    {
+      "id": "ip_t2",
+      "x": 8,
+      "y": 18,
+      "name": "冰钓翁",
+      "sprite": "char_water_boss.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是冰钓翁！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "walrein",
+          "level": 26
+        },
+        {
+          "species": "jynx",
+          "level": 25
+        },
+        {
+          "species": "beartic",
+          "level": 26
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1600
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 20,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 15,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 22,
+      "y": 8,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "ip_f1",
+      "x": 13,
+      "y": 12,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "seel",
+          "weight": 20
+        },
+        {
+          "species": "spheal",
+          "weight": 15
+        },
+        {
+          "species": "shellder",
+          "weight": 12
+        },
+        {
+          "species": "magikarp",
+          "weight": 25
+        },
+        {
+          "species": "relicanth",
+          "weight": 3
+        }
+      ],
+      "min_lv": 12,
+      "max_lv": 22
+    },
+    {
+      "id": "ip_i1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "ice_stone",
+      "count": 1,
+      "flag": "item_ip_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ip_lg",
+      "x": 18,
+      "y": 12,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "articuno"
+      ],
+      "min_lv": 55,
+      "max_lv": 60,
+      "flag": "legend_ip_lg",
+      "lines": [
+        "暴风雪中出现蓝色身影……",
+        "急冻鸟！"
+      ]
+    }
+  ],
+  "water": [
+    0.2,
+    0.45,
+    0.85
+  ],
+  "id": "icebound_port"
+}

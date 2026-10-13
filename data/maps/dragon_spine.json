@@ -1,0 +1,426 @@
+{
+  "name": "龙骨山脉",
+  "bgm": "overworld",
+  "floor": [
+    0.4,
+    0.32,
+    0.3
+  ],
+  "path": [
+    0.6,
+    0.5,
+    0.4
+  ],
+  "tiles": [
+    "###################>>>>###################",
+    "#..................====..................#",
+    "#....................=...................#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=....GGGGGGGGGGGGG..#",
+    ">=...................=..................=>",
+    ">=...................=..................=>",
+    ">========================================>",
+    ">=...................=..................=>",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG....=..GGGGGGGGGGGGGGG..#",
+    "#....................=...................#",
+    "#........................................#",
+    "##########################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    20,
+    16
+  ],
+  "encounter_rate": 0.19,
+  "encounters": {
+    "G": [
+      {
+        "species": "dratini",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "dragonair",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 4
+      },
+      {
+        "species": "bagon",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 10
+      },
+      {
+        "species": "shelgon",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "gible",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 10
+      },
+      {
+        "species": "gabite",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "axew",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 10
+      },
+      {
+        "species": "fraxure",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "deino",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 8
+      },
+      {
+        "species": "zweilous",
+        "min_lv": 22,
+        "max_lv": 28,
+        "weight": 3
+      },
+      {
+        "species": "goomy",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "sliggoo",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "jangmo_o",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "hakamo_o",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "swablu",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "altaria",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "drampa",
+        "min_lv": 22,
+        "max_lv": 28,
+        "weight": 2
+      },
+      {
+        "species": "vibrava",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 20,
+      "y": 0,
+      "to": "victory_road",
+      "tx": 20,
+      "ty": 26,
+      "label": "↑冠军之路"
+    },
+    {
+      "x": 21,
+      "y": 0,
+      "to": "victory_road",
+      "tx": 20,
+      "ty": 26,
+      "label": "↑冠军之路"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "storm_ridge",
+      "tx": 40,
+      "ty": 14,
+      "label": "←风暴脊"
+    },
+    {
+      "x": 0,
+      "y": 15,
+      "to": "storm_ridge",
+      "tx": 40,
+      "ty": 14,
+      "label": "←风暴脊"
+    },
+    {
+      "x": 41,
+      "y": 14,
+      "to": "volcano_path",
+      "tx": 2,
+      "ty": 14,
+      "label": "→熔岩道"
+    },
+    {
+      "x": 41,
+      "y": 15,
+      "to": "volcano_path",
+      "tx": 2,
+      "ty": 14,
+      "label": "→熔岩道"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ds_monk",
+      "x": 16,
+      "y": 14,
+      "name": "龙之僧",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "山脉形如巨龙脊骨。",
+        "只有强者才能通过。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ds_t1",
+      "x": 30,
+      "y": 10,
+      "name": "龙使者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是龙使者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "dragonair",
+          "level": 28
+        },
+        {
+          "species": "shelgon",
+          "level": 28
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1800
+    },
+    {
+      "id": "ds_t2",
+      "x": 8,
+      "y": 20,
+      "name": "龙牙战士",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是龙牙战士！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "gabite",
+          "level": 30
+        },
+        {
+          "species": "fraxure",
+          "level": 30
+        },
+        {
+          "species": "altaria",
+          "level": 29
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 2000
+    },
+    {
+      "id": "ds_gym",
+      "x": 20,
+      "y": 8,
+      "name": "馆主·苍龙",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "gym",
+      "lines_before": [
+        "我是龙骨山脉的馆主。",
+        "以龙之怒碾压你！"
+      ],
+      "lines_after": [
+        "龙脊徽章，收下吧。"
+      ],
+      "party": [
+        {
+          "species": "dragonite",
+          "level": 36
+        },
+        {
+          "species": "salamence",
+          "level": 36
+        },
+        {
+          "species": "garchomp",
+          "level": 37
+        },
+        {
+          "species": "kommo_o",
+          "level": 38
+        }
+      ],
+      "flag": "beat_gym13",
+      "badge": "龙脊徽章",
+      "money": 2800
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 12,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 35,
+      "y": 10,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 19,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 26,
+      "y": 20,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 34,
+      "y": 24,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 18,
+      "y": 14,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "ds_i1",
+      "x": 10,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "dragon_scale",
+      "count": 1,
+      "flag": "item_ds_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ds_i2",
+      "x": 34,
+      "y": 22,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_l",
+      "count": 1,
+      "flag": "item_ds_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ds_lg",
+      "x": 21,
+      "y": 15,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "rayquaza"
+      ],
+      "min_lv": 65,
+      "max_lv": 70,
+      "flag": "legend_ds_lg",
+      "lines": [
+        "天空裂开一条缝……",
+        "烈空坐俯视着你！"
+      ]
+    }
+  ],
+  "id": "dragon_spine"
+}

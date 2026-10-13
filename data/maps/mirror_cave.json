@@ -1,0 +1,343 @@
+{
+  "name": "镜面洞窟",
+  "bgm": "cave",
+  "floor": [
+    0.25,
+    0.3,
+    0.35
+  ],
+  "path": [
+    0.5,
+    0.55,
+    0.6
+  ],
+  "tiles": [
+    "################>>>>################",
+    "#...............====...............#",
+    "#.................=................#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    ">=................=................#",
+    ">=................=................#",
+    ">=================================.#",
+    ">=..GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#..................................#",
+    "####################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    12,
+    13
+  ],
+  "encounter_rate": 0.16,
+  "encounters": {
+    "G": [
+      {
+        "species": "abra",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "kadabra",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "drowzee",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "hypno",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "exeggcute",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 8
+      },
+      {
+        "species": "mr_mime",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "natu",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "xatu",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 3
+      },
+      {
+        "species": "espeon",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "ralts",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "kirlia",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "meditite",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "spoink",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "lunatone",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "solrock",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "chingling",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "munna",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 17,
+      "y": 0,
+      "to": "spirit_shrine",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑圣灵祠"
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "to": "spirit_shrine",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑圣灵祠"
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "to": "dark_woods",
+      "tx": 34,
+      "ty": 18,
+      "label": "←暗影林"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "dark_woods",
+      "tx": 34,
+      "ty": 18,
+      "label": "←暗影林"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mcv_guide",
+      "x": 14,
+      "y": 12,
+      "name": "镜导",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "洞壁如镜，别被自己吓到。",
+        "超能与妖精出没。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "mcv_t1",
+      "x": 26,
+      "y": 9,
+      "name": "镜像师",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是镜像师！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "mr_mime",
+          "level": 24
+        },
+        {
+          "species": "wobbuffet",
+          "level": 24
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1400
+    },
+    {
+      "id": "mcv_t2",
+      "x": 8,
+      "y": 17,
+      "name": "冥想者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是冥想者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "medicham",
+          "level": 26
+        },
+        {
+          "species": "grumpig",
+          "level": 25
+        },
+        {
+          "species": "reuniclus",
+          "level": 27
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1600
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 19,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 16,
+      "y": 12,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 18,
+      "y": 14,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "mcv_i1",
+      "x": 8,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "dawn_stone",
+      "count": 1,
+      "flag": "item_mcv_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "mcv_lg",
+      "x": 18,
+      "y": 12,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "mesprit"
+      ],
+      "min_lv": 52,
+      "max_lv": 57,
+      "flag": "legend_mcv_lg",
+      "lines": [
+        "倒影中跳出另一张脸……",
+        "艾姆利多！"
+      ]
+    }
+  ],
+  "id": "mirror_cave"
+}

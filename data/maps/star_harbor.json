@@ -1,0 +1,763 @@
+{
+  "name": "星港",
+  "bgm": "overworld",
+  "floor": [
+    0.55,
+    0.5,
+    0.38
+  ],
+  "path": [
+    0.7,
+    0.65,
+    0.5
+  ],
+  "water": [
+    0.2,
+    0.45,
+    0.85
+  ],
+  "tiles": [
+    "################>>>>>>################",
+    "#...............======...............#",
+    "#.................=..................#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#.................=..................#",
+    "#.==================================.#",
+    "#.................=..................#",
+    ">=................=..................#",
+    ">=................=..................#",
+    ">=................=..................#",
+    ">=................=..................#",
+    "#.................=..................#",
+    "#.==================================.#",
+    "#.WWWWWWWW==WWWWWWWWWWWWWWWWWWWWWWWW.#",
+    "#.WWWWWWWW==WWWWWWWWWWWWWWWWWWWWWWWW.#",
+    "#.WWWWWWWW==WWWWWWWWWWWWWWWWWWWWWWWW.#",
+    "#.WWWWWWWW==WWWWWWWWWWWWWWWWWWWWWWWW.#",
+    "#.WWWWWWWW==WWWWWWWWWWWWWWWWWWWWWWWW.#",
+    "#.WWWWWWWW==WWWWWWWWWWWWWWWWWWWWWWWW.#",
+    "#.WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW.#",
+    "######################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    4
+  ],
+  "encounter_rate": 0.12,
+  "encounters": {
+    "G": [
+      {
+        "species": "wingull",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 28
+      },
+      {
+        "species": "buizel",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 22
+      },
+      {
+        "species": "krabby",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 18
+      },
+      {
+        "species": "staryu",
+        "min_lv": 9,
+        "max_lv": 14,
+        "weight": 14
+      },
+      {
+        "species": "finneon",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 12
+      },
+      {
+        "species": "absol",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "luxio",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "sandshrew",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 12
+      },
+      {
+        "species": "meowth",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "psyduck",
+        "min_lv": 5,
+        "max_lv": 11,
+        "weight": 14
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 10
+      },
+      {
+        "species": "shellder",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 10
+      },
+      {
+        "species": "magikarp",
+        "min_lv": 3,
+        "max_lv": 8,
+        "weight": 10
+      },
+      {
+        "species": "pelipper",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "lotad",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "wailmer",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 4
+      },
+      {
+        "species": "clamperl",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 5
+      },
+      {
+        "species": "luvdisc",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "shellos",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 17,
+      "y": 0,
+      "to": "coral_cove",
+      "tx": 20,
+      "ty": 25,
+      "label": "→珊瑚湾"
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "to": "coral_cove",
+      "tx": 20,
+      "ty": 25,
+      "label": "→珊瑚湾"
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "to": "coral_cove",
+      "tx": 20,
+      "ty": 25,
+      "label": "→珊瑚湾"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "victory_road",
+      "tx": 37,
+      "ty": 15,
+      "label": "←冠军之路"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "victory_road",
+      "tx": 37,
+      "ty": 15,
+      "label": "←冠军之路"
+    },
+    {
+      "x": 20,
+      "y": 1,
+      "to": "sunken_shrine",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑沉水神殿"
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "to": "pearl_shoals",
+      "tx": 38,
+      "ty": 13,
+      "label": "←珍珠浅滩"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sailor",
+      "x": 12,
+      "y": 15,
+      "name": "水手",
+      "sprite": "npc.png",
+      "kind": "talk",
+      "lines": [
+        "星港夜景最好看。",
+        "船班暂时停运，先在岸边练级吧。"
+      ]
+    },
+    {
+      "id": "nurse_star",
+      "x": 21,
+      "y": 7,
+      "name": "港口护士",
+      "sprite": "char_young_girl.png",
+      "kind": "heal",
+      "lines": [
+        "欢迎来到星港医疗站！",
+        "宠物小精灵已恢复精力。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "harbor_t1",
+      "x": 28,
+      "y": 12,
+      "name": "渔夫",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "lines_before": [
+        "看我钓上来的伙伴！"
+      ],
+      "lines_after": [
+        "……鱼跑了，你赢了。"
+      ],
+      "party": [
+        {
+          "species": "krabby",
+          "level": 12
+        },
+        {
+          "species": "staryu",
+          "level": 13
+        }
+      ],
+      "money": 500
+    },
+    {
+      "id": "gym5",
+      "x": 24,
+      "y": 10,
+      "name": "海风馆主·汐",
+      "sprite": "char_water_boss.png",
+      "kind": "gym",
+      "flag": "beat_gym5",
+      "badge": "海风徽章",
+      "money": 2800,
+      "lines_before": [
+        "星港海风馆主汐。",
+        "浪头会把你拍进海里哦！"
+      ],
+      "lines_after": [
+        "漂亮的航线……海风徽章给你。",
+        "最后的超能馆在古代遗迹。"
+      ],
+      "party": [
+        {
+          "species": "wingull",
+          "level": 24
+        },
+        {
+          "species": "krabby",
+          "level": 25
+        },
+        {
+          "species": "starmie",
+          "level": 26
+        },
+        {
+          "species": "gyarados",
+          "level": 28
+        }
+      ]
+    },
+    {
+      "id": "harbor_t2",
+      "x": 8,
+      "y": 12,
+      "name": "水手学徒",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "flag": "beat_harbor_t2",
+      "money": 520,
+      "lines_before": [
+        "甲板决斗！"
+      ],
+      "lines_after": [
+        "晕船了……"
+      ],
+      "party": [
+        {
+          "species": "wingull",
+          "level": 16
+        },
+        {
+          "species": "buizel",
+          "level": 17
+        }
+      ]
+    },
+    {
+      "id": "sh_elite",
+      "x": 20,
+      "y": 12,
+      "name": "港湾船长",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "港外风浪很大。",
+        "先过我这关！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "gyarados",
+          "level": 28
+        },
+        {
+          "species": "pelipper",
+          "level": 26
+        },
+        {
+          "species": "sharpedo",
+          "level": 27
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1800
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 4,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 9,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 24,
+      "y": 4,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 30,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 14,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_hospital.png",
+      "x": 20,
+      "y": 6,
+      "s": 0.26
+    }
+  ],
+  "region": "南境",
+  "world_pos": [
+    16,
+    28
+  ],
+  "id": "star_harbor",
+  "spots": [
+    {
+      "id": "star_harbor_fish",
+      "x": 17,
+      "y": 13,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 5,
+      "max_lv": 20
+    },
+    {
+      "id": "star_harbor_fish2",
+      "x": 21,
+      "y": 13,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 5,
+      "max_lv": 20
+    },
+    {
+      "id": "star_harbor_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_star_harbor_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "star_harbor_item2",
+      "x": 30,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_star_harbor_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

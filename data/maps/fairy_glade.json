@@ -1,0 +1,417 @@
+{
+  "name": "妖精林",
+  "bgm": "overworld",
+  "floor": [
+    0.55,
+    0.4,
+    0.55
+  ],
+  "path": [
+    0.85,
+    0.7,
+    0.85
+  ],
+  "tiles": [
+    "################>>>>################",
+    "#...............====...............#",
+    "#.................=................#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    ">=................=.GGGGGGGGGGGGG..#",
+    ">=................=................#",
+    ">=================================.#",
+    ">=..GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#...............====...............#",
+    "################>>>>################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    13
+  ],
+  "encounter_rate": 0.15,
+  "encounters": {
+    "G": [
+      {
+        "species": "clefairy",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 16
+      },
+      {
+        "species": "jigglypuff",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 16
+      },
+      {
+        "species": "azurill",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 12
+      },
+      {
+        "species": "mawile",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "snubbull",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "ralts",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "cottonee",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "mr_mime",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "togepi",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 6
+      },
+      {
+        "species": "kirlia",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "mime_jr",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 6
+      },
+      {
+        "species": "petilil",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "spritzee",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "swirlix",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "sylveon",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "carbink",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 6
+      },
+      {
+        "species": "klefki",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 5
+      },
+      {
+        "species": "cutiefly",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "morelull",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "comfey",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 12,
+      "to": "spirit_shrine",
+      "tx": 31,
+      "ty": 11,
+      "label": "←圣灵祠"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "spirit_shrine",
+      "tx": 31,
+      "ty": 11,
+      "label": "←圣灵祠"
+    },
+    {
+      "x": 17,
+      "y": 25,
+      "to": "royal_garden",
+      "tx": 16,
+      "ty": 3,
+      "label": "↓皇家花园"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "royal_garden",
+      "tx": 16,
+      "ty": 3,
+      "label": "↓皇家花园"
+    },
+    {
+      "x": 17,
+      "y": 0,
+      "to": "mist_grove",
+      "tx": 10,
+      "ty": 22,
+      "label": "↑迷雾林间"
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "to": "mist_grove",
+      "tx": 10,
+      "ty": 22,
+      "label": "↑迷雾林间"
+    },
+    {
+      "x": 18,
+      "y": 1,
+      "to": "secret_meadow",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑秘境草甸"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "fg_fairy",
+      "x": 14,
+      "y": 12,
+      "name": "妖精使者",
+      "sprite": "char_young_girl.png",
+      "kind": "talk",
+      "lines": [
+        "欢迎来到妖精林。",
+        "南边皇家花园曾是贵族私园。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "fg_t1",
+      "x": 26,
+      "y": 9,
+      "name": "歌姬",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是歌姬！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "jigglypuff",
+          "level": 13
+        },
+        {
+          "species": "wigglytuff",
+          "level": 15
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 800
+    },
+    {
+      "id": "fg_t2",
+      "x": 10,
+      "y": 17,
+      "name": "花冠小姐",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是花冠小姐！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "jigglypuff",
+          "level": 12
+        },
+        {
+          "species": "clefairy",
+          "level": 14
+        },
+        {
+          "species": "clefairy",
+          "level": 13
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 850
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 4,
+      "s": 0.25
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 9,
+      "y": 6,
+      "s": 0.25
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 24,
+      "y": 5,
+      "s": 0.25
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 30,
+      "y": 8,
+      "s": 0.25
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 16,
+      "s": 0.25
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 14,
+      "y": 18,
+      "s": 0.25
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 25,
+      "y": 17,
+      "s": 0.25
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 31,
+      "y": 20,
+      "s": 0.25
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 15,
+      "y": 11,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 17,
+      "y": 13,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 18,
+      "y": 12,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 16,
+      "y": 14,
+      "s": 0.2,
+      "block": false
+    }
+  ],
+  "id": "fairy_glade",
+  "spots": [
+    {
+      "id": "fairy_glade_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_fairy_glade_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "fairy_glade_item2",
+      "x": 28,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_fairy_glade_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "name": "古代图书馆",
+  "bgm": "cave",
+  "floor": [
+    0.4,
+    0.35,
+    0.28
+  ],
+  "path": [
+    0.65,
+    0.55,
+    0.4
+  ],
+  "tiles": [
+    "####################################",
+    "#..................................#",
+    "#.................=................#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#.................=...GGGGGGGGGGG..#",
+    ">=................=...............=>",
+    ">=................=...............=>",
+    ">==================================>",
+    ">=................=...............=>",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#..................................#",
+    "####################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    12,
+    13
+  ],
+  "encounter_rate": 0.1,
+  "encounters": {
+    "G": [
+      {
+        "species": "abra",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "kadabra",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "drowzee",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "hypno",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "exeggcute",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 8
+      },
+      {
+        "species": "mr_mime",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "natu",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "xatu",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 3
+      },
+      {
+        "species": "espeon",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "ralts",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "kirlia",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "meditite",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "spoink",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "lunatone",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "solrock",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "chingling",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "munna",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 12,
+      "to": "lake_haven",
+      "tx": 36,
+      "ty": 14,
+      "label": "←湖憩镇"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "lake_haven",
+      "tx": 36,
+      "ty": 14,
+      "label": "←湖憩镇"
+    },
+    {
+      "x": 35,
+      "y": 12,
+      "to": "ancient_ruins",
+      "tx": 2,
+      "ty": 14,
+      "label": "→古代遗迹"
+    },
+    {
+      "x": 35,
+      "y": 13,
+      "to": "ancient_ruins",
+      "tx": 2,
+      "ty": 14,
+      "label": "→古代遗迹"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "al_lib",
+      "x": 14,
+      "y": 12,
+      "name": "图书管理员",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "古籍记载着地区神话。",
+        "超能力系喜欢安静的地方。"
+      ]
+    },
+    {
+      "id": "al_healer",
+      "x": 10,
+      "y": 11,
+      "name": "静音医护",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "嘘——恢复好了。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "al_t1",
+      "x": 26,
+      "y": 9,
+      "name": "学者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是学者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "kadabra",
+          "level": 22
+        },
+        {
+          "species": "mr_mime",
+          "level": 21
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1100
+    },
+    {
+      "id": "al_t2",
+      "x": 8,
+      "y": 18,
+      "name": "灵媒",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是灵媒！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "alakazam",
+          "level": 26
+        },
+        {
+          "species": "gardevoir",
+          "level": 26
+        },
+        {
+          "species": "metagross",
+          "level": 27
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1600
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 4,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 17,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 30,
+      "y": 19,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 16,
+      "y": 12,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 18,
+      "y": 14,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "al_i1",
+      "x": 8,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "sun_stone",
+      "count": 1,
+      "flag": "item_al_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "al_i2",
+      "x": 28,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "dawn_stone",
+      "count": 1,
+      "flag": "item_al_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "al_lg",
+      "x": 18,
+      "y": 12,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "uxie"
+      ],
+      "min_lv": 52,
+      "max_lv": 57,
+      "flag": "legend_al_lg",
+      "lines": [
+        "书页自己翻动……",
+        "由克希！"
+      ]
+    }
+  ],
+  "id": "ancient_library"
+}

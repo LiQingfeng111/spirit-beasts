@@ -1,0 +1,353 @@
+{
+  "name": "云上神殿",
+  "bgm": "overworld",
+  "floor": [
+    0.55,
+    0.65,
+    0.85
+  ],
+  "path": [
+    0.75,
+    0.75,
+    0.7
+  ],
+  "tiles": [
+    "####################################",
+    "#..................................#",
+    "#.................=................#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#.................=................#",
+    "#.................=................#",
+    "#.================================.#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#...............====...............#",
+    "################>>>>################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    13
+  ],
+  "encounter_rate": 0.14,
+  "encounters": {
+    "G": [
+      {
+        "species": "pidgey",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "spearow",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "zubat",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "fearow",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 5
+      },
+      {
+        "species": "doduo",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "aerodactyl",
+        "min_lv": 20,
+        "max_lv": 28,
+        "weight": 2
+      },
+      {
+        "species": "hoothoot",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "noctowl",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "natu",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "swablu",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 12
+      },
+      {
+        "species": "starly",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "staravia",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 5
+      },
+      {
+        "species": "chatot",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "pidove",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "woobat",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "sigilyph",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 5
+      },
+      {
+        "species": "rufflet",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "vullaby",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 17,
+      "y": 25,
+      "to": "sky_cliff",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓云崖"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "sky_cliff",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓云崖"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ct_monk",
+      "x": 14,
+      "y": 12,
+      "name": "云僧",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "神殿浮于云海之上。",
+        "飞行系的圣地。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ct_t1",
+      "x": 26,
+      "y": 9,
+      "name": "风之修士",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是风之修士！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "pidgeot",
+          "level": 26
+        },
+        {
+          "species": "swellow",
+          "level": 25
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1500
+    },
+    {
+      "id": "ct_t2",
+      "x": 8,
+      "y": 17,
+      "name": "天空骑士",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是天空骑士！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "altaria",
+          "level": 28
+        },
+        {
+          "species": "staraptor",
+          "level": 28
+        },
+        {
+          "species": "talonflame",
+          "level": 29
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1800
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 19,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 16,
+      "y": 12,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 18,
+      "y": 13,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 17,
+      "y": 14,
+      "s": 0.2,
+      "block": false
+    }
+  ],
+  "spots": [
+    {
+      "id": "ct_i1",
+      "x": 10,
+      "y": 8,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "shiny_stone",
+      "count": 1,
+      "flag": "item_ct_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ct_lg",
+      "x": 18,
+      "y": 12,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "lugia"
+      ],
+      "min_lv": 62,
+      "max_lv": 67,
+      "flag": "legend_ct_lg",
+      "lines": [
+        "云海翻涌……",
+        "洛奇亚！"
+      ]
+    },
+    {
+      "id": "ct_lg2",
+      "x": 18,
+      "y": 16,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "ho_oh"
+      ],
+      "min_lv": 62,
+      "max_lv": 67,
+      "flag": "legend_ct_lg2",
+      "lines": [
+        "金色光羽落下……",
+        "凤王！"
+      ]
+    }
+  ],
+  "id": "cloud_temple"
+}

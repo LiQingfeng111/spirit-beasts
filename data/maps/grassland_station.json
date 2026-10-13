@@ -1,0 +1,371 @@
+{
+  "name": "草原驿站",
+  "bgm": "overworld",
+  "floor": [
+    0.4,
+    0.62,
+    0.35
+  ],
+  "path": [
+    0.78,
+    0.7,
+    0.45
+  ],
+  "tiles": [
+    "####################################",
+    "#..................................#",
+    "#.................=................#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    ">=.GGGGGGGGGGGG.H.=.GGGGGGGGGGGGG.=>",
+    ">=................=...............=>",
+    ">==================================>",
+    ">=................=...............=>",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#..................................#",
+    "####################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    12
+  ],
+  "encounter_rate": 0.14,
+  "encounters": {
+    "G": [
+      {
+        "species": "pidgey",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 18
+      },
+      {
+        "species": "rattata",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 16
+      },
+      {
+        "species": "spearow",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 14
+      },
+      {
+        "species": "ekans",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "sandshrew",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "mankey",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "growlithe",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "meowth",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "abra",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 4
+      },
+      {
+        "species": "machop",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "magnemite",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "doduo",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "eevee",
+        "min_lv": 8,
+        "max_lv": 12,
+        "weight": 3
+      },
+      {
+        "species": "snubbull",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 6
+      },
+      {
+        "species": "houndour",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 5
+      },
+      {
+        "species": "poochyena",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "zigzagoon",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 12
+      },
+      {
+        "species": "electrike",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 6
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 11,
+      "to": "sun_meadow",
+      "tx": 38,
+      "ty": 14,
+      "label": "←阳光草甸"
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "to": "sun_meadow",
+      "tx": 38,
+      "ty": 14,
+      "label": "←阳光草甸"
+    },
+    {
+      "x": 35,
+      "y": 11,
+      "to": "safari_zone",
+      "tx": 2,
+      "ty": 14,
+      "label": "→狩猎区"
+    },
+    {
+      "x": 35,
+      "y": 12,
+      "to": "safari_zone",
+      "tx": 2,
+      "ty": 14,
+      "label": "→狩猎区"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "gs_keeper",
+      "x": 14,
+      "y": 11,
+      "name": "驿站长",
+      "sprite": "char_seller.png",
+      "kind": "seller",
+      "lines": [
+        "来歇脚吧，旅人。",
+        "东去狩猎区，西回阳光草甸。"
+      ]
+    },
+    {
+      "id": "gs_healer",
+      "x": 10,
+      "y": 10,
+      "name": "驿站护士",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "恢复完成。"
+      ]
+    },
+    {
+      "id": "gs_pc",
+      "x": 18,
+      "y": 10,
+      "name": "移动仓库",
+      "sprite": "char_npc_sheet.png",
+      "kind": "pc",
+      "lines": [
+        "哔。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "gs_t1",
+      "x": 26,
+      "y": 8,
+      "name": "牧民",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是牧民！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "miltank",
+          "level": 18
+        },
+        {
+          "species": "tauros",
+          "level": 18
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    },
+    {
+      "id": "gs_t2",
+      "x": 8,
+      "y": 16,
+      "name": "骑手",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是骑手！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "rapidash",
+          "level": 20
+        },
+        {
+          "species": "dodrio",
+          "level": 19
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1000
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 4,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 12,
+      "y": 6,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 24,
+      "y": 4,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 30,
+      "y": 7,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 16,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 18,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 15,
+      "y": 12,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 17,
+      "y": 13,
+      "s": 0.2,
+      "block": false
+    }
+  ],
+  "spots": [
+    {
+      "id": "gs_i1",
+      "x": 8,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "level_stone",
+      "count": 2,
+      "flag": "item_gs_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "gs_i2",
+      "x": 28,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_m",
+      "count": 1,
+      "flag": "item_gs_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ],
+  "id": "grassland_station"
+}

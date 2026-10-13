@@ -1,0 +1,325 @@
+{
+  "name": "钢铁大桥",
+  "bgm": "overworld",
+  "floor": [
+    0.35,
+    0.38,
+    0.4
+  ],
+  "path": [
+    0.55,
+    0.55,
+    0.5
+  ],
+  "tiles": [
+    "########################################",
+    "#......................................#",
+    "#...................=..................#",
+    "#..GGGGGGGG.........=.......GGGGGGGGG..#",
+    "#..GGGGGGGG.........=.......GGGGGGGGG..#",
+    "#..GGGGGGGG.........=.......GGGGGGGGG..#",
+    "#..GGGGGGGG.........=.......GGGGGGGGG..#",
+    "#..GGGGGGGG.........=.......GGGGGGGGG..#",
+    "#..GGGGGGGG.........=.......GGGGGGGGG..#",
+    ">=..................=.................=>",
+    ">=..................=.................=>",
+    ">======================================>",
+    ">=.GGGGGGGGGG.......=.....GGGGGGGGGGG.=>",
+    "#..GGGGGGGGGG.......=.....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.......=.....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.......=.....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.......=.....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.......=.....GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.......=.....GGGGGGGGGGG..#",
+    "#...................=..................#",
+    "#......................................#",
+    "########################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    20,
+    11
+  ],
+  "encounter_rate": 0.12,
+  "encounters": {
+    "G": [
+      {
+        "species": "magnemite",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "magneton",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 6
+      },
+      {
+        "species": "aron",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "lairon",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 5
+      },
+      {
+        "species": "mawile",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "beldum",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "skarmory",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "klink",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "ferroseed",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "pawniard",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 6
+      },
+      {
+        "species": "honedge",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 5
+      },
+      {
+        "species": "durant",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "excadrill",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "melmetal",
+        "min_lv": 40,
+        "max_lv": 50,
+        "weight": 0
+      },
+      {
+        "species": "voltorb",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 10,
+      "to": "power_plant",
+      "tx": 33,
+      "ty": 12,
+      "label": "←发电厂"
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "to": "power_plant",
+      "tx": 33,
+      "ty": 12,
+      "label": "←发电厂"
+    },
+    {
+      "x": 39,
+      "y": 10,
+      "to": "metal_yard",
+      "tx": 2,
+      "ty": 12,
+      "label": "→废料场"
+    },
+    {
+      "x": 39,
+      "y": 11,
+      "to": "metal_yard",
+      "tx": 2,
+      "ty": 12,
+      "label": "→废料场"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ib_guard",
+      "x": 14,
+      "y": 10,
+      "name": "桥卫",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "大桥连接发电厂与废料场。",
+        "钢系在金属结构附近更活跃。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ib_t1",
+      "x": 30,
+      "y": 8,
+      "name": "桥梁工程师",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是桥梁工程师！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "magneton",
+          "level": 22
+        },
+        {
+          "species": "forretress",
+          "level": 21
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1100
+    },
+    {
+      "id": "ib_t2",
+      "x": 8,
+      "y": 14,
+      "name": "钢之爱好者",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是钢之爱好者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "lairon",
+          "level": 22
+        },
+        {
+          "species": "mawile",
+          "level": 21
+        },
+        {
+          "species": "skarmory",
+          "level": 23
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1200
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 4,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 10,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 34,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 14,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 15,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 33,
+      "y": 17,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "ib_i1",
+      "x": 20,
+      "y": 10,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "metal_coat",
+      "count": 1,
+      "flag": "item_ib_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ib_i2",
+      "x": 6,
+      "y": 16,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "level_stone",
+      "count": 2,
+      "flag": "item_ib_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ],
+  "id": "iron_bridge"
+}

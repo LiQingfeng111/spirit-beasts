@@ -1,0 +1,349 @@
+{
+  "name": "熔岩道",
+  "bgm": "cave",
+  "floor": [
+    0.45,
+    0.22,
+    0.15
+  ],
+  "path": [
+    0.65,
+    0.35,
+    0.25
+  ],
+  "tiles": [
+    "#################>>>>###############",
+    "#................====..............#",
+    "#.................=................#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#.................=................#",
+    ">=................=................#",
+    ">=================================.#",
+    ">=..GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#.................=.>..............#",
+    "#................====..............#",
+    "#################>>>>###############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    14
+  ],
+  "encounter_rate": 0.19,
+  "encounters": {
+    "G": [
+      {
+        "species": "slugma",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 22
+      },
+      {
+        "species": "numel",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 20
+      },
+      {
+        "species": "magby",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 12
+      },
+      {
+        "species": "growlithe",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "torkoal",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 8
+      },
+      {
+        "species": "vulpix",
+        "min_lv": 13,
+        "max_lv": 18,
+        "weight": 12
+      },
+      {
+        "species": "charmander",
+        "min_lv": 12,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "ponyta",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "magmar",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "magcargo",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "darumaka",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "larvesta",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 3
+      },
+      {
+        "species": "heatmor",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "litwick",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "houndour",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 10
+      },
+      {
+        "species": "charmeleon",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 2
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 18,
+      "y": 27,
+      "to": "desert_oasis",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓沙漠绿洲"
+    },
+    {
+      "x": 19,
+      "y": 27,
+      "to": "desert_oasis",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓沙漠绿洲"
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "to": "ash_trail",
+      "tx": 20,
+      "ty": 18,
+      "label": "↑灰烬小径"
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "to": "ash_trail",
+      "tx": 20,
+      "ty": 18,
+      "label": "↑灰烬小径"
+    },
+    {
+      "x": 20,
+      "y": 25,
+      "to": "magma_core",
+      "tx": 19,
+      "ty": 2,
+      "label": "↓熔心洞窟"
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "to": "dragon_spine",
+      "tx": 40,
+      "ty": 15,
+      "label": "←龙骨山脉"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "vp_miner",
+      "x": 12,
+      "y": 13,
+      "name": "矿工",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "脚下烫脚！",
+        "再往北是霜雪峰的背面通道？不，是更热的山顶。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "vp_t1",
+      "x": 26,
+      "y": 9,
+      "name": "火岩队粉丝",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是火岩队粉丝！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "slugma",
+          "level": 18
+        },
+        {
+          "species": "magcargo",
+          "level": 20
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1000
+    },
+    {
+      "id": "vp_t2",
+      "x": 10,
+      "y": 18,
+      "name": "烈焰行者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是烈焰行者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "growlithe",
+          "level": 19
+        },
+        {
+          "species": "ninetales",
+          "level": 21
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1100
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 9,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 24,
+      "y": 4,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 17,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 22,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 21,
+      "s": 0.26
+    }
+  ],
+  "id": "volcano_path",
+  "spots": [
+    {
+      "id": "volcano_path_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_volcano_path_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "volcano_path_item2",
+      "x": 28,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_volcano_path_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "name": "金属废料场",
+  "bgm": "overworld",
+  "floor": [
+    0.35,
+    0.35,
+    0.38
+  ],
+  "path": [
+    0.6,
+    0.58,
+    0.55
+  ],
+  "tiles": [
+    "###############>>>>###############",
+    "#..............====..............#",
+    "#................=...............#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#................=GGGGGGGGGGGGG.=>",
+    ">=...............=..............=>",
+    ">================================>",
+    ">=..GGGGGGGGGGG..=GGGGGGGGGGGGG.=>",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#................=...............#",
+    "#................................#",
+    "##################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    17,
+    12
+  ],
+  "encounter_rate": 0.16,
+  "encounters": {
+    "G": [
+      {
+        "species": "aron",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 20
+      },
+      {
+        "species": "magnemite",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 18
+      },
+      {
+        "species": "skarmory",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "mawile",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "beldum",
+        "min_lv": 14,
+        "max_lv": 19,
+        "weight": 6
+      },
+      {
+        "species": "koffing",
+        "min_lv": 10,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "grimer",
+        "min_lv": 10,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "magneton",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 6
+      },
+      {
+        "species": "lairon",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 5
+      },
+      {
+        "species": "klink",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "ferroseed",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "pawniard",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 6
+      },
+      {
+        "species": "honedge",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 5
+      },
+      {
+        "species": "durant",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "excadrill",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "melmetal",
+        "min_lv": 40,
+        "max_lv": 50,
+        "weight": 0
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 16,
+      "y": 0,
+      "to": "power_plant",
+      "tx": 18,
+      "ty": 23,
+      "label": "↑发电厂"
+    },
+    {
+      "x": 17,
+      "y": 0,
+      "to": "power_plant",
+      "tx": 18,
+      "ty": 23,
+      "label": "↑发电厂"
+    },
+    {
+      "x": 33,
+      "y": 11,
+      "to": "desert_oasis",
+      "tx": 2,
+      "ty": 12,
+      "label": "→沙漠绿洲"
+    },
+    {
+      "x": 33,
+      "y": 12,
+      "to": "desert_oasis",
+      "tx": 2,
+      "ty": 12,
+      "label": "→沙漠绿洲"
+    },
+    {
+      "x": 1,
+      "y": 12,
+      "to": "iron_bridge",
+      "tx": 38,
+      "ty": 11,
+      "label": "←钢铁大桥"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "my_scrapper",
+      "x": 12,
+      "y": 11,
+      "name": "拾荒者",
+      "sprite": "char_seller.png",
+      "kind": "seller",
+      "lines": [
+        "钢系在这儿最吃香。",
+        "东边是沙漠绿洲方向。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "my_t1",
+      "x": 24,
+      "y": 8,
+      "name": "钢之修士",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是钢之修士！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "aron",
+          "level": 16
+        },
+        {
+          "species": "lairon",
+          "level": 18
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 950
+    },
+    {
+      "id": "my_t2",
+      "x": 8,
+      "y": 16,
+      "name": "废铁拳手",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是废铁拳手！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "machoke",
+          "level": 17
+        },
+        {
+          "species": "mawile",
+          "level": 17
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 4,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 9,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 22,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 15,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 20,
+      "y": 16,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 27,
+      "y": 18,
+      "s": 0.26
+    }
+  ],
+  "id": "metal_yard",
+  "spots": [
+    {
+      "id": "metal_yard_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_metal_yard_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "metal_yard_item2",
+      "x": 26,
+      "y": 16,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_metal_yard_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

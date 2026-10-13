@@ -1,0 +1,406 @@
+{
+  "name": "对战竞技场",
+  "bgm": "overworld",
+  "floor": [
+    0.35,
+    0.3,
+    0.35
+  ],
+  "path": [
+    0.65,
+    0.55,
+    0.4
+  ],
+  "tiles": [
+    "###############>>>>###############",
+    "#..............====..............#",
+    "#................=...............#",
+    "#..GGGGGG........=......GGGGGGG..#",
+    "#..GGGGGG........=......GGGGGGG..#",
+    "#..GGGGGG........=......GGGGGGG..#",
+    "#..GGGGGG........=......GGGGGGG..#",
+    "#..GGGGGG........=......GGGGGGG..#",
+    "#................=...............#",
+    "#................=...............#",
+    "#.............H..=...............#",
+    "#................=...............#",
+    "#.==============================.#",
+    "#................=...............#",
+    "#................=...............#",
+    "#................=...............#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#................=...............#",
+    "#..............====..............#",
+    "###############>>>>###############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    16,
+    12
+  ],
+  "encounter_rate": 0.0,
+  "encounters": {
+    "G": [
+      {
+        "species": "pidgey",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 18
+      },
+      {
+        "species": "rattata",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 16
+      },
+      {
+        "species": "spearow",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 14
+      },
+      {
+        "species": "ekans",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "sandshrew",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "mankey",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "growlithe",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "meowth",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "abra",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 4
+      },
+      {
+        "species": "machop",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "magnemite",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "doduo",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "eevee",
+        "min_lv": 8,
+        "max_lv": 12,
+        "weight": 3
+      },
+      {
+        "species": "snubbull",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 6
+      },
+      {
+        "species": "houndour",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 5
+      },
+      {
+        "species": "poochyena",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "zigzagoon",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 12
+      },
+      {
+        "species": "electrike",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 6
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 16,
+      "y": 0,
+      "to": "lake_haven",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑湖憩镇"
+    },
+    {
+      "x": 17,
+      "y": 0,
+      "to": "lake_haven",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑湖憩镇"
+    },
+    {
+      "x": 16,
+      "y": 23,
+      "to": "sun_meadow",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓阳光草甸"
+    },
+    {
+      "x": 17,
+      "y": 23,
+      "to": "sun_meadow",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓阳光草甸"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ba_host",
+      "x": 12,
+      "y": 11,
+      "name": "主持·炎",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "欢迎来到竞技场！",
+        "挑战场内训练家赢奖金。"
+      ]
+    },
+    {
+      "id": "ba_healer",
+      "x": 8,
+      "y": 10,
+      "name": "场边医护",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "下一场前先恢复！"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ba_t1",
+      "x": 22,
+      "y": 8,
+      "name": "新星选手",
+      "sprite": "char_young_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是新星选手！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "pikachu",
+          "level": 14
+        },
+        {
+          "species": "eevee",
+          "level": 14
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 700
+    },
+    {
+      "id": "ba_t2",
+      "x": 26,
+      "y": 12,
+      "name": "格斗家",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是格斗家！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "machoke",
+          "level": 20
+        },
+        {
+          "species": "hariyama",
+          "level": 20
+        },
+        {
+          "species": "primeape",
+          "level": 19
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1100
+    },
+    {
+      "id": "ba_t3",
+      "x": 8,
+      "y": 16,
+      "name": "元素使",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是元素使！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "ninetales",
+          "level": 24
+        },
+        {
+          "species": "jolteon",
+          "level": 24
+        },
+        {
+          "species": "vaporeon",
+          "level": 24
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1500
+    },
+    {
+      "id": "ba_t4",
+      "x": 24,
+      "y": 16,
+      "name": "竞技冠军代理",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "gym",
+      "lines_before": [
+        "我是竞技场最强守卫。",
+        "让我看看你的实力！"
+      ],
+      "lines_after": [
+        "竞技之证给你。真厉害！"
+      ],
+      "party": [
+        {
+          "species": "tyranitar",
+          "level": 35
+        },
+        {
+          "species": "metagross",
+          "level": 35
+        },
+        {
+          "species": "salamence",
+          "level": 35
+        },
+        {
+          "species": "garchomp",
+          "level": 36
+        }
+      ],
+      "flag": "beat_arena_champ",
+      "badge": "竞技之证",
+      "money": 3000
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 18,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "ba_i1",
+      "x": 16,
+      "y": 8,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_l",
+      "count": 1,
+      "flag": "item_ba_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ba_i2",
+      "x": 16,
+      "y": 16,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "level_stone_l",
+      "count": 1,
+      "flag": "item_ba_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ],
+  "id": "battle_arena"
+}

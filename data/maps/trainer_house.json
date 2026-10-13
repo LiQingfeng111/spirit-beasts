@@ -1,0 +1,411 @@
+{
+  "name": "训练家之家",
+  "bgm": "overworld",
+  "floor": [
+    0.4,
+    0.45,
+    0.4
+  ],
+  "path": [
+    0.75,
+    0.7,
+    0.5
+  ],
+  "tiles": [
+    "##############>>>>##############",
+    "#.............====.............#",
+    "#...............=..............#",
+    "#..GGGGGGGG.....=...GGGGGGGGG..#",
+    "#..GGGGGGGG.....=...GGGGGGGGG..#",
+    "#..GGGGGGGG.....=...GGGGGGGGG..#",
+    "#..GGGGGGGG.....=...GGGGGGGGG..#",
+    "#..GGGGGGGG.....=...GGGGGGGGG..#",
+    "#..GGGGGGGG.....=...GGGGGGGGG..#",
+    "#...............=..............#",
+    "#.............H.=..............#",
+    "#...............=..............#",
+    "#.============================.#",
+    "#...............=..............#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#...............=..............#",
+    "#.............====.............#",
+    "##############>>>>##############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    16,
+    12
+  ],
+  "encounter_rate": 0.05,
+  "encounters": {
+    "G": [
+      {
+        "species": "caterpie",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 24
+      },
+      {
+        "species": "weedle",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 20
+      },
+      {
+        "species": "pidgey",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 22
+      },
+      {
+        "species": "rattata",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 20
+      },
+      {
+        "species": "oddish",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 16
+      },
+      {
+        "species": "bellsprout",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 12
+      },
+      {
+        "species": "sentret",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 12
+      },
+      {
+        "species": "zigzagoon",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 12
+      },
+      {
+        "species": "wurmple",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 10
+      },
+      {
+        "species": "lotad",
+        "min_lv": 4,
+        "max_lv": 7,
+        "weight": 8
+      },
+      {
+        "species": "seedot",
+        "min_lv": 4,
+        "max_lv": 7,
+        "weight": 8
+      },
+      {
+        "species": "eevee",
+        "min_lv": 8,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "pichu",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 6
+      },
+      {
+        "species": "cleffa",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 5
+      },
+      {
+        "species": "igglybuff",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 5
+      },
+      {
+        "species": "togepi",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 4
+      },
+      {
+        "species": "riolu",
+        "min_lv": 10,
+        "max_lv": 14,
+        "weight": 3
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 15,
+      "y": 0,
+      "to": "dawn_town",
+      "tx": 20,
+      "ty": 26,
+      "label": "↑晨曦镇"
+    },
+    {
+      "x": 16,
+      "y": 0,
+      "to": "dawn_town",
+      "tx": 20,
+      "ty": 26,
+      "label": "↑晨曦镇"
+    },
+    {
+      "x": 15,
+      "y": 23,
+      "to": "stone_route",
+      "tx": 10,
+      "ty": 3,
+      "label": "↓石途"
+    },
+    {
+      "x": 16,
+      "y": 23,
+      "to": "stone_route",
+      "tx": 10,
+      "ty": 3,
+      "label": "↓石途"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "th_master",
+      "x": 12,
+      "y": 11,
+      "name": "训练大师",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "这里是训练家交流所。",
+        "和馆内训练家连战可快速升级。"
+      ]
+    },
+    {
+      "id": "th_healer",
+      "x": 8,
+      "y": 10,
+      "name": "常驻看护",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "随时恢复。"
+      ]
+    },
+    {
+      "id": "th_shop",
+      "x": 20,
+      "y": 12,
+      "name": "道具商人",
+      "sprite": "char_seller.png",
+      "kind": "seller",
+      "lines": [
+        "补给包走一波？"
+      ]
+    },
+    {
+      "id": "th_pc",
+      "x": 16,
+      "y": 10,
+      "name": "仓库终端",
+      "sprite": "char_npc_sheet.png",
+      "kind": "pc",
+      "lines": [
+        "叮。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "th_t1",
+      "x": 24,
+      "y": 8,
+      "name": "新人挑战者",
+      "sprite": "char_young_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是新人挑战者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "eevee",
+          "level": 10
+        },
+        {
+          "species": "pidgey",
+          "level": 9
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 400
+    },
+    {
+      "id": "th_t2",
+      "x": 6,
+      "y": 16,
+      "name": "中级训练家",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是中级训练家！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "ivysaur",
+          "level": 16
+        },
+        {
+          "species": "charmeleon",
+          "level": 16
+        },
+        {
+          "species": "wartortle",
+          "level": 16
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    },
+    {
+      "id": "th_t3",
+      "x": 22,
+      "y": 16,
+      "name": "精英候补",
+      "sprite": "char_grass_boss.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是精英候补！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "gardevoir",
+          "level": 28
+        },
+        {
+          "species": "lucario",
+          "level": 28
+        },
+        {
+          "species": "gengar",
+          "level": 27
+        },
+        {
+          "species": "dragonite",
+          "level": 30
+        }
+      ],
+      "flag": "beat_trainer_house",
+      "badge": "",
+      "money": 2000
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_flower.png",
+      "x": 10,
+      "y": 12,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 14,
+      "y": 13,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 18,
+      "y": 12,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 4,
+      "y": 4,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 26,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 17,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 25,
+      "y": 18,
+      "s": 0.28
+    }
+  ],
+  "spots": [
+    {
+      "id": "th_i1",
+      "x": 10,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_m",
+      "count": 2,
+      "flag": "item_th_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "th_i2",
+      "x": 26,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "level_stone",
+      "count": 3,
+      "flag": "item_th_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ],
+  "id": "trainer_house"
+}

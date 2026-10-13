@@ -1,0 +1,536 @@
+{
+  "name": "雾苇湿地",
+  "bgm": "overworld",
+  "floor": [
+    0.3,
+    0.45,
+    0.35
+  ],
+  "path": [
+    0.55,
+    0.55,
+    0.4
+  ],
+  "tiles": [
+    "########################################",
+    "#......................................#",
+    "#...................=..................#",
+    "#..GGGGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=...GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.WWWWWWW.GGGGGGGGGGGGG..#",
+    ">=..............WWWWWWW.GGGGGGGGGGGGG.=>",
+    ">=..............=======...............=>",
+    ">======================================>",
+    ">=..............=======...............=>",
+    "#...GGGGGGGGGGGGWW====WGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG.====GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG.====GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG.====GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG.====GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG.====GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG.====GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG.====GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG.====GGGGGGGGGGGGGGG..#",
+    "#.................====.................#",
+    "#.................====.................#",
+    "##################>>>>##################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    20,
+    10
+  ],
+  "encounter_rate": 0.18,
+  "encounters": {
+    "G": [
+      {
+        "species": "ekans",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 12
+      },
+      {
+        "species": "arbok",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "nidoran_f",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "nidoran_m",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "zubat",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 14
+      },
+      {
+        "species": "grimer",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "koffing",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "gulpin",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "swalot",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 3
+      },
+      {
+        "species": "seviper",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 6
+      },
+      {
+        "species": "croagunk",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 10
+      },
+      {
+        "species": "trubbish",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "skorupi",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "skrelp",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "mareanie",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "salandit",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 6
+      },
+      {
+        "species": "wooper",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 12
+      },
+      {
+        "species": "quagsire",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 39,
+      "y": 13,
+      "to": "quiet_village",
+      "tx": 2,
+      "ty": 14,
+      "label": "→静心村"
+    },
+    {
+      "x": 39,
+      "y": 14,
+      "to": "quiet_village",
+      "tx": 2,
+      "ty": 14,
+      "label": "→静心村"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "poison_swamp",
+      "tx": 36,
+      "ty": 16,
+      "label": "←毒雾沼泽"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "poison_swamp",
+      "tx": 36,
+      "ty": 16,
+      "label": "←毒雾沼泽"
+    },
+    {
+      "x": 19,
+      "y": 27,
+      "to": "windmill_farm",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓风车牧场"
+    },
+    {
+      "x": 20,
+      "y": 27,
+      "to": "windmill_farm",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓风车牧场"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "fm_guide",
+      "x": 12,
+      "y": 12,
+      "name": "湿地巡查",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "雾很大，别迷路。",
+        "毒系与水系混生。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "fm_t1",
+      "x": 28,
+      "y": 10,
+      "name": "沼泽忍者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是沼泽忍者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "arbok",
+          "level": 18
+        },
+        {
+          "species": "swalot",
+          "level": 18
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    },
+    {
+      "id": "fm_t2",
+      "x": 8,
+      "y": 18,
+      "name": "湿气研究员",
+      "sprite": "char_prof.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是湿气研究员！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "quagsire",
+          "level": 19
+        },
+        {
+          "species": "toxicroak",
+          "level": 20
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 950
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 10,
+      "y": 7,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 33,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 18,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 30,
+      "y": 20,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 17,
+      "y": 10,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 22,
+      "y": 10,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 17,
+      "y": 17,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "fm_f1",
+      "x": 15,
+      "y": 13,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 8,
+      "max_lv": 18
+    },
+    {
+      "id": "fm_i1",
+      "x": 6,
+      "y": 8,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "leaf_stone",
+      "count": 1,
+      "flag": "item_fm_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "fm_i2",
+      "x": 32,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 3,
+      "flag": "item_fm_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ],
+  "water": [
+    0.2,
+    0.45,
+    0.85
+  ],
+  "id": "foggy_marsh",
+  "notes": [
+    "湿地水道已架桥连通。"
+  ]
+}

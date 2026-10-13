@@ -1,0 +1,339 @@
+{
+  "id": "stone_route",
+  "name": "岩途",
+  "bgm": "overworld",
+  "floor": [
+    0.55,
+    0.5,
+    0.4
+  ],
+  "path": [
+    0.7,
+    0.62,
+    0.45
+  ],
+  "tiles": [
+    "#########>>>####################################",
+    "#........===...................................#",
+    "#.......................>......................#",
+    "#..............................................#",
+    "#..............................................#",
+    "#..............................................#",
+    "#.........GGGGGGG..............................#",
+    "#.........GGGGGGG..............................#",
+    "#.........GGGGGGG..............................#",
+    ">==============================================>",
+    ">==============================================>",
+    ">=..........................GGGGGGGGG.........=>",
+    "#...........................GGGGGGGGG..........#",
+    "#...........................GGGGGGGGG....>.....#",
+    "#...........................GGGGGGGGG..........#",
+    "#..............................................#",
+    "#..............................................#",
+    "#..............................................#",
+    "#..............................................#",
+    "################################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    2,
+    10
+  ],
+  "encounter_rate": 0.17,
+  "encounters": {
+    "G": [
+      {
+        "species": "spearow",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 18
+      },
+      {
+        "species": "ekans",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 15
+      },
+      {
+        "species": "mankey",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 15
+      },
+      {
+        "species": "sandshrew",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "growlithe",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "machop",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "geodude",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "pidgey",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 18
+      },
+      {
+        "species": "rattata",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 16
+      },
+      {
+        "species": "meowth",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "abra",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 4
+      },
+      {
+        "species": "magnemite",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "doduo",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "eevee",
+        "min_lv": 8,
+        "max_lv": 12,
+        "weight": 3
+      },
+      {
+        "species": "snubbull",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 6
+      },
+      {
+        "species": "houndour",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 5
+      },
+      {
+        "species": "poochyena",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "zigzagoon",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 12
+      },
+      {
+        "species": "electrike",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "plusle",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 4
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 1,
+      "y": 10,
+      "to": "dawn_town",
+      "tx": 37,
+      "ty": 13,
+      "label": "←晨曦镇"
+    },
+    {
+      "x": 46,
+      "y": 10,
+      "to": "lake_haven",
+      "tx": 3,
+      "ty": 12,
+      "label": "→湖畔镇"
+    },
+    {
+      "x": 24,
+      "y": 2,
+      "to": "moon_cave",
+      "tx": 8,
+      "ty": 12,
+      "label": "↑月影洞窟"
+    },
+    {
+      "x": 41,
+      "y": 13,
+      "to": "echo_canyon",
+      "tx": 2,
+      "ty": 14,
+      "label": "→回声峡谷"
+    },
+    {
+      "x": 10,
+      "y": 1,
+      "to": "trainer_house",
+      "tx": 16,
+      "ty": 22,
+      "label": "↑训练家之家"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "hiker",
+      "x": 20,
+      "y": 10,
+      "name": "登山者",
+      "sprite": "npc.png",
+      "kind": "talk",
+      "lines": [
+        "岩途风大，草里藏着火系灵兽。",
+        "北边洞窟很凉快。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "t1",
+      "x": 14,
+      "y": 8,
+      "name": "短跑少年",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "lines_before": [
+        "比比速度！"
+      ],
+      "lines_after": [
+        "好快！"
+      ],
+      "party": [
+        {
+          "species": "pidgey",
+          "level": 9
+        },
+        {
+          "species": "growlithe",
+          "level": 10
+        }
+      ],
+      "money": 400
+    },
+    {
+      "id": "t2",
+      "x": 34,
+      "y": 12,
+      "name": "火系训练家",
+      "sprite": "char_grass_boss.png",
+      "kind": "trainer",
+      "lines_before": [
+        "感受火焰！"
+      ],
+      "lines_after": [
+        "熄灭了……"
+      ],
+      "party": [
+        {
+          "species": "charmander",
+          "level": 10
+        },
+        {
+          "species": "charmeleon",
+          "level": 12
+        }
+      ],
+      "money": 500
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 8,
+      "y": 7,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 18,
+      "y": 7,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 30,
+      "y": 7,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 40,
+      "y": 7,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_ruin_pillar.png",
+      "x": 24,
+      "y": 5,
+      "s": 0.28
+    }
+  ],
+  "spots": [
+    {
+      "id": "stone_route_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_stone_route_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "stone_route_item2",
+      "x": 40,
+      "y": 12,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_stone_route_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

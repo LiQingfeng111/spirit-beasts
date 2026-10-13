@@ -1,0 +1,388 @@
+{
+  "name": "回声峡谷",
+  "bgm": "overworld",
+  "floor": [
+    0.45,
+    0.4,
+    0.3
+  ],
+  "path": [
+    0.7,
+    0.6,
+    0.4
+  ],
+  "tiles": [
+    "####################>>>>####################",
+    "#...................====...................#",
+    "#.....................=....................#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    ">=.GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG.=>",
+    ">=....................=...................=>",
+    ">==========================================>",
+    ">=....................=...................=>",
+    "#...GGGGGGGGGGGGGGG...=...GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG...=...GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG...=...GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG...=...GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG...=...GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG...=...GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG...=...GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG...=...GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG...=...GGGGGGGGGGGGGGG..#",
+    "#.....................=....................#",
+    "#..........................................#",
+    "############################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    12,
+    14
+  ],
+  "encounter_rate": 0.17,
+  "encounters": {
+    "G": [
+      {
+        "species": "spearow",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 12
+      },
+      {
+        "species": "fearow",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "mankey",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "machop",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "geodude",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 14
+      },
+      {
+        "species": "onix",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "rhyhorn",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "skarmory",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "swablu",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "altaria",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "numel",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "camerupt",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 3
+      },
+      {
+        "species": "spinda",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 8
+      },
+      {
+        "species": "absol",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 3
+      },
+      {
+        "species": "bagon",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 3
+      },
+      {
+        "species": "gible",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 3
+      },
+      {
+        "species": "larvitar",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 3
+      },
+      {
+        "species": "rufflet",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 13,
+      "to": "stone_route",
+      "tx": 40,
+      "ty": 13,
+      "label": "←石途"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "stone_route",
+      "tx": 40,
+      "ty": 13,
+      "label": "←石途"
+    },
+    {
+      "x": 43,
+      "y": 13,
+      "to": "desert_oasis",
+      "tx": 2,
+      "ty": 14,
+      "label": "→沙漠绿洲"
+    },
+    {
+      "x": 43,
+      "y": 14,
+      "to": "desert_oasis",
+      "tx": 2,
+      "ty": 14,
+      "label": "→沙漠绿洲"
+    },
+    {
+      "x": 21,
+      "y": 0,
+      "to": "storm_ridge",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑风暴脊"
+    },
+    {
+      "x": 22,
+      "y": 0,
+      "to": "storm_ridge",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑风暴脊"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ec_guide",
+      "x": 16,
+      "y": 13,
+      "name": "峡谷向导",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "大喊一声能听到三重回声。",
+        "东去沙漠，西回石途。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ec_t1",
+      "x": 32,
+      "y": 10,
+      "name": "攀岩者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是攀岩者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "onix",
+          "level": 18
+        },
+        {
+          "species": "golem",
+          "level": 19
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    },
+    {
+      "id": "ec_t2",
+      "x": 8,
+      "y": 18,
+      "name": "考古队",
+      "sprite": "char_prof.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是考古队！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "kabuto",
+          "level": 17
+        },
+        {
+          "species": "omanyte",
+          "level": 17
+        },
+        {
+          "species": "aerodactyl",
+          "level": 20
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1000
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 12,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 36,
+      "y": 9,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 19,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 35,
+      "y": 22,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 20,
+      "y": 12,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "ec_i1",
+      "x": 10,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "kings_rock",
+      "count": 1,
+      "flag": "item_ec_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ec_i2",
+      "x": 34,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_m",
+      "count": 1,
+      "flag": "item_ec_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ec_lg",
+      "x": 22,
+      "y": 8,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "regirock"
+      ],
+      "min_lv": 50,
+      "max_lv": 55,
+      "flag": "legend_ec_lg",
+      "lines": [
+        "石壁上的文字发光……",
+        "雷吉洛克！"
+      ]
+    }
+  ],
+  "id": "echo_canyon"
+}

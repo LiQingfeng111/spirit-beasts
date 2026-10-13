@@ -1,0 +1,415 @@
+{
+  "name": "花瓣林",
+  "bgm": "overworld",
+  "floor": [
+    0.35,
+    0.6,
+    0.35
+  ],
+  "path": [
+    0.75,
+    0.65,
+    0.45
+  ],
+  "tiles": [
+    "##################>>>>##################",
+    "#.................====.................#",
+    "#...................=..................#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    ">=.GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG.=>",
+    ">=..................=.................=>",
+    ">======================================>",
+    ">=..................=.................=>",
+    "#...GGGGGGGGGGGGG...=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG...=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG...=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG...=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG...=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG...=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG...=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG...=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG...=.GGGGGGGGGGGGGGG..#",
+    "#...................=..................#",
+    "#......................................#",
+    "########################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    20,
+    14
+  ],
+  "encounter_rate": 0.17,
+  "encounters": {
+    "G": [
+      {
+        "species": "caterpie",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 14
+      },
+      {
+        "species": "metapod",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "weedle",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 12
+      },
+      {
+        "species": "kakuna",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "oddish",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 14
+      },
+      {
+        "species": "gloom",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 6
+      },
+      {
+        "species": "paras",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 12
+      },
+      {
+        "species": "venonat",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 10
+      },
+      {
+        "species": "pineco",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "spinarak",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "ariados",
+        "min_lv": 10,
+        "max_lv": 15,
+        "weight": 4
+      },
+      {
+        "species": "heracross",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 3
+      },
+      {
+        "species": "pinsir",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 3
+      },
+      {
+        "species": "butterfree",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 5
+      },
+      {
+        "species": "beedrill",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 5
+      },
+      {
+        "species": "shroomish",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 10
+      },
+      {
+        "species": "breloom",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 3
+      },
+      {
+        "species": "nuzleaf",
+        "min_lv": 10,
+        "max_lv": 15,
+        "weight": 6
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 13,
+      "to": "quiet_village",
+      "tx": 37,
+      "ty": 13,
+      "label": "←静心村"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "quiet_village",
+      "tx": 37,
+      "ty": 13,
+      "label": "←静心村"
+    },
+    {
+      "x": 39,
+      "y": 13,
+      "to": "mist_grove",
+      "tx": 2,
+      "ty": 14,
+      "label": "→迷雾林间"
+    },
+    {
+      "x": 39,
+      "y": 14,
+      "to": "mist_grove",
+      "tx": 2,
+      "ty": 14,
+      "label": "→迷雾林间"
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "to": "berry_orchard",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑树果园"
+    },
+    {
+      "x": 20,
+      "y": 0,
+      "to": "berry_orchard",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑树果园"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "pg_botanist",
+      "x": 14,
+      "y": 13,
+      "name": "植物学家",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "花瓣林四季都有花香。",
+        "草系与虫系很常见。",
+        "可接到树果园与迷雾。"
+      ]
+    },
+    {
+      "id": "pg_healer",
+      "x": 10,
+      "y": 12,
+      "name": "巡林员",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "受伤了就休息吧。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "pg_t1",
+      "x": 28,
+      "y": 10,
+      "name": "花童",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是花童！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "roselia",
+          "level": 12
+        },
+        {
+          "species": "cherubi",
+          "level": 11
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 550
+    },
+    {
+      "id": "pg_t2",
+      "x": 8,
+      "y": 18,
+      "name": "虫捕少年",
+      "sprite": "char_young_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是虫捕少年！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "butterfree",
+          "level": 13
+        },
+        {
+          "species": "beautifly",
+          "level": 12
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 500
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 10,
+      "y": 7,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 26,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 32,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 18,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 14,
+      "y": 20,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 18,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 34,
+      "y": 21,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 16,
+      "y": 14,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 18,
+      "y": 15,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 20,
+      "y": 14,
+      "s": 0.2,
+      "block": false
+    }
+  ],
+  "spots": [
+    {
+      "id": "pg_i1",
+      "x": 12,
+      "y": 8,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "leaf_stone",
+      "count": 1,
+      "flag": "item_pg_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "pg_i2",
+      "x": 30,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 2,
+      "flag": "item_pg_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "pg_i3",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_pg_i3",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ],
+  "id": "petal_grove"
+}

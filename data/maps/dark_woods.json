@@ -1,0 +1,411 @@
+{
+  "name": "暗影林",
+  "bgm": "cave",
+  "floor": [
+    0.12,
+    0.18,
+    0.14
+  ],
+  "path": [
+    0.25,
+    0.3,
+    0.22
+  ],
+  "tiles": [
+    "#################>>>>###################",
+    "#................====..................#",
+    "#...................=..................#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.....=.GGGGGGGGGGGGGGG..#",
+    "#...................=.................=>",
+    "#.=================================>===>",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG.=>",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG.=>",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGG>G..#",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG..#",
+    "#...................=..................#",
+    "#................====..................#",
+    "#################>>>>###################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    20,
+    14
+  ],
+  "encounter_rate": 0.2,
+  "encounters": {
+    "G": [
+      {
+        "species": "murkrow",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 16
+      },
+      {
+        "species": "houndour",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 16
+      },
+      {
+        "species": "sableye",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "purrloin",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "gastly",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 18
+      },
+      {
+        "species": "shuppet",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "umbreon",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "zorua",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "haunter",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "misdreavus",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "banette",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "duskull",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "dusclops",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "drifloon",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "spiritomb",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "yamask",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "litwick",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "phantump",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "pumpkaboo",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "mimikyu",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 18,
+      "y": 0,
+      "to": "poison_swamp",
+      "tx": 18,
+      "ty": 23,
+      "label": "↑毒雾沼泽"
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "to": "poison_swamp",
+      "tx": 18,
+      "ty": 23,
+      "label": "↑毒雾沼泽"
+    },
+    {
+      "x": 39,
+      "y": 14,
+      "to": "berry_orchard",
+      "tx": 2,
+      "ty": 12,
+      "label": "→树果园"
+    },
+    {
+      "x": 39,
+      "y": 15,
+      "to": "berry_orchard",
+      "tx": 2,
+      "ty": 12,
+      "label": "→树果园"
+    },
+    {
+      "x": 18,
+      "y": 27,
+      "to": "spirit_shrine",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓圣灵祠"
+    },
+    {
+      "x": 19,
+      "y": 27,
+      "to": "spirit_shrine",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓圣灵祠"
+    },
+    {
+      "x": 35,
+      "y": 14,
+      "to": "moonlight_ridge",
+      "tx": 2,
+      "ty": 14,
+      "label": "→月光岭"
+    },
+    {
+      "x": 35,
+      "y": 18,
+      "to": "mirror_cave",
+      "tx": 2,
+      "ty": 13,
+      "label": "→镜面洞窟"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "dw_witch",
+      "x": 16,
+      "y": 13,
+      "name": "林巫",
+      "sprite": "char_girl.png",
+      "kind": "talk",
+      "lines": [
+        "别在夜里吹口哨。",
+        "南边是圣灵祠，能净化心神。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "dw_t1",
+      "x": 28,
+      "y": 10,
+      "name": "暗影猎人",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是暗影猎人！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "houndour",
+          "level": 15
+        },
+        {
+          "species": "murkrow",
+          "level": 15
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    },
+    {
+      "id": "dw_t2",
+      "x": 10,
+      "y": 18,
+      "name": "黑夜魔术师",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是黑夜魔术师！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "gastly",
+          "level": 14
+        },
+        {
+          "species": "haunter",
+          "level": 16
+        },
+        {
+          "species": "shuppet",
+          "level": 15
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 950
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 9,
+      "y": 8,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 12,
+      "y": 4,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 26,
+      "y": 5,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 32,
+      "y": 8,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 35,
+      "y": 6,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 17,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 14,
+      "y": 20,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 18,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 33,
+      "y": 22,
+      "s": 0.3
+    }
+  ],
+  "id": "dark_woods",
+  "spots": [
+    {
+      "id": "dark_woods_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_dark_woods_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "dark_woods_item2",
+      "x": 32,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_dark_woods_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

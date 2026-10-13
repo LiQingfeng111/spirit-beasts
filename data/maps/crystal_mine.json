@@ -1,0 +1,368 @@
+{
+  "name": "晶矿坑道",
+  "bgm": "cave",
+  "floor": [
+    0.25,
+    0.28,
+    0.32
+  ],
+  "path": [
+    0.5,
+    0.5,
+    0.48
+  ],
+  "tiles": [
+    "#################>>>>#################",
+    "#................====................#",
+    "#..................=.................#",
+    "#..GGGGGGGGGG......=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG......=..GGGGGGGGGGGGG..#",
+    "#..................=.................#",
+    "#..................=.................#",
+    "#.==================================.#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#..................=.................#",
+    "#................====................#",
+    "#################>>>>#################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    13
+  ],
+  "encounter_rate": 0.18,
+  "encounters": {
+    "G": [
+      {
+        "species": "zubat",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 22
+      },
+      {
+        "species": "geodude",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 20
+      },
+      {
+        "species": "onix",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "machop",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "cubone",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "rhyhorn",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "aron",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "mawile",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 6
+      },
+      {
+        "species": "sableye",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "makuhita",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "nosepass",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 6
+      },
+      {
+        "species": "whismur",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "loudred",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "roggenrola",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "woobat",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "drilbur",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "axew",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 3
+      },
+      {
+        "species": "deino",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 2
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 18,
+      "y": 0,
+      "to": "frost_peak",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑霜雪峰"
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "to": "frost_peak",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑霜雪峰"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "crystal_falls",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓晶辉瀑"
+    },
+    {
+      "x": 19,
+      "y": 25,
+      "to": "crystal_falls",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓晶辉瀑"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "cm_miner",
+      "x": 14,
+      "y": 12,
+      "name": "矿工",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "坑道里有发光的石头。",
+        "北连霜雪峰，南回晶辉瀑。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "cm_t1",
+      "x": 26,
+      "y": 8,
+      "name": "矿坑拳手",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是矿坑拳手！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "golem",
+          "level": 22
+        },
+        {
+          "species": "machoke",
+          "level": 21
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1100
+    },
+    {
+      "id": "cm_t2",
+      "x": 10,
+      "y": 18,
+      "name": "宝石收藏家",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是宝石收藏家！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "carbink",
+          "level": 20
+        },
+        {
+          "species": "sableye",
+          "level": 20
+        },
+        {
+          "species": "mawile",
+          "level": 21
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1200
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 9,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 24,
+      "y": 4,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 16,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 22,
+      "y": 17,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 20,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 16,
+      "y": 12,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "cm_i1",
+      "x": 8,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "moon_stone",
+      "count": 1,
+      "flag": "item_cm_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "cm_i2",
+      "x": 30,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "level_stone_m",
+      "count": 1,
+      "flag": "item_cm_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "cm_i3",
+      "x": 20,
+      "y": 8,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "shiny_stone",
+      "count": 1,
+      "flag": "item_cm_i3",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ],
+  "id": "crystal_mine"
+}

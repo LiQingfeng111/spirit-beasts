@@ -1,0 +1,353 @@
+{
+  "name": "飞瀑洞",
+  "bgm": "cave",
+  "floor": [
+    0.25,
+    0.4,
+    0.55
+  ],
+  "path": [
+    0.45,
+    0.55,
+    0.6
+  ],
+  "tiles": [
+    "##################################",
+    "#................................#",
+    "#................=...............#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#................=GGGGGGGGGGGGG.=>",
+    "#................=..............=>",
+    "#.===============================>",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG.=>",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#................=...............#",
+    "#..............====..............#",
+    "###############>>>>###############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    17,
+    12
+  ],
+  "encounter_rate": 0.17,
+  "encounters": {
+    "G": [
+      {
+        "species": "zubat",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 22
+      },
+      {
+        "species": "geodude",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 20
+      },
+      {
+        "species": "wooper",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "whismur",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "makuhita",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "aron",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "omanyte",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "kabuto",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "onix",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "machop",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "cubone",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "rhyhorn",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "mawile",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 5
+      },
+      {
+        "species": "sableye",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 5
+      },
+      {
+        "species": "nosepass",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 6
+      },
+      {
+        "species": "loudred",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "roggenrola",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "woobat",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "drilbur",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "axew",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 3
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 33,
+      "y": 11,
+      "to": "crystal_falls",
+      "tx": 2,
+      "ty": 14,
+      "label": "→晶辉瀑"
+    },
+    {
+      "x": 33,
+      "y": 12,
+      "to": "crystal_falls",
+      "tx": 2,
+      "ty": 14,
+      "label": "→晶辉瀑"
+    },
+    {
+      "x": 16,
+      "y": 23,
+      "to": "lake_haven",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓湖憩镇"
+    },
+    {
+      "x": 17,
+      "y": 23,
+      "to": "lake_haven",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓湖憩镇"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "wc_explorer",
+      "x": 12,
+      "y": 11,
+      "name": "洞穴探险家",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "瀑布后面有洞！",
+        "化石宝可梦的传说……"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "wc_t1",
+      "x": 24,
+      "y": 8,
+      "name": "化石博士助手",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是化石博士助手！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "omanyte",
+          "level": 16
+        },
+        {
+          "species": "kabuto",
+          "level": 16
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    },
+    {
+      "id": "wc_t2",
+      "x": 10,
+      "y": 16,
+      "name": "回声女孩",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是回声女孩！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "whismur",
+          "level": 14
+        },
+        {
+          "species": "loudred",
+          "level": 16
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 800
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 4,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 9,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 22,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 15,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 20,
+      "y": 16,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 27,
+      "y": 18,
+      "s": 0.26
+    }
+  ],
+  "id": "waterfall_cave",
+  "spots": [
+    {
+      "id": "waterfall_cave_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_waterfall_cave_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "waterfall_cave_item2",
+      "x": 26,
+      "y": 16,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_waterfall_cave_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

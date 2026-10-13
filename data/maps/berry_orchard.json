@@ -1,0 +1,445 @@
+{
+  "name": "树果园",
+  "bgm": "overworld",
+  "floor": [
+    0.28,
+    0.55,
+    0.28
+  ],
+  "path": [
+    0.72,
+    0.55,
+    0.35
+  ],
+  "tiles": [
+    "####################################",
+    "#..................................#",
+    "#.................=................#",
+    "#.................=................#",
+    "#...GGGGGGGGG.....=...GGGGGGGGG....#",
+    "#...GGGGGGGGG.....=...GGGGGGGGG....#",
+    "#...GGGGGGGGG.....=...GGGGGGGGG....#",
+    "#...GGGGGGGGG.....=...GGGGGGGGG....#",
+    "#...GGGGGGGGG.....=...GGGGGGGGG....#",
+    "#...GGGGGGGGG.....=...GGGGGGGGG....#",
+    "#...GGGGGGGGG.....=...GGGGGGGGG....#",
+    "#.................=...............=>",
+    ">=................=...............=>",
+    ">==================================>",
+    ">=................=...............=>",
+    ">=..GGGGGGGGGGG...=.GGGGGGGGGGGG..=>",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGG...#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGG...#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGG...#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGG...#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGG...#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGG...#",
+    "#.................=................#",
+    "#.................=................#",
+    "#...............======.............#",
+    "################>>>>>>##############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    13
+  ],
+  "encounter_rate": 0.16,
+  "encounters": {
+    "G": [
+      {
+        "species": "oddish",
+        "min_lv": 5,
+        "max_lv": 9,
+        "weight": 28
+      },
+      {
+        "species": "bellsprout",
+        "min_lv": 5,
+        "max_lv": 9,
+        "weight": 24
+      },
+      {
+        "species": "cherubi",
+        "min_lv": 4,
+        "max_lv": 8,
+        "weight": 18
+      },
+      {
+        "species": "bounsweet",
+        "min_lv": 4,
+        "max_lv": 8,
+        "weight": 16
+      },
+      {
+        "species": "petilil",
+        "min_lv": 6,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "burmy",
+        "min_lv": 5,
+        "max_lv": 9,
+        "weight": 10
+      },
+      {
+        "species": "combee",
+        "min_lv": 5,
+        "max_lv": 9,
+        "weight": 10
+      },
+      {
+        "species": "caterpie",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 14
+      },
+      {
+        "species": "metapod",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "weedle",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 12
+      },
+      {
+        "species": "kakuna",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "gloom",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 6
+      },
+      {
+        "species": "paras",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 12
+      },
+      {
+        "species": "venonat",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 10
+      },
+      {
+        "species": "pineco",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "spinarak",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "ariados",
+        "min_lv": 10,
+        "max_lv": 15,
+        "weight": 4
+      },
+      {
+        "species": "heracross",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 3
+      },
+      {
+        "species": "pinsir",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 3
+      },
+      {
+        "species": "butterfree",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 5
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 35,
+      "y": 12,
+      "to": "mist_grove",
+      "tx": 2,
+      "ty": 13,
+      "label": "→迷雾林间"
+    },
+    {
+      "x": 35,
+      "y": 13,
+      "to": "mist_grove",
+      "tx": 2,
+      "ty": 14,
+      "label": "→迷雾林间"
+    },
+    {
+      "x": 35,
+      "y": 14,
+      "to": "mist_grove",
+      "tx": 2,
+      "ty": 15,
+      "label": "→迷雾林间"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "dark_woods",
+      "tx": 37,
+      "ty": 14,
+      "label": "←暗影林"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "dark_woods",
+      "tx": 37,
+      "ty": 14,
+      "label": "←暗影林"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "petal_grove",
+      "tx": 20,
+      "ty": 2,
+      "label": "↓花瓣林"
+    },
+    {
+      "x": 20,
+      "y": 25,
+      "to": "silent_lake",
+      "tx": 21,
+      "ty": 2,
+      "label": "↓静谧湖"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "gardener",
+      "x": 17,
+      "y": 10,
+      "name": "园丁草莓",
+      "sprite": "char_young_girl.png",
+      "kind": "talk",
+      "lines": [
+        "这里是草莓熊赞助的树果园！",
+        "草系小精灵特别多，慢慢逛吧。"
+      ]
+    },
+    {
+      "id": "orchard_heal",
+      "x": 14,
+      "y": 10,
+      "name": "园丁护士",
+      "sprite": "char_healer.png",
+      "kind": "heal",
+      "lines": [
+        "在树荫下休息一下吧。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "orchard_t1",
+      "x": 10,
+      "y": 14,
+      "name": "园丁学徒",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "lines_before": [
+        "树果成熟了，先来切磋！"
+      ],
+      "lines_after": [
+        "你比果子还甜……等等，是更强。"
+      ],
+      "party": [
+        {
+          "species": "oddish",
+          "level": 8
+        },
+        {
+          "species": "bounsweet",
+          "level": 9
+        }
+      ],
+      "money": 350
+    },
+    {
+      "id": "gym3",
+      "x": 18,
+      "y": 8,
+      "name": "翠叶馆主·芽萌",
+      "sprite": "char_grass_boss.png",
+      "kind": "gym",
+      "flag": "beat_gym3",
+      "badge": "翠叶徽章",
+      "money": 2000,
+      "lines_before": [
+        "树果园的翠叶馆主芽萌！",
+        "草木之力，会让你重新认识自然。"
+      ],
+      "lines_after": [
+        "你的羁绊很强……收下翠叶徽章！",
+        "东边阳光草甸通向古代遗迹，那里有超能馆。"
+      ],
+      "party": [
+        {
+          "species": "oddish",
+          "level": 18
+        },
+        {
+          "species": "bounsweet",
+          "level": 19
+        },
+        {
+          "species": "petilil",
+          "level": 20
+        },
+        {
+          "species": "ivysaur",
+          "level": 22
+        }
+      ]
+    },
+    {
+      "id": "orchard_t2",
+      "x": 26,
+      "y": 18,
+      "name": "采果少女",
+      "sprite": "char_young_girl.png",
+      "kind": "trainer",
+      "flag": "beat_orchard_t2",
+      "money": 450,
+      "lines_before": [
+        "不许踩我的树果！"
+      ],
+      "lines_after": [
+        "……好吧你赢了。"
+      ],
+      "party": [
+        {
+          "species": "cherubi",
+          "level": 14
+        },
+        {
+          "species": "oddish",
+          "level": 15
+        }
+      ]
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 9,
+      "y": 6,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 24,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 7,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 17,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 12,
+      "y": 18,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 25,
+      "y": 16,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 29,
+      "y": 19,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 16,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 18,
+      "y": 18,
+      "s": 0.28
+    }
+  ],
+  "region": "西境",
+  "world_pos": [
+    8,
+    14
+  ],
+  "id": "berry_orchard",
+  "spots": [
+    {
+      "id": "berry_orchard_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_berry_orchard_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "berry_orchard_item2",
+      "x": 28,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_berry_orchard_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

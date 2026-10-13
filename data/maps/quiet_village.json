@@ -1,0 +1,445 @@
+{
+  "name": "静心村",
+  "bgm": "overworld",
+  "floor": [
+    0.35,
+    0.55,
+    0.38
+  ],
+  "path": [
+    0.75,
+    0.65,
+    0.45
+  ],
+  "tiles": [
+    "########################################",
+    "#......................................#",
+    "#...................=..................#",
+    "#...................=..................#",
+    "#...GGGGGGG.........=.......GGGGGGGG...#",
+    "#...GGGGGGG.........=.......GGGGGGGG...#",
+    "#...GGGGGGG.........=.......GGGGGGGG...#",
+    "#...GGGGGGG.........=.......GGGGGGGG...#",
+    "#...GGGGGGG.........=.......GGGGGGGG...#",
+    "#...GGGGGGG.........=.......GGGGGGGG...#",
+    "#...................=.......GGGGGGGG...#",
+    "#...................=..................#",
+    ">=..................=.................=>",
+    ">=..................=.................=>",
+    ">======================================>",
+    ">=..................=.................=>",
+    ">=..................=..................#",
+    ">=..................=.....GGGGGGGGGG...#",
+    ">=...GGGGGGGGGG.....=.....GGGGGGGGGG...#",
+    "#....GGGGGGGGGG.....=.....GGGGGGGGGG...#",
+    "#....GGGGGGGGGG.....=.....GGGGGGGGGG...#",
+    "#....GGGGGGGGGG.....=.....GGGGGGGGGG...#",
+    "#....GGGGGGGGGG.....=.....GGGGGGGGGG...#",
+    "#....GGGGGGGGGG.....=.....GGGGGGGGGG...#",
+    "#...................=..................#",
+    "#...................=..................#",
+    "#.................====.................#",
+    "##################>>>>##################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    20,
+    14
+  ],
+  "encounter_rate": 0.08,
+  "encounters": {
+    "G": [
+      {
+        "species": "rattata",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 28
+      },
+      {
+        "species": "pidgey",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 24
+      },
+      {
+        "species": "sentret",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 18
+      },
+      {
+        "species": "zigzagoon",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 16
+      },
+      {
+        "species": "eevee",
+        "min_lv": 5,
+        "max_lv": 8,
+        "weight": 6
+      },
+      {
+        "species": "meowth",
+        "min_lv": 4,
+        "max_lv": 7,
+        "weight": 10
+      },
+      {
+        "species": "caterpie",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 24
+      },
+      {
+        "species": "weedle",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 20
+      },
+      {
+        "species": "oddish",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 16
+      },
+      {
+        "species": "bellsprout",
+        "min_lv": 3,
+        "max_lv": 7,
+        "weight": 12
+      },
+      {
+        "species": "wurmple",
+        "min_lv": 3,
+        "max_lv": 6,
+        "weight": 10
+      },
+      {
+        "species": "lotad",
+        "min_lv": 4,
+        "max_lv": 7,
+        "weight": 8
+      },
+      {
+        "species": "seedot",
+        "min_lv": 4,
+        "max_lv": 7,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 39,
+      "y": 13,
+      "to": "mist_grove",
+      "tx": 2,
+      "ty": 13,
+      "label": "→迷雾林间"
+    },
+    {
+      "x": 39,
+      "y": 14,
+      "to": "mist_grove",
+      "tx": 2,
+      "ty": 13,
+      "label": "→迷雾林间"
+    },
+    {
+      "x": 19,
+      "y": 27,
+      "to": "windmill_farm",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓风车牧场"
+    },
+    {
+      "x": 20,
+      "y": 27,
+      "to": "windmill_farm",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓风车牧场"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "poison_swamp",
+      "tx": 34,
+      "ty": 12,
+      "label": "←毒雾沼泽"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "poison_swamp",
+      "tx": 34,
+      "ty": 12,
+      "label": "←毒雾沼泽"
+    },
+    {
+      "x": 38,
+      "y": 13,
+      "to": "petal_grove",
+      "tx": 2,
+      "ty": 14,
+      "label": "→花瓣林"
+    },
+    {
+      "x": 38,
+      "y": 14,
+      "to": "petal_grove",
+      "tx": 2,
+      "ty": 14,
+      "label": "→花瓣林"
+    },
+    {
+      "x": 1,
+      "y": 16,
+      "to": "harvest_town",
+      "tx": 36,
+      "ty": 13,
+      "label": "←丰收镇"
+    },
+    {
+      "x": 1,
+      "y": 17,
+      "to": "harvest_town",
+      "tx": 36,
+      "ty": 13,
+      "label": "←丰收镇"
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "to": "foggy_marsh",
+      "tx": 38,
+      "ty": 14,
+      "label": "←雾苇湿地"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "qv_elder",
+      "x": 14,
+      "y": 12,
+      "name": "村长",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "静心村欢迎旅人。",
+        "西边沼泽有毒属性宝可梦，小心。",
+        "南边风车牧场可以遇到一般与飞行系。"
+      ]
+    },
+    {
+      "id": "qv_nurse",
+      "x": 10,
+      "y": 11,
+      "name": "看护员",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "需要恢复的话，随时来找我。"
+      ]
+    },
+    {
+      "id": "qv_shop",
+      "x": 24,
+      "y": 15,
+      "name": "杂货商",
+      "sprite": "char_seller.png",
+      "kind": "seller",
+      "lines": [
+        "本村特产树果干，不过游戏里先当气氛组吧。"
+      ]
+    },
+    {
+      "id": "qv_kid",
+      "x": 18,
+      "y": 16,
+      "name": "小孩",
+      "sprite": "char_young_girl.png",
+      "kind": "talk",
+      "lines": [
+        "我在草丛里见到过伊布！",
+        "据说很稀有哦。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "qv_t1",
+      "x": 30,
+      "y": 12,
+      "name": "悠闲少年",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是悠闲少年！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "eevee",
+          "level": 8
+        },
+        {
+          "species": "sentret",
+          "level": 7
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 400
+    },
+    {
+      "id": "qv_t2",
+      "x": 8,
+      "y": 18,
+      "name": "村口守卫",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是村口守卫！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "growlithe",
+          "level": 9
+        },
+        {
+          "species": "machop",
+          "level": 8
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 500
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 9,
+      "y": 7,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 30,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 33,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 7,
+      "y": 19,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 12,
+      "y": 21,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 19,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 32,
+      "y": 22,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 16,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 22,
+      "y": 20,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 15,
+      "y": 13,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 17,
+      "y": 14,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 21,
+      "y": 13,
+      "s": 0.2,
+      "block": false
+    }
+  ],
+  "id": "quiet_village",
+  "spots": [
+    {
+      "id": "quiet_village_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_quiet_village_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "quiet_village_item2",
+      "x": 32,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_quiet_village_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

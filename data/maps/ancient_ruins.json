@@ -1,0 +1,422 @@
+{
+  "name": "古代遗迹",
+  "bgm": "overworld",
+  "floor": [
+    0.42,
+    0.38,
+    0.32
+  ],
+  "path": [
+    0.62,
+    0.55,
+    0.4
+  ],
+  "tiles": [
+    "##################################",
+    "#................................#",
+    "#.......=........=........=......#",
+    "#.......=........=........=......#",
+    "#.......=........=........=......#",
+    "#.......=........=........=......#",
+    "#.......=........=........=......#",
+    "#.......=........=........=......#",
+    "#.==============================.#",
+    "#.......=........=........=......#",
+    "#.......=.GGGGGG.=........=......#",
+    "#.......=.GGGGGG.=........=......#",
+    ">=......=.GGGGGG.=........=......#",
+    ">=......=........=........=......#",
+    ">===============================.#",
+    ">=......=........=........=.....=>",
+    ">=......=........=.GGGGGG.=.....=>",
+    "#.......=........=.GGGGGG.=.....=>",
+    "#.......=........=.GGGGGG.=......#",
+    "#.......=........=........=......#",
+    "#.==============================.#",
+    "#.......=........=........=......#",
+    "#..GGGGG=........=........=......#",
+    "#..GGGGG=........=........=......#",
+    "#..GGGGG=........=........=......#",
+    "#..GGGGG=........=........=......#",
+    "#..............=====.............#",
+    "###############>>>>>##############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    4,
+    14
+  ],
+  "encounter_rate": 0.15,
+  "encounters": {
+    "G": [
+      {
+        "species": "geodude",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 24
+      },
+      {
+        "species": "zubat",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 22
+      },
+      {
+        "species": "baltoy",
+        "min_lv": 12,
+        "max_lv": 17,
+        "weight": 16
+      },
+      {
+        "species": "duskull",
+        "min_lv": 13,
+        "max_lv": 18,
+        "weight": 14
+      },
+      {
+        "species": "elgyem",
+        "min_lv": 14,
+        "max_lv": 19,
+        "weight": 10
+      },
+      {
+        "species": "unown",
+        "min_lv": 15,
+        "max_lv": 25,
+        "weight": 6
+      },
+      {
+        "species": "bronzor",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 10
+      },
+      {
+        "species": "sigilyph",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 6
+      },
+      {
+        "species": "onix",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "machop",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "cubone",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "rhyhorn",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "aron",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "mawile",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 5
+      },
+      {
+        "species": "sableye",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 5
+      },
+      {
+        "species": "makuhita",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "nosepass",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 6
+      },
+      {
+        "species": "whismur",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "loudred",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "roggenrola",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 13,
+      "to": "sun_meadow",
+      "tx": 37,
+      "ty": 14,
+      "label": "→阳光草甸"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "sun_meadow",
+      "tx": 37,
+      "ty": 14,
+      "label": "→阳光草甸"
+    },
+    {
+      "x": 0,
+      "y": 15,
+      "to": "sun_meadow",
+      "tx": 37,
+      "ty": 14,
+      "label": "→阳光草甸"
+    },
+    {
+      "x": 16,
+      "y": 27,
+      "to": "ash_trail",
+      "tx": 20,
+      "ty": 2,
+      "label": "→灰烬小径"
+    },
+    {
+      "x": 17,
+      "y": 27,
+      "to": "ash_trail",
+      "tx": 20,
+      "ty": 2,
+      "label": "→灰烬小径"
+    },
+    {
+      "x": 18,
+      "y": 27,
+      "to": "ash_trail",
+      "tx": 20,
+      "ty": 2,
+      "label": "→灰烬小径"
+    },
+    {
+      "x": 17,
+      "y": 27,
+      "to": "safari_zone",
+      "tx": 21,
+      "ty": 3,
+      "label": "↓狩猎区"
+    },
+    {
+      "x": 18,
+      "y": 27,
+      "to": "safari_zone",
+      "tx": 21,
+      "ty": 3,
+      "label": "↓狩猎区"
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "to": "ancient_library",
+      "tx": 34,
+      "ty": 13,
+      "label": "←古代图书馆"
+    },
+    {
+      "x": 33,
+      "y": 16,
+      "to": "labyrinth_ruins",
+      "tx": 2,
+      "ty": 16,
+      "label": "→迷宫遗迹"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "archaeologist",
+      "x": 17,
+      "y": 14,
+      "name": "考古队员",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "石墙上的纹样像极了传说中的究极之光。",
+        "草莓熊说赞助了这次发掘……真的吗？"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ruins_t1",
+      "x": 24,
+      "y": 10,
+      "name": "遗迹研究员",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "lines_before": [
+        "数据要靠对战验证！"
+      ],
+      "lines_after": [
+        "记录完成，你很强。"
+      ],
+      "party": [
+        {
+          "species": "baltoy",
+          "level": 15
+        },
+        {
+          "species": "elgyem",
+          "level": 16
+        }
+      ],
+      "money": 600
+    },
+    {
+      "id": "gym6",
+      "x": 17,
+      "y": 8,
+      "name": "超能馆主·灵视",
+      "sprite": "char_prof.png",
+      "kind": "gym",
+      "flag": "beat_gym6",
+      "badge": "灵视徽章",
+      "money": 3200,
+      "lines_before": [
+        "古代遗迹超能馆主灵视。",
+        "我已预见这场胜利——属于谁，拭目以待。"
+      ],
+      "lines_after": [
+        "……原来如此，徽章给你。",
+        "六枚徽章集齐，你已是真正的挑战者。"
+      ],
+      "party": [
+        {
+          "species": "abra",
+          "level": 26
+        },
+        {
+          "species": "elgyem",
+          "level": 27
+        },
+        {
+          "species": "kirlia",
+          "level": 28
+        },
+        {
+          "species": "alakazam",
+          "level": 30
+        }
+      ]
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 12,
+      "y": 5,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 22,
+      "y": 5,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 28,
+      "y": 6,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 5,
+      "y": 16,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 28,
+      "y": 16,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 12,
+      "y": 22,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 22,
+      "y": 22,
+      "s": 0.32
+    }
+  ],
+  "region": "东境",
+  "world_pos": [
+    42,
+    12
+  ],
+  "id": "ancient_ruins",
+  "spots": [
+    {
+      "id": "ancient_ruins_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_ancient_ruins_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ancient_ruins_item2",
+      "x": 26,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_ancient_ruins_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

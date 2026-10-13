@@ -1,0 +1,360 @@
+{
+  "name": "地下研究所",
+  "bgm": "cave",
+  "floor": [
+    0.2,
+    0.25,
+    0.35
+  ],
+  "path": [
+    0.45,
+    0.5,
+    0.55
+  ],
+  "tiles": [
+    "#################>>>##############",
+    "#................===.............#",
+    "#................=...............#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=GGGGGGGGGGGGG..#",
+    "#................=GGGGGGGGGGGGG..#",
+    "#................=...............#",
+    "#.==============================.#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG..=GGGGGGGGGGGGG..#",
+    "#................=...............#",
+    "#..............====..............#",
+    "###############>>>>###############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    17,
+    12
+  ],
+  "encounter_rate": 0.15,
+  "encounters": {
+    "G": [
+      {
+        "species": "magnemite",
+        "min_lv": 18,
+        "max_lv": 26,
+        "weight": 16
+      },
+      {
+        "species": "voltorb",
+        "min_lv": 18,
+        "max_lv": 26,
+        "weight": 14
+      },
+      {
+        "species": "porygon",
+        "min_lv": 20,
+        "max_lv": 28,
+        "weight": 8
+      },
+      {
+        "species": "beldum",
+        "min_lv": 20,
+        "max_lv": 28,
+        "weight": 10
+      },
+      {
+        "species": "solosis",
+        "min_lv": 18,
+        "max_lv": 26,
+        "weight": 12
+      },
+      {
+        "species": "elgyem",
+        "min_lv": 18,
+        "max_lv": 26,
+        "weight": 12
+      },
+      {
+        "species": "koffing",
+        "min_lv": 16,
+        "max_lv": 24,
+        "weight": 12
+      },
+      {
+        "species": "ditto",
+        "min_lv": 20,
+        "max_lv": 28,
+        "weight": 6
+      },
+      {
+        "species": "abra",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "kadabra",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "drowzee",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "hypno",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "exeggcute",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 8
+      },
+      {
+        "species": "mr_mime",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "natu",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "xatu",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 3
+      },
+      {
+        "species": "espeon",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "ralts",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "kirlia",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 16,
+      "y": 23,
+      "to": "victory_road",
+      "tx": 19,
+      "ty": 3,
+      "label": "↓冠军之路"
+    },
+    {
+      "x": 17,
+      "y": 23,
+      "to": "victory_road",
+      "tx": 19,
+      "ty": 3,
+      "label": "↓冠军之路"
+    },
+    {
+      "x": 18,
+      "y": 1,
+      "to": "obsidian_tower",
+      "tx": 16,
+      "ty": 28,
+      "label": "↑黑曜之塔"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ul_sci",
+      "x": 12,
+      "y": 11,
+      "name": "疯科学家",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "多边兽数据还稳定吗……",
+        "这里曾研究传说体。"
+      ]
+    },
+    {
+      "id": "ul_pc",
+      "x": 16,
+      "y": 11,
+      "name": "终端",
+      "sprite": "char_young_girl.png",
+      "kind": "pc",
+      "lines": [
+        "哔哔——仓库连接正常。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ul_t1",
+      "x": 24,
+      "y": 8,
+      "name": "实验员A",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是实验员A！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "porygon2",
+          "level": 26
+        },
+        {
+          "species": "magneton",
+          "level": 25
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1500
+    },
+    {
+      "id": "ul_t2",
+      "x": 10,
+      "y": 16,
+      "name": "实验员B",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是实验员B！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "metang",
+          "level": 26
+        },
+        {
+          "species": "electrode",
+          "level": 24
+        },
+        {
+          "species": "ditto",
+          "level": 25
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1600
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 4,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 9,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 22,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 15,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 20,
+      "y": 16,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 27,
+      "y": 18,
+      "s": 0.26
+    }
+  ],
+  "id": "underground_lab",
+  "spots": [
+    {
+      "id": "underground_lab_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_underground_lab_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "underground_lab_item2",
+      "x": 26,
+      "y": 16,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_underground_lab_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

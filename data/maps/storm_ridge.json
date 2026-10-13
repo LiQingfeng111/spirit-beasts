@@ -1,0 +1,410 @@
+{
+  "id": "storm_ridge",
+  "name": "风暴岭",
+  "bgm": "battle",
+  "floor": [
+    0.4,
+    0.42,
+    0.48
+  ],
+  "path": [
+    0.55,
+    0.55,
+    0.6
+  ],
+  "tiles": [
+    "############>>>>>###########",
+    "#...........=====..........#",
+    "#...........===............#",
+    "#...........===............#",
+    "#...........===............#",
+    "#...........===............#",
+    "#...........===............#",
+    "#...........===............#",
+    "#.....GGGGGG===GGGGGGG.....#",
+    "#.....GGGGGG===GGGGGGG.....#",
+    "#.....GGGGGG===GGGGGGG.....#",
+    "#.....GGGGGG===GGGGGGG....=>",
+    "#.....GGGGGG===GGGGGGG....=>",
+    "#.....GGGGGG===GGGGGGG....=>",
+    "#.....GGGGGG===GGGGGGG....=>",
+    "#...........===...........=>",
+    "#...........===............#",
+    "#...........===............#",
+    "#...........===............#",
+    "#...........===............#",
+    "#...........===............#",
+    "#...........==>............#",
+    "#...........===....===.....#",
+    "############>>>####>>>######"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    13,
+    21
+  ],
+  "encounter_rate": 0.2,
+  "encounters": {
+    "G": [
+      {
+        "species": "spearow",
+        "min_lv": 18,
+        "max_lv": 26,
+        "weight": 14
+      },
+      {
+        "species": "fearow",
+        "min_lv": 22,
+        "max_lv": 30,
+        "weight": 10
+      },
+      {
+        "species": "pidgeotto",
+        "min_lv": 20,
+        "max_lv": 28,
+        "weight": 12
+      },
+      {
+        "species": "machoke",
+        "min_lv": 22,
+        "max_lv": 30,
+        "weight": 12
+      },
+      {
+        "species": "arbok",
+        "min_lv": 22,
+        "max_lv": 30,
+        "weight": 10
+      },
+      {
+        "species": "primeape",
+        "min_lv": 22,
+        "max_lv": 30,
+        "weight": 10
+      },
+      {
+        "species": "golbat",
+        "min_lv": 22,
+        "max_lv": 30,
+        "weight": 12
+      },
+      {
+        "species": "graveler",
+        "min_lv": 22,
+        "max_lv": 30,
+        "weight": 10
+      },
+      {
+        "species": "onix",
+        "min_lv": 22,
+        "max_lv": 30,
+        "weight": 10
+      },
+      {
+        "species": "spoink",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "meditite",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "lunatone",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "mankey",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "machop",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "geodude",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 14
+      },
+      {
+        "species": "rhyhorn",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 6
+      },
+      {
+        "species": "skarmory",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      },
+      {
+        "species": "swablu",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "altaria",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "numel",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 13,
+      "y": 22,
+      "to": "lake_haven",
+      "tx": 17,
+      "ty": 4,
+      "label": "↓湖畔镇"
+    },
+    {
+      "x": 14,
+      "y": 21,
+      "to": "ash_trail",
+      "tx": 13,
+      "ty": 3,
+      "label": "↓灰烬小径"
+    },
+    {
+      "x": 13,
+      "y": 0,
+      "to": "frost_peak",
+      "tx": 15,
+      "ty": 27,
+      "label": "→霜雪峰"
+    },
+    {
+      "x": 14,
+      "y": 0,
+      "to": "frost_peak",
+      "tx": 15,
+      "ty": 27,
+      "label": "→霜雪峰"
+    },
+    {
+      "x": 15,
+      "y": 0,
+      "to": "frost_peak",
+      "tx": 15,
+      "ty": 27,
+      "label": "→霜雪峰"
+    },
+    {
+      "x": 27,
+      "y": 12,
+      "to": "sky_cliff",
+      "tx": 2,
+      "ty": 12,
+      "label": "→云崖"
+    },
+    {
+      "x": 27,
+      "y": 13,
+      "to": "sky_cliff",
+      "tx": 2,
+      "ty": 12,
+      "label": "→云崖"
+    },
+    {
+      "x": 20,
+      "y": 23,
+      "to": "echo_canyon",
+      "tx": 22,
+      "ty": 2,
+      "label": "↓回声峡谷"
+    },
+    {
+      "x": 27,
+      "y": 14,
+      "to": "dragon_spine",
+      "tx": 2,
+      "ty": 15,
+      "label": "→龙骨山脉"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "wind",
+      "x": 13,
+      "y": 5,
+      "name": "风语者",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "这里是强者试炼地。",
+        "收集两枚徽章后，传说会睁开眼。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "elite1",
+      "x": 10,
+      "y": 10,
+      "name": "岭上剑士",
+      "sprite": "gym_leader.png",
+      "kind": "trainer",
+      "lines_before": [
+        "只有强者能登顶！"
+      ],
+      "lines_after": [
+        "去吧。"
+      ],
+      "party": [
+        {
+          "species": "charmeleon",
+          "level": 16
+        },
+        {
+          "species": "ivysaur",
+          "level": 16
+        },
+        {
+          "species": "wartortle",
+          "level": 16
+        }
+      ],
+      "money": 800
+    },
+    {
+      "id": "elite2",
+      "x": 16,
+      "y": 10,
+      "name": "风暴使",
+      "sprite": "char_grass_boss.png",
+      "kind": "trainer",
+      "lines_before": [
+        "风暴不会停！"
+      ],
+      "lines_after": [
+        "你就是风暴。"
+      ],
+      "party": [
+        {
+          "species": "pidgey",
+          "level": 17
+        },
+        {
+          "species": "charizard",
+          "level": 18
+        }
+      ],
+      "money": 900
+    },
+    {
+      "id": "gym4",
+      "x": 14,
+      "y": 10,
+      "name": "雷鸣馆主·岚",
+      "sprite": "gym_leader.png",
+      "kind": "gym",
+      "flag": "beat_gym4",
+      "badge": "雷鸣徽章",
+      "money": 2400,
+      "lines_before": [
+        "风暴脊雷鸣馆主·岚！",
+        "闪电从不回头——你呢？"
+      ],
+      "lines_after": [
+        "轰鸣停了……雷鸣徽章是你的。",
+        "还差海风馆与超能馆，加油。"
+      ],
+      "party": [
+        {
+          "species": "mareep",
+          "level": 22
+        },
+        {
+          "species": "electrike",
+          "level": 23
+        },
+        {
+          "species": "pidgeotto",
+          "level": 24
+        },
+        {
+          "species": "jolteon",
+          "level": 26
+        }
+      ]
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_ruin_pillar.png",
+      "x": 8,
+      "y": 4,
+      "s": 0.315
+    },
+    {
+      "tex": "obj_ruin_pillar.png",
+      "x": 18,
+      "y": 4,
+      "s": 0.315
+    },
+    {
+      "tex": "obj_gate_pillar.png",
+      "x": 11,
+      "y": 3,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_gate_top.png",
+      "x": 13,
+      "y": 2,
+      "s": 0.32
+    }
+  ],
+  "spots": [
+    {
+      "id": "storm_ridge_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_storm_ridge_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "storm_ridge_item2",
+      "x": 20,
+      "y": 16,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_storm_ridge_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

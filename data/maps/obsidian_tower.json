@@ -1,0 +1,373 @@
+{
+  "name": "黑曜之塔",
+  "bgm": "cave",
+  "floor": [
+    0.15,
+    0.12,
+    0.18
+  ],
+  "path": [
+    0.35,
+    0.3,
+    0.35
+  ],
+  "tiles": [
+    "################################",
+    "#..............................#",
+    "#...............=..............#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#...............=..............#",
+    "#...............=..............#",
+    "#...............=..............#",
+    "#...............=..............#",
+    "#.============================.#",
+    "#...............=..............#",
+    "#...............=..............#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG...=.GGGGGGGGGGG..#",
+    "#...............=..............#",
+    "#.............====.............#",
+    "##############>>>>##############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    16,
+    20
+  ],
+  "encounter_rate": 0.15,
+  "encounters": {
+    "G": [
+      {
+        "species": "gastly",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 18
+      },
+      {
+        "species": "haunter",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "misdreavus",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "shuppet",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "banette",
+        "min_lv": 22,
+        "max_lv": 28,
+        "weight": 5
+      },
+      {
+        "species": "duskull",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "dusclops",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "drifloon",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "spiritomb",
+        "min_lv": 24,
+        "max_lv": 30,
+        "weight": 3
+      },
+      {
+        "species": "yamask",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "litwick",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "phantump",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "pumpkaboo",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "mimikyu",
+        "min_lv": 24,
+        "max_lv": 30,
+        "weight": 3
+      },
+      {
+        "species": "sableye",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "chandelure",
+        "min_lv": 28,
+        "max_lv": 34,
+        "weight": 2
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 15,
+      "y": 29,
+      "to": "underground_lab",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓地下研究所"
+    },
+    {
+      "x": 16,
+      "y": 29,
+      "to": "underground_lab",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓地下研究所"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ot_keeper",
+      "x": 12,
+      "y": 14,
+      "name": "塔守",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "黑曜之塔镇压着灾厄。",
+        "只有真正的强者才能登顶。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ot_t1",
+      "x": 22,
+      "y": 8,
+      "name": "影之僧",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是影之僧！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "gengar",
+          "level": 34
+        },
+        {
+          "species": "dusknoir",
+          "level": 34
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 2400
+    },
+    {
+      "id": "ot_t2",
+      "x": 8,
+      "y": 22,
+      "name": "灾厄使者",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是灾厄使者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "chandelure",
+          "level": 36
+        },
+        {
+          "species": "aegislash",
+          "level": 36
+        },
+        {
+          "species": "mimikyu",
+          "level": 35
+        },
+        {
+          "species": "spiritomb",
+          "level": 36
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 2800
+    },
+    {
+      "id": "ot_boss",
+      "x": 16,
+      "y": 8,
+      "name": "塔顶主祭",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "gym",
+      "lines_before": [
+        "塔顶不允许弱者。"
+      ],
+      "lines_after": [
+        "印记给你……去吧。"
+      ],
+      "party": [
+        {
+          "species": "giratina",
+          "level": 45
+        },
+        {
+          "species": "gengar",
+          "level": 42
+        },
+        {
+          "species": "hydreigon",
+          "level": 43
+        },
+        {
+          "species": "absol",
+          "level": 42
+        }
+      ],
+      "flag": "beat_obsidian",
+      "badge": "黑曜印记",
+      "money": 5000
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 26,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 24,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 26,
+      "y": 24,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 14,
+      "y": 14,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 16,
+      "y": 16,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "ot_i1",
+      "x": 8,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "dusk_stone",
+      "count": 1,
+      "flag": "item_ot_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ot_i2",
+      "x": 24,
+      "y": 24,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "level_stone_l",
+      "count": 1,
+      "flag": "item_ot_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ot_lg",
+      "x": 16,
+      "y": 14,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "giratina"
+      ],
+      "min_lv": 70,
+      "max_lv": 75,
+      "flag": "legend_ot_lg",
+      "lines": [
+        "逆世界的裂缝打开……",
+        "骑拉帝纳！"
+      ]
+    }
+  ],
+  "id": "obsidian_tower"
+}

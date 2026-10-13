@@ -1,0 +1,382 @@
+{
+  "name": "迷宫遗迹",
+  "bgm": "cave",
+  "floor": [
+    0.35,
+    0.32,
+    0.28
+  ],
+  "path": [
+    0.55,
+    0.5,
+    0.4
+  ],
+  "tiles": [
+    "############################################",
+    "#..........................................#",
+    "#.....................=....................#",
+    "#..GGGGGGGGGG.........=.......GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.........=.......GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.........=.......GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.........=.......GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.........=.......GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.........=.......GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.........=.......GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.........=.......GGGGGGGGGGG..#",
+    "#.....................=.......GGGGGGGGGGG..#",
+    "#.................GGGGGGGGG...GGGGGGGGGGG..#",
+    "#.................GGGGGGGGG................#",
+    ">=................GGGGGGGGG...............=>",
+    ">=................GGGGGGGGG...............=>",
+    ">=================GGGGGGGGG================>",
+    ">=................GGGGGGGGG...............=>",
+    "#.................GGGGGGGGG................#",
+    "#.....................=....................#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.......=.....GGGGGGGGGGGGG..#",
+    "#.....................=....................#",
+    "#..........................................#",
+    "############################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    8,
+    16
+  ],
+  "encounter_rate": 0.17,
+  "encounters": {
+    "G": [
+      {
+        "species": "zubat",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 22
+      },
+      {
+        "species": "geodude",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 20
+      },
+      {
+        "species": "onix",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "machop",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "cubone",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "rhyhorn",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "aron",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "mawile",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 5
+      },
+      {
+        "species": "sableye",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 5
+      },
+      {
+        "species": "makuhita",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "nosepass",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 6
+      },
+      {
+        "species": "whismur",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "loudred",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "roggenrola",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "woobat",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "drilbur",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "axew",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 3
+      },
+      {
+        "species": "deino",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 2
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 15,
+      "to": "ancient_ruins",
+      "tx": 40,
+      "ty": 16,
+      "label": "←古代遗迹"
+    },
+    {
+      "x": 0,
+      "y": 16,
+      "to": "ancient_ruins",
+      "tx": 40,
+      "ty": 16,
+      "label": "←古代遗迹"
+    },
+    {
+      "x": 43,
+      "y": 15,
+      "to": "safari_zone",
+      "tx": 2,
+      "ty": 18,
+      "label": "→狩猎区"
+    },
+    {
+      "x": 43,
+      "y": 16,
+      "to": "safari_zone",
+      "tx": 2,
+      "ty": 18,
+      "label": "→狩猎区"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "lr_arch",
+      "x": 14,
+      "y": 14,
+      "name": "遗迹学者",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "这里是真正的迷宫。",
+        "迷路就顺着路径走。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "lr_t1",
+      "x": 34,
+      "y": 10,
+      "name": "盗掘者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是盗掘者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "krokorok",
+          "level": 24
+        },
+        {
+          "species": "cofagrigus",
+          "level": 25
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1400
+    },
+    {
+      "id": "lr_t2",
+      "x": 8,
+      "y": 24,
+      "name": "符文使",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是符文使！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "claydol",
+          "level": 26
+        },
+        {
+          "species": "sigilyph",
+          "level": 26
+        },
+        {
+          "species": "reuniclus",
+          "level": 27
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1700
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 10,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 32,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 38,
+      "y": 10,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 22,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 24,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 36,
+      "y": 27,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 20,
+      "y": 14,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 24,
+      "y": 16,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "lr_i1",
+      "x": 10,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "dusk_stone",
+      "count": 1,
+      "flag": "item_lr_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "lr_i2",
+      "x": 36,
+      "y": 24,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "level_stone_m",
+      "count": 1,
+      "flag": "item_lr_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "lr_lg",
+      "x": 22,
+      "y": 15,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "registeel"
+      ],
+      "min_lv": 52,
+      "max_lv": 57,
+      "flag": "legend_lr_lg",
+      "lines": [
+        "金属回廊共鸣……",
+        "雷吉斯奇鲁！"
+      ]
+    }
+  ],
+  "id": "labyrinth_ruins"
+}

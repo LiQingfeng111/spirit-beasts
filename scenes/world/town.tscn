@@ -1,0 +1,38 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/town_map.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/world/player.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/ui/dialogue_box.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/ui/starter_picker.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/ui/dex_ui.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/ui/activity_ui.tscn" id="7"]
+
+[node name="Town" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Player" parent="." instance=ExtResource("2")]
+position = Vector2(200, 220)
+
+[node name="DialogueBox" parent="." instance=ExtResource("3")]
+
+[node name="PauseMenu" parent="." instance=ExtResource("4")]
+
+[node name="DexUI" parent="." instance=ExtResource("6")]
+
+[node name="ActivityUI" parent="." instance=ExtResource("7")]
+
+[node name="StarterPicker" parent="." instance=ExtResource("5")]
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Hint" type="Label" parent="HUD"]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 520.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+text = "Z对话  C菜单 | 北森林  南海滩  东草丛  馆主"

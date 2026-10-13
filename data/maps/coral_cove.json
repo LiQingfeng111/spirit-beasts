@@ -1,0 +1,682 @@
+{
+  "id": "coral_cove",
+  "name": "珊瑚湾",
+  "bgm": "overworld",
+  "floor": [
+    0.55,
+    0.72,
+    0.45
+  ],
+  "path": [
+    0.85,
+    0.75,
+    0.55
+  ],
+  "water": [
+    0.2,
+    0.45,
+    0.8
+  ],
+  "tile_size": 16,
+  "player_start": [
+    19,
+    3
+  ],
+  "encounter_rate": 0.16,
+  "grass_tex": "obj_sand.png",
+  "encounters": {
+    "G": [
+      {
+        "species": "tentacool",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 22
+      },
+      {
+        "species": "magikarp",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 18
+      },
+      {
+        "species": "shellder",
+        "min_lv": 10,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "krabby",
+        "min_lv": 5,
+        "max_lv": 11,
+        "weight": 16
+      },
+      {
+        "species": "horsea",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "staryu",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "seel",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "chinchou",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "clamperl",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "relicanth",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 3
+      },
+      {
+        "species": "sandshrew",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 12
+      },
+      {
+        "species": "meowth",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "psyduck",
+        "min_lv": 5,
+        "max_lv": 11,
+        "weight": 14
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 10
+      },
+      {
+        "species": "wingull",
+        "min_lv": 5,
+        "max_lv": 11,
+        "weight": 14
+      },
+      {
+        "species": "pelipper",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "lotad",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "wailmer",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 4
+      },
+      {
+        "species": "luvdisc",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "buizel",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 19,
+      "y": 1,
+      "to": "warm_beach",
+      "tx": 13,
+      "ty": 17,
+      "label": "↑暖沙海滩"
+    },
+    {
+      "x": 19,
+      "y": 27,
+      "to": "star_harbor",
+      "tx": 18,
+      "ty": 2,
+      "label": "→星港"
+    },
+    {
+      "x": 20,
+      "y": 27,
+      "to": "star_harbor",
+      "tx": 18,
+      "ty": 2,
+      "label": "→星港"
+    },
+    {
+      "x": 21,
+      "y": 27,
+      "to": "star_harbor",
+      "tx": 18,
+      "ty": 2,
+      "label": "→星港"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "fishing_pier",
+      "tx": 31,
+      "ty": 10,
+      "label": "←钓鱼栈桥"
+    },
+    {
+      "x": 0,
+      "y": 15,
+      "to": "fishing_pier",
+      "tx": 31,
+      "ty": 10,
+      "label": "←钓鱼栈桥"
+    },
+    {
+      "x": 20,
+      "y": 25,
+      "to": "sunken_shrine",
+      "tx": 18,
+      "ty": 2,
+      "label": "↓沉水神殿"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "fisher",
+      "x": 12,
+      "y": 12,
+      "name": "渔夫",
+      "sprite": "char_seller.png",
+      "kind": "talk",
+      "lines": [
+        "海湾水灵很多。",
+        "涨潮时草丛变成湿沙。"
+      ]
+    },
+    {
+      "id": "sell",
+      "x": 15,
+      "y": 11,
+      "name": "湾商",
+      "sprite": "char_seller.png",
+      "kind": "seller"
+    },
+    {
+      "id": "heal",
+      "x": 18,
+      "y": 13,
+      "name": "湾护",
+      "sprite": "char_healer.png",
+      "kind": "healer"
+    }
+  ],
+  "trainers": [
+    {
+      "id": "cove1",
+      "x": 28,
+      "y": 13,
+      "name": "冲浪少年",
+      "sprite": "char_water_boss.png",
+      "kind": "trainer",
+      "lines_before": [
+        "来比水花！"
+      ],
+      "lines_after": [
+        "你的浪头更漂亮。"
+      ],
+      "party": [
+        {
+          "species": "squirtle",
+          "level": 9
+        },
+        {
+          "species": "wartortle",
+          "level": 11
+        }
+      ],
+      "flag": "beat_cove1",
+      "money": 360
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_palm.png",
+      "x": 8,
+      "y": 10,
+      "s": 0.294
+    },
+    {
+      "tex": "obj_palm_alt.png",
+      "x": 14,
+      "y": 9,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_palm_small.png",
+      "x": 30,
+      "y": 10,
+      "s": 0.266
+    },
+    {
+      "tex": "obj_sandrock1.png",
+      "x": 24,
+      "y": 14,
+      "s": 0.32,
+      "block": false
+    },
+    {
+      "tex": "obj_sandrock2.png",
+      "x": 10,
+      "y": 15,
+      "s": 0.32,
+      "block": false
+    },
+    {
+      "tex": "obj_arena_water.png",
+      "x": 32,
+      "y": 12,
+      "s": 0.22
+    }
+  ],
+  "tiles": [
+    "##################>>>###################",
+    "#.................===..................#",
+    "#...................=..................#",
+    "#...................=..................#",
+    "#...GGGGGGGGG.......=.....GGGGGGGGGG...#",
+    "#...GGGGGGGGG.......=.....GGGGGGGGGG...#",
+    "#...GGGGGGGGG.......=.....GGGGGGGGGG...#",
+    "#...GGGGGGGGG.......=.....GGGGGGGGGG...#",
+    "#...GGGGGGGGG.......=.....GGGGGGGGGG...#",
+    "#...GGGGGGGGG.......=.....GGGGGGGGGG...#",
+    "#...GGGGGGGGG.......=.....GGGGGGGGGG...#",
+    "#...................=..................#",
+    "#...................=..................#",
+    ">=............H.....=..................#",
+    ">=============H========================#",
+    ">=..................=..................#",
+    ">=..................=..................#",
+    "#...................=..................#",
+    "#======================================#",
+    "#======================================#",
+    "#WWWWWWWWWWWWWWWWW===WWWWWWWWWWWWWWWWWW#",
+    "#WWWWWWWWWWWWWWWWW===WWWWWWWWWWWWWWWWWW#",
+    "#WWWWWWWWWWWWWWWWW===WWWWWWWWWWWWWWWWWW#",
+    "#WWWWWWWWWWWWWWWWW===WWWWWWWWWWWWWWWWWW#",
+    "#WWWWWWWWWWWWWWWWW===WWWWWWWWWWWWWWWWWW#",
+    "#WWWWWWWWWWWWWWWWW==>WWWWWWWWWWWWWWWWWW#",
+    "#WWWWWWWWWWWWWWWWW=====WWWWWWWWWWWWWWWW#",
+    "##################>>>>>#################"
+  ],
+  "spots": [
+    {
+      "id": "coral_cove_fish",
+      "x": 18,
+      "y": 14,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 5,
+      "max_lv": 20
+    },
+    {
+      "id": "coral_cove_fish2",
+      "x": 22,
+      "y": 14,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 5,
+      "max_lv": 20
+    },
+    {
+      "id": "coral_cove_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_coral_cove_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "coral_cove_item2",
+      "x": 32,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_coral_cove_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ],
+  "notes": [
+    "已自动铺设栈桥/步道，保证传送点陆地可达。"
+  ]
+}

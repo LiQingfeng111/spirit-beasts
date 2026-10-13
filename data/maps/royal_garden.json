@@ -1,0 +1,408 @@
+{
+  "name": "皇家花园",
+  "bgm": "overworld",
+  "floor": [
+    0.35,
+    0.55,
+    0.35
+  ],
+  "path": [
+    0.8,
+    0.75,
+    0.55
+  ],
+  "tiles": [
+    "################>>>>##################",
+    "#...............====.................#",
+    "#..................=.................#",
+    "#..................=.................#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..................=..GGGGGGGGGGGGG.=>",
+    "#..................=................=>",
+    "#.===================================>",
+    "#....GGGGGGGGGGGG..=GGGGGGGGGGGGGGG.=>",
+    "#....GGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#....GGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#..................=.................#",
+    "#................===.................#",
+    "#################>>>##################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    19,
+    13
+  ],
+  "encounter_rate": 0.14,
+  "encounters": {
+    "G": [
+      {
+        "species": "oddish",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 16
+      },
+      {
+        "species": "bellsprout",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 14
+      },
+      {
+        "species": "roselia",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "combee",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "cherubi",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 12
+      },
+      {
+        "species": "bounsweet",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "snivy",
+        "min_lv": 10,
+        "max_lv": 14,
+        "weight": 6
+      },
+      {
+        "species": "bulbasaur",
+        "min_lv": 8,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "clefairy",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "jigglypuff",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "mr_mime",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "togepi",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 6
+      },
+      {
+        "species": "snubbull",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "ralts",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "kirlia",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "mawile",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 6
+      },
+      {
+        "species": "mime_jr",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 6
+      },
+      {
+        "species": "cottonee",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "petilil",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "spritzee",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 17,
+      "y": 0,
+      "to": "fairy_glade",
+      "tx": 17,
+      "ty": 23,
+      "label": "↑妖精林"
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "to": "fairy_glade",
+      "tx": 17,
+      "ty": 23,
+      "label": "↑妖精林"
+    },
+    {
+      "x": 37,
+      "y": 12,
+      "to": "victory_road",
+      "tx": 2,
+      "ty": 14,
+      "label": "→冠军之路"
+    },
+    {
+      "x": 37,
+      "y": 13,
+      "to": "victory_road",
+      "tx": 2,
+      "ty": 14,
+      "label": "→冠军之路"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "secret_meadow",
+      "tx": 18,
+      "ty": 2,
+      "label": "↓秘境草甸"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "rg_gardener",
+      "x": 14,
+      "y": 12,
+      "name": "首席园丁",
+      "sprite": "char_seller.png",
+      "kind": "talk",
+      "lines": [
+        "花园四季开花。",
+        "东边通往冠军之路前哨。"
+      ]
+    },
+    {
+      "id": "rg_noble",
+      "x": 22,
+      "y": 13,
+      "name": "落魄贵族",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "昔日宴客如云……现在只剩草妖了。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "rg_t1",
+      "x": 28,
+      "y": 9,
+      "name": "贵族千金",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是贵族千金！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "roselia",
+          "level": 15
+        },
+        {
+          "species": "roserade",
+          "level": 17
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1000
+    },
+    {
+      "id": "rg_t2",
+      "x": 10,
+      "y": 17,
+      "name": "园艺师",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是园艺师！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "vileplume",
+          "level": 16
+        },
+        {
+          "species": "victreebel",
+          "level": 16
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 11,
+      "y": 7,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 26,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 32,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 7,
+      "y": 16,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 15,
+      "y": 18,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 27,
+      "y": 17,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 32,
+      "y": 20,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 16,
+      "y": 11,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 18,
+      "y": 12,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 17,
+      "y": 13,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 19,
+      "y": 11,
+      "s": 0.2,
+      "block": false
+    }
+  ],
+  "id": "royal_garden",
+  "spots": [
+    {
+      "id": "royal_garden_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_royal_garden_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "royal_garden_item2",
+      "x": 30,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_royal_garden_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

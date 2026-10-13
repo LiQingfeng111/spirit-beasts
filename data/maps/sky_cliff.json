@@ -1,0 +1,387 @@
+{
+  "name": "云崖",
+  "bgm": "overworld",
+  "floor": [
+    0.55,
+    0.7,
+    0.85
+  ],
+  "path": [
+    0.75,
+    0.75,
+    0.7
+  ],
+  "tiles": [
+    "#################>>>################",
+    "#................===...............#",
+    "#.................=................#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGG....=.GGGGGGGGGGGGG..#",
+    ">=................=.GGGGGGGGGGGGG.=>",
+    ">=................=...............=>",
+    ">==================================>",
+    ">=..GGGGGGGGGGGG..=GGGGGGGGGGGGGG.=>",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..=GGGGGGGGGGGGGG..#",
+    "#.................=.>..............#",
+    "#................====..............#",
+    "#################>>>>###############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    13
+  ],
+  "encounter_rate": 0.16,
+  "encounters": {
+    "G": [
+      {
+        "species": "spearow",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 16
+      },
+      {
+        "species": "swablu",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 16
+      },
+      {
+        "species": "wingull",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "starly",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "taillow",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "rufflet",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "noibat",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "skarmory",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "pidgey",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "zubat",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "fearow",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 5
+      },
+      {
+        "species": "doduo",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "aerodactyl",
+        "min_lv": 20,
+        "max_lv": 28,
+        "weight": 2
+      },
+      {
+        "species": "hoothoot",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "noctowl",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "natu",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      },
+      {
+        "species": "staravia",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 5
+      },
+      {
+        "species": "chatot",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "pidove",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 10
+      },
+      {
+        "species": "woobat",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 18,
+      "y": 25,
+      "to": "thunder_plains",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓雷鸣平原"
+    },
+    {
+      "x": 19,
+      "y": 25,
+      "to": "thunder_plains",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓雷鸣平原"
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "to": "storm_ridge",
+      "tx": 34,
+      "ty": 12,
+      "label": "←风暴脊"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "storm_ridge",
+      "tx": 34,
+      "ty": 12,
+      "label": "←风暴脊"
+    },
+    {
+      "x": 35,
+      "y": 12,
+      "to": "frost_peak",
+      "tx": 2,
+      "ty": 14,
+      "label": "→霜雪峰"
+    },
+    {
+      "x": 35,
+      "y": 13,
+      "to": "frost_peak",
+      "tx": 2,
+      "ty": 14,
+      "label": "→霜雪峰"
+    },
+    {
+      "x": 18,
+      "y": 1,
+      "to": "cloud_temple",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑云上神殿"
+    },
+    {
+      "x": 20,
+      "y": 23,
+      "to": "thunder_peak",
+      "tx": 18,
+      "ty": 2,
+      "label": "↓雷冠峰"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sc_climber",
+      "x": 14,
+      "y": 12,
+      "name": "登山客",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "风好大！",
+        "东边连着霜雪峰，西边可回风暴脊。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "sc_t1",
+      "x": 26,
+      "y": 9,
+      "name": "鸟使",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是鸟使！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "swablu",
+          "level": 15
+        },
+        {
+          "species": "altaria",
+          "level": 18
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 950
+    },
+    {
+      "id": "sc_t2",
+      "x": 10,
+      "y": 17,
+      "name": "崖顶弓手",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是崖顶弓手！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "fearow",
+          "level": 17
+        },
+        {
+          "species": "staravia",
+          "level": 16
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 9,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 24,
+      "y": 4,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 16,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 22,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 20,
+      "s": 0.26
+    }
+  ],
+  "id": "sky_cliff",
+  "spots": [
+    {
+      "id": "sky_cliff_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_sky_cliff_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "sky_cliff_item2",
+      "x": 28,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_sky_cliff_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

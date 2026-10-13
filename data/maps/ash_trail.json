@@ -1,0 +1,381 @@
+{
+  "id": "ash_trail",
+  "name": "灰烬小径",
+  "bgm": "battle",
+  "floor": [
+    0.35,
+    0.3,
+    0.28
+  ],
+  "path": [
+    0.5,
+    0.45,
+    0.4
+  ],
+  "tile_size": 16,
+  "player_start": [
+    13,
+    22
+  ],
+  "encounter_rate": 0.2,
+  "encounters": {
+    "G": [
+      {
+        "species": "ponyta",
+        "min_lv": 16,
+        "max_lv": 24,
+        "weight": 18
+      },
+      {
+        "species": "growlithe",
+        "min_lv": 16,
+        "max_lv": 24,
+        "weight": 16
+      },
+      {
+        "species": "vulpix",
+        "min_lv": 16,
+        "max_lv": 24,
+        "weight": 14
+      },
+      {
+        "species": "machop",
+        "min_lv": 17,
+        "max_lv": 25,
+        "weight": 14
+      },
+      {
+        "species": "geodude",
+        "min_lv": 16,
+        "max_lv": 24,
+        "weight": 14
+      },
+      {
+        "species": "magnemite",
+        "min_lv": 17,
+        "max_lv": 25,
+        "weight": 12
+      },
+      {
+        "species": "koffing",
+        "min_lv": 18,
+        "max_lv": 26,
+        "weight": 12
+      },
+      {
+        "species": "slugma",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 14
+      },
+      {
+        "species": "numel",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 12
+      },
+      {
+        "species": "torkoal",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "magmar",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "magcargo",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "darumaka",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "larvesta",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 3
+      },
+      {
+        "species": "heatmor",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "litwick",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "houndour",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 10
+      },
+      {
+        "species": "charmeleon",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 2
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 13,
+      "y": 24,
+      "to": "crystal_falls",
+      "tx": 15,
+      "ty": 3,
+      "label": "↓晶瀑谷"
+    },
+    {
+      "x": 13,
+      "y": 1,
+      "to": "storm_ridge",
+      "tx": 13,
+      "ty": 19,
+      "label": "↑风暴岭"
+    },
+    {
+      "x": 16,
+      "y": 0,
+      "to": "ancient_ruins",
+      "tx": 17,
+      "ty": 25,
+      "label": "→古代遗迹"
+    },
+    {
+      "x": 17,
+      "y": 0,
+      "to": "ancient_ruins",
+      "tx": 17,
+      "ty": 25,
+      "label": "→古代遗迹"
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "to": "ancient_ruins",
+      "tx": 17,
+      "ty": 25,
+      "label": "→古代遗迹"
+    },
+    {
+      "x": 16,
+      "y": 27,
+      "to": "volcano_path",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓熔岩道"
+    },
+    {
+      "x": 17,
+      "y": 27,
+      "to": "volcano_path",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓熔岩道"
+    },
+    {
+      "x": 20,
+      "y": 1,
+      "to": "magma_core",
+      "tx": 19,
+      "ty": 26,
+      "label": "↑熔心洞窟"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ash",
+      "x": 14,
+      "y": 11,
+      "name": "巡山员",
+      "sprite": "npc.png",
+      "kind": "talk",
+      "lines": [
+        "前方风暴岭强者汇聚。",
+        "这里火系岩石气息重。"
+      ]
+    },
+    {
+      "id": "heal",
+      "x": 12,
+      "y": 13,
+      "name": "急救站",
+      "sprite": "char_healer.png",
+      "kind": "healer"
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ash1",
+      "x": 8,
+      "y": 8,
+      "name": "灰烬猎人",
+      "sprite": "char_grass_boss.png",
+      "kind": "trainer",
+      "lines_before": [
+        "别被灰呛到！"
+      ],
+      "lines_after": [
+        "火熄了。"
+      ],
+      "party": [
+        {
+          "species": "growlithe",
+          "level": 15
+        },
+        {
+          "species": "charmeleon",
+          "level": 16
+        }
+      ],
+      "flag": "beat_ash1",
+      "money": 520
+    },
+    {
+      "id": "ash2",
+      "x": 20,
+      "y": 18,
+      "name": "熔岩修行者",
+      "sprite": "gym_leader.png",
+      "kind": "trainer",
+      "lines_before": [
+        "热浪之中见真章！"
+      ],
+      "lines_after": [
+        "去风暴岭吧。"
+      ],
+      "party": [
+        {
+          "species": "charmeleon",
+          "level": 16
+        },
+        {
+          "species": "charizard",
+          "level": 18
+        },
+        {
+          "species": "venusaur",
+          "level": 17
+        }
+      ],
+      "flag": "beat_ash2",
+      "money": 700
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_arean_fire.png",
+      "x": 13,
+      "y": 8,
+      "s": 0.25
+    },
+    {
+      "tex": "obj_ruin_pillar_broke.png",
+      "x": 6,
+      "y": 14,
+      "s": 0.245
+    },
+    {
+      "tex": "obj_ruin_pillar_broke_alt.png",
+      "x": 20,
+      "y": 14,
+      "s": 0.245
+    },
+    {
+      "tex": "obj_sandrock1.png",
+      "x": 9,
+      "y": 20,
+      "s": 0.32,
+      "block": false
+    },
+    {
+      "tex": "obj_gate_pillar.png",
+      "x": 11,
+      "y": 4,
+      "s": 0.32
+    },
+    {
+      "tex": "obj_gate_top.png",
+      "x": 13,
+      "y": 3,
+      "s": 0.32,
+      "block": false
+    }
+  ],
+  "tiles": [
+    "############>>>>>>>>>>##########",
+    "#...........==========.........#",
+    "#...............=..............#",
+    "#..GGGGGGG......=..............#",
+    "#..GGGGGGG......=....GGGGGGGG..#",
+    "#..GGGGGGG......=....GGGGGGGG..#",
+    "#..GGGGGGG......=....GGGGGGGG..#",
+    "#..GGGGGGG......=....GGGGGGGG..#",
+    "#..GGGGGGG......=....GGGGGGGG..#",
+    "#..GGGGGGG......=....GGGGGGGG..#",
+    "#...............=....GGGGGGGG..#",
+    "#...............=....GGGGGGGG..#",
+    "#...............=....GGGGGGGG..#",
+    "#.........H.....=..............#",
+    "#=========H====================#",
+    "#...............=..............#",
+    "#...............=..............#",
+    "#....GGGGGGGGGG.=..............#",
+    "#....GGGGGGGGGG.=..............#",
+    "#....GGGGGGGGGG.=..............#",
+    "#....GGGGGGGGGG.=..............#",
+    "#....GGGGGGGGGG.=..............#",
+    "#....GGGGGGGGGG.=..............#",
+    "#....GGGGGGGGGG.=..............#",
+    "#....GGGGGGGG>G.=..............#",
+    "#...............=..............#",
+    "#..............====............#",
+    "###############>>>>#############"
+  ],
+  "spots": [
+    {
+      "id": "ash_trail_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_ash_trail_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ash_trail_item2",
+      "x": 24,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_ash_trail_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

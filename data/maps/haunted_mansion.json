@@ -1,0 +1,380 @@
+{
+  "name": "鬼屋庭院",
+  "bgm": "cave",
+  "floor": [
+    0.2,
+    0.18,
+    0.25
+  ],
+  "path": [
+    0.4,
+    0.35,
+    0.4
+  ],
+  "tiles": [
+    "#################>>>################",
+    "#................===...............#",
+    "#.................=................#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=.GGGGGGGGGGGGG..#",
+    "#.................=.GGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#.=================================>",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG.=>",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG.=>",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG.=>",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGG..GGGGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#...............====...............#",
+    "################>>>>################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    13
+  ],
+  "encounter_rate": 0.18,
+  "encounters": {
+    "G": [
+      {
+        "species": "gastly",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 22
+      },
+      {
+        "species": "shuppet",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 18
+      },
+      {
+        "species": "duskull",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 16
+      },
+      {
+        "species": "misdreavus",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 12
+      },
+      {
+        "species": "litwick",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "phantump",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "gengar",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "haunter",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "banette",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "dusclops",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "drifloon",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "spiritomb",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "yamask",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "pumpkaboo",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "mimikyu",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "sableye",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 35,
+      "y": 14,
+      "to": "poison_swamp",
+      "tx": 2,
+      "ty": 13,
+      "label": "→毒雾沼泽"
+    },
+    {
+      "x": 35,
+      "y": 15,
+      "to": "poison_swamp",
+      "tx": 2,
+      "ty": 13,
+      "label": "→毒雾沼泽"
+    },
+    {
+      "x": 17,
+      "y": 25,
+      "to": "moon_cave",
+      "tx": 10,
+      "ty": 3,
+      "label": "↓月影洞窟侧门"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "moon_cave",
+      "tx": 10,
+      "ty": 3,
+      "label": "↓月影洞窟侧门"
+    },
+    {
+      "x": 18,
+      "y": 1,
+      "to": "moonlight_ridge",
+      "tx": 19,
+      "ty": 26,
+      "label": "↑月光岭"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "hm_ghost",
+      "x": 14,
+      "y": 12,
+      "name": "？？？",
+      "sprite": "char_girl.png",
+      "kind": "talk",
+      "lines": [
+        "……你也看得见我吗？",
+        "屋子里的东西喜欢吓人。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "hm_t1",
+      "x": 26,
+      "y": 9,
+      "name": "通灵师",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是通灵师！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "gastly",
+          "level": 14
+        },
+        {
+          "species": "haunter",
+          "level": 16
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 900
+    },
+    {
+      "id": "hm_t2",
+      "x": 10,
+      "y": 17,
+      "name": "诅咒收藏家",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是诅咒收藏家！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "shuppet",
+          "level": 15
+        },
+        {
+          "species": "banette",
+          "level": 17
+        },
+        {
+          "species": "duskull",
+          "level": 15
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1000
+    },
+    {
+      "id": "hm_gym",
+      "x": 28,
+      "y": 16,
+      "name": "幽灵馆主·葬仪",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "gym",
+      "lines_before": [
+        "欢迎来到永恒的夜宴。"
+      ],
+      "lines_after": [
+        "幽灵徽章……别害怕它。"
+      ],
+      "party": [
+        {
+          "species": "gengar",
+          "level": 23
+        },
+        {
+          "species": "banette",
+          "level": 23
+        },
+        {
+          "species": "dusknoir",
+          "level": 24
+        }
+      ],
+      "flag": "beat_gym11",
+      "badge": "幽灵徽章",
+      "money": 1900
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 4,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 9,
+      "y": 7,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 24,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 30,
+      "y": 8,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 16,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 14,
+      "y": 19,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 26,
+      "y": 17,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 31,
+      "y": 20,
+      "s": 0.28
+    }
+  ],
+  "id": "haunted_mansion",
+  "spots": [
+    {
+      "id": "haunted_mansion_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_haunted_mansion_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "haunted_mansion_item2",
+      "x": 28,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_haunted_mansion_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

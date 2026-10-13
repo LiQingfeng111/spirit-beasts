@@ -1,0 +1,284 @@
+{
+  "id": "moon_cave",
+  "name": "月影洞窟",
+  "bgm": "battle",
+  "floor": [
+    0.25,
+    0.25,
+    0.3
+  ],
+  "path": [
+    0.35,
+    0.35,
+    0.4
+  ],
+  "tiles": [
+    "#########>>>>#######",
+    "#........====......#",
+    "#..................#",
+    "#..#####....#####..#",
+    "#..#####....#####..#",
+    "#..#####....#####..#",
+    "#..#####....#####..#",
+    "#..#####....#####..#",
+    "#..................#",
+    "#.....GGGGGGGG.....#",
+    "#.....GGGGGGGG.....#",
+    "#.....GGGGGGGG.....#",
+    "#..................#",
+    "#..................#",
+    "#........===.......#",
+    "#########>>>########"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    10,
+    13
+  ],
+  "encounter_rate": 0.22,
+  "encounters": {
+    "G": [
+      {
+        "species": "zubat",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 28
+      },
+      {
+        "species": "geodude",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 22
+      },
+      {
+        "species": "paras",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "clefairy",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "onix",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 10
+      },
+      {
+        "species": "gastly",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "cubone",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 8
+      },
+      {
+        "species": "sableye",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "makuhita",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "machop",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "rhyhorn",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "aron",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "mawile",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 5
+      },
+      {
+        "species": "nosepass",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 6
+      },
+      {
+        "species": "whismur",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "loudred",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "roggenrola",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "woobat",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "drilbur",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "axew",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 3
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 10,
+      "y": 14,
+      "to": "stone_route",
+      "tx": 24,
+      "ty": 4,
+      "label": "↓岩途"
+    },
+    {
+      "x": 10,
+      "y": 1,
+      "to": "emerald_forest",
+      "tx": 17,
+      "ty": 3,
+      "label": "↑森林出口"
+    },
+    {
+      "x": 10,
+      "y": 0,
+      "to": "haunted_mansion",
+      "tx": 17,
+      "ty": 23,
+      "label": "↑鬼屋庭院"
+    },
+    {
+      "x": 11,
+      "y": 0,
+      "to": "haunted_mansion",
+      "tx": 17,
+      "ty": 23,
+      "label": "↑鬼屋庭院"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "miner",
+      "x": 10,
+      "y": 8,
+      "name": "矿工",
+      "sprite": "npc.png",
+      "kind": "talk",
+      "lines": [
+        "洞窟里回声很重。",
+        "听说深处有强大灵兽的影子。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "c1",
+      "x": 5,
+      "y": 10,
+      "name": "洞窟探险者",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "lines_before": [
+        "黑暗中战斗吧！"
+      ],
+      "lines_after": [
+        "亮堂了……"
+      ],
+      "party": [
+        {
+          "species": "gastly",
+          "level": 11
+        },
+        {
+          "species": "seel",
+          "level": 12
+        }
+      ],
+      "money": 450
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_ruin_pillar.png",
+      "x": 2,
+      "y": 2,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_ruin_pillar.png",
+      "x": 13,
+      "y": 2,
+      "s": 0.28
+    }
+  ],
+  "spots": [
+    {
+      "id": "moon_cave_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_moon_cave_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "moon_cave_item2",
+      "x": 12,
+      "y": 8,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_moon_cave_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

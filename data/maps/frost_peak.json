@@ -1,0 +1,368 @@
+{
+  "name": "霜雪峰",
+  "bgm": "overworld",
+  "floor": [
+    0.75,
+    0.82,
+    0.9
+  ],
+  "path": [
+    0.55,
+    0.65,
+    0.78
+  ],
+  "water": [
+    0.55,
+    0.75,
+    0.95
+  ],
+  "tiles": [
+    "##############>>>>>>##########",
+    "#.............======.........#",
+    "#..............=.............#",
+    "#..GGGGGGGGGG..=.GGGGGGGGGG..#",
+    "#..GGGGGGGGGG..=.GGGGGGGGGG..#",
+    "#..GGGGGGG===========GGGGGG..#",
+    "#..GGGGGGGGGG..=.GGGGGGGGGG..#",
+    "#..GGGGGGGGGG..=.GGGGGGGGGG..#",
+    "#..GGGGGGGGGG..=.GGGGGGGGGG..#",
+    "#..GGGGGGGGGG..=.GGGGGGGGGG..#",
+    "#..GGGGGGGGGG..=.GGGGGGGGGG..#",
+    "#..GGGGGGGGGG..=.GGGGGGGGGG..#",
+    "#..GGGGGGGGGG..=.GGGGGGGGGG..#",
+    "#..............=.............#",
+    ">=.............=.............#",
+    ">=.............=.............#",
+    ">=......GGGGGGGGGGGGGGG......#",
+    ">=......GGGGGGGGGGGGGGG......#",
+    "#.......GGGGGGGGGGGGGGG......#",
+    "#.......GGGGGGGGGGGGGGG......#",
+    "#.......GGGGGGGGGGGGGGG......#",
+    "#.......GGGGGGGGGGGGGGG......#",
+    "#.......GGGGGGGGGGGGGGG......#",
+    "#.......GGGGGGGGGGGGGGG......#",
+    "#.......GGGGGGGGGGGGGGG......#",
+    "#..............=..>..........#",
+    "#.==========================.#",
+    "#..............=.............#",
+    "#............=====...........#",
+    "#############>>>>>############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    15,
+    25
+  ],
+  "encounter_rate": 0.18,
+  "encounters": {
+    "G": [
+      {
+        "species": "swinub",
+        "min_lv": 12,
+        "max_lv": 17,
+        "weight": 26
+      },
+      {
+        "species": "snover",
+        "min_lv": 12,
+        "max_lv": 17,
+        "weight": 22
+      },
+      {
+        "species": "snorunt",
+        "min_lv": 11,
+        "max_lv": 16,
+        "weight": 18
+      },
+      {
+        "species": "cubchoo",
+        "min_lv": 12,
+        "max_lv": 17,
+        "weight": 16
+      },
+      {
+        "species": "bergmite",
+        "min_lv": 13,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "seel",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "dewgong",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "piloswine",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 5
+      },
+      {
+        "species": "glalie",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      },
+      {
+        "species": "spheal",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "sealeo",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "abomasnow",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      },
+      {
+        "species": "beartic",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      },
+      {
+        "species": "vanillite",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 10
+      },
+      {
+        "species": "cryogonal",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 3
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 14,
+      "y": 29,
+      "to": "storm_ridge",
+      "tx": 14,
+      "ty": 2,
+      "label": "→风暴脊"
+    },
+    {
+      "x": 15,
+      "y": 29,
+      "to": "storm_ridge",
+      "tx": 14,
+      "ty": 2,
+      "label": "→风暴脊"
+    },
+    {
+      "x": 16,
+      "y": 29,
+      "to": "storm_ridge",
+      "tx": 14,
+      "ty": 2,
+      "label": "→风暴脊"
+    },
+    {
+      "x": 0,
+      "y": 15,
+      "to": "sky_cliff",
+      "tx": 33,
+      "ty": 12,
+      "label": "←云崖"
+    },
+    {
+      "x": 0,
+      "y": 16,
+      "to": "sky_cliff",
+      "tx": 33,
+      "ty": 12,
+      "label": "←云崖"
+    },
+    {
+      "x": 15,
+      "y": 0,
+      "to": "snow_town",
+      "tx": 17,
+      "ty": 23,
+      "label": "↑雪镇"
+    },
+    {
+      "x": 16,
+      "y": 0,
+      "to": "snow_town",
+      "tx": 17,
+      "ty": 23,
+      "label": "↑雪镇"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "crystal_mine",
+      "tx": 19,
+      "ty": 2,
+      "label": "↓晶矿坑道"
+    },
+    {
+      "x": 18,
+      "y": 1,
+      "to": "icebound_port",
+      "tx": 19,
+      "ty": 24,
+      "label": "↑冰封港"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "climber",
+      "x": 15,
+      "y": 10,
+      "name": "登山客",
+      "sprite": "npc.png",
+      "kind": "talk",
+      "lines": [
+        "峰顶风大，冰系很活跃。",
+        "听说更北还有极光，不过地图还没画完。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "frost_t1",
+      "x": 10,
+      "y": 20,
+      "name": "滑雪少年",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "lines_before": [
+        "看我的冰滑步！"
+      ],
+      "lines_after": [
+        "……滑倒的是我。"
+      ],
+      "party": [
+        {
+          "species": "swinub",
+          "level": 14
+        },
+        {
+          "species": "snorunt",
+          "level": 15
+        }
+      ],
+      "money": 520
+    },
+    {
+      "id": "frost_t2",
+      "x": 20,
+      "y": 14,
+      "name": "冰雪研究员",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "flag": "beat_frost_t2",
+      "money": 600,
+      "lines_before": [
+        "低温实验开始！"
+      ],
+      "lines_after": [
+        "数据漂亮。"
+      ],
+      "party": [
+        {
+          "species": "snover",
+          "level": 16
+        },
+        {
+          "species": "cubchoo",
+          "level": 17
+        }
+      ]
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 4,
+      "y": 4,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 10,
+      "y": 6,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 20,
+      "y": 4,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 25,
+      "y": 8,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 12,
+      "y": 18,
+      "s": 0.3
+    },
+    {
+      "tex": "obj_grassrock1.png",
+      "x": 18,
+      "y": 20,
+      "s": 0.3
+    }
+  ],
+  "region": "北境",
+  "world_pos": [
+    18,
+    4
+  ],
+  "id": "frost_peak",
+  "spots": [
+    {
+      "id": "frost_peak_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_frost_peak_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "frost_peak_item2",
+      "x": 22,
+      "y": 22,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_frost_peak_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

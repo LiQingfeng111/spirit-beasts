@@ -1,0 +1,540 @@
+{
+  "name": "沉水神殿",
+  "bgm": "cave",
+  "floor": [
+    0.2,
+    0.35,
+    0.45
+  ],
+  "path": [
+    0.45,
+    0.55,
+    0.55
+  ],
+  "tiles": [
+    "################>>>>################",
+    "#...............====...............#",
+    "#.................=................#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.....=...GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.WWWWWWW.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.WWWWWWW.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG.WWWWWWW.GGGGGGGGGGG..#",
+    "#.............WWWWWWW..............#",
+    "#.............WWWWWWW..............#",
+    "#.============WWWWWWW=============.#",
+    "#...GGGGGGGGGGWWWWWWWGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGWWWWWWWGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGWWWWWWWGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#...............====...............#",
+    "################>>>>################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    10,
+    13
+  ],
+  "encounter_rate": 0.15,
+  "encounters": {
+    "G": [
+      {
+        "species": "sandshrew",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 12
+      },
+      {
+        "species": "meowth",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "psyduck",
+        "min_lv": 5,
+        "max_lv": 11,
+        "weight": 14
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 10
+      },
+      {
+        "species": "krabby",
+        "min_lv": 5,
+        "max_lv": 11,
+        "weight": 16
+      },
+      {
+        "species": "shellder",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 10
+      },
+      {
+        "species": "staryu",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "magikarp",
+        "min_lv": 3,
+        "max_lv": 8,
+        "weight": 10
+      },
+      {
+        "species": "wingull",
+        "min_lv": 5,
+        "max_lv": 11,
+        "weight": 14
+      },
+      {
+        "species": "pelipper",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "lotad",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "wailmer",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 4
+      },
+      {
+        "species": "clamperl",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 5
+      },
+      {
+        "species": "luvdisc",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "buizel",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 8
+      },
+      {
+        "species": "shellos",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 8
+      },
+      {
+        "species": "tentacool",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 12
+      },
+      {
+        "species": "cloyster",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 3
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 17,
+      "y": 0,
+      "to": "coral_cove",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑珊瑚湾"
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "to": "coral_cove",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑珊瑚湾"
+    },
+    {
+      "x": 17,
+      "y": 25,
+      "to": "star_harbor",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓星港"
+    },
+    {
+      "x": 18,
+      "y": 25,
+      "to": "star_harbor",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓星港"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "ss_priest",
+      "x": 12,
+      "y": 12,
+      "name": "神殿守护",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "潮水退去才会露出通道。",
+        "据说神殿深处有海之传说。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "ss_t1",
+      "x": 26,
+      "y": 10,
+      "name": "深潜者",
+      "sprite": "char_water_boss.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是深潜者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "sharpedo",
+          "level": 24
+        },
+        {
+          "species": "tentacruel",
+          "level": 23
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1300
+    },
+    {
+      "id": "ss_t2",
+      "x": 8,
+      "y": 18,
+      "name": "潮汐祭司",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是潮汐祭司！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "omastar",
+          "level": 24
+        },
+        {
+          "species": "kabutops",
+          "level": 24
+        },
+        {
+          "species": "relicanth",
+          "level": 25
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1400
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 10,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 24,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 6,
+      "y": 16,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 22,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 20,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "ss_f1",
+      "x": 13,
+      "y": 12,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 12,
+      "max_lv": 24
+    },
+    {
+      "id": "ss_f2",
+      "x": 21,
+      "y": 12,
+      "kind": "fish",
+      "label": "神殿钓点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "relicanth",
+          "weight": 10
+        },
+        {
+          "species": "dratini",
+          "weight": 8
+        },
+        {
+          "species": "feebas",
+          "weight": 6
+        },
+        {
+          "species": "magikarp",
+          "weight": 20
+        }
+      ],
+      "min_lv": 14,
+      "max_lv": 26
+    },
+    {
+      "id": "ss_i1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "water_stone",
+      "count": 1,
+      "flag": "item_ss_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "ss_lg",
+      "x": 18,
+      "y": 12,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "kyogre"
+      ],
+      "min_lv": 60,
+      "max_lv": 65,
+      "flag": "legend_ss_lg",
+      "lines": [
+        "神殿震动……",
+        "盖欧卡的幻影？！"
+      ]
+    }
+  ],
+  "water": [
+    0.2,
+    0.45,
+    0.85
+  ],
+  "id": "sunken_shrine"
+}

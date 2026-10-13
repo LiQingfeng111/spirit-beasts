@@ -1,0 +1,735 @@
+{
+  "id": "lake_haven",
+  "name": "湖畔镇",
+  "bgm": "overworld",
+  "floor": [
+    0.3,
+    0.55,
+    0.4
+  ],
+  "path": [
+    0.75,
+    0.7,
+    0.5
+  ],
+  "tiles": [
+    "#################>>>>###############",
+    "#................====..............#",
+    "#................>=................#",
+    "#.................=................#",
+    "#...............===................#",
+    "#...............===................#",
+    "#...............===................#",
+    "#...............===................#",
+    "#...............==....HHHHHHH......#",
+    "#...............==....HHHHHHH......#",
+    "#...............==....HHHHHHH......#",
+    ">=..............==....HHHHHHH......#",
+    ">=.==============================.=>",
+    ">=.==============================.=>",
+    "#...............==................=>",
+    "#...............==................=>",
+    "#.......GGGGGGG.==................=>",
+    "#.......GGGGGGG.==.................#",
+    "#.......GGGGGGG.==.................#",
+    "#.......GGGGGGG.==.................#",
+    "#.......GGGGGGG.==.................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................===.............#",
+    "###################>>>##############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    3,
+    12
+  ],
+  "encounter_rate": 0.12,
+  "encounters": {
+    "G": [
+      {
+        "species": "magikarp",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 20
+      },
+      {
+        "species": "goldeen",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 18
+      },
+      {
+        "species": "psyduck",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 16
+      },
+      {
+        "species": "poliwag",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 16
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "seel",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "dratini",
+        "min_lv": 15,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "marill",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 12
+      },
+      {
+        "species": "lotad",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "corphish",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 8
+      },
+      {
+        "species": "sandshrew",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 12
+      },
+      {
+        "species": "meowth",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "krabby",
+        "min_lv": 5,
+        "max_lv": 11,
+        "weight": 16
+      },
+      {
+        "species": "shellder",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 10
+      },
+      {
+        "species": "staryu",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 8
+      },
+      {
+        "species": "wingull",
+        "min_lv": 5,
+        "max_lv": 11,
+        "weight": 14
+      },
+      {
+        "species": "pelipper",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 4
+      },
+      {
+        "species": "wailmer",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 4
+      },
+      {
+        "species": "clamperl",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 5
+      },
+      {
+        "species": "luvdisc",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 6
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 1,
+      "y": 12,
+      "to": "stone_route",
+      "tx": 44,
+      "ty": 9,
+      "label": "←岩途"
+    },
+    {
+      "x": 17,
+      "y": 2,
+      "to": "storm_ridge",
+      "tx": 12,
+      "ty": 20,
+      "label": "↑风暴岭"
+    },
+    {
+      "x": 18,
+      "y": 1,
+      "to": "crystal_falls",
+      "tx": 15,
+      "ty": 26,
+      "label": "↑晶瀑谷"
+    },
+    {
+      "x": 35,
+      "y": 13,
+      "to": "sun_meadow",
+      "tx": 2,
+      "ty": 14,
+      "label": "→阳光草甸"
+    },
+    {
+      "x": 35,
+      "y": 14,
+      "to": "sun_meadow",
+      "tx": 2,
+      "ty": 14,
+      "label": "→阳光草甸"
+    },
+    {
+      "x": 35,
+      "y": 15,
+      "to": "sun_meadow",
+      "tx": 2,
+      "ty": 14,
+      "label": "→阳光草甸"
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "to": "waterfall_cave",
+      "tx": 16,
+      "ty": 21,
+      "label": "↑飞瀑洞"
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "to": "waterfall_cave",
+      "tx": 16,
+      "ty": 21,
+      "label": "↑飞瀑洞"
+    },
+    {
+      "x": 20,
+      "y": 25,
+      "to": "battle_arena",
+      "tx": 17,
+      "ty": 2,
+      "label": "↓对战竞技场"
+    },
+    {
+      "x": 35,
+      "y": 14,
+      "to": "ancient_library",
+      "tx": 2,
+      "ty": 13,
+      "label": "→古代图书馆"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "nurse",
+      "x": 23,
+      "y": 8,
+      "name": "湖畔看护",
+      "sprite": "char_healer.png",
+      "kind": "healer"
+    },
+    {
+      "id": "pc2",
+      "x": 26,
+      "y": 9,
+      "name": "仓库终端",
+      "sprite": "char_young_girl.png",
+      "kind": "pc",
+      "lines": [
+        "湖畔镇仓库已连接。"
+      ]
+    },
+    {
+      "id": "shop2",
+      "x": 20,
+      "y": 13,
+      "name": "道具商",
+      "sprite": "char_seller.png",
+      "kind": "seller"
+    },
+    {
+      "id": "guide",
+      "x": 12,
+      "y": 12,
+      "name": "向导",
+      "sprite": "char_girl.png",
+      "kind": "talk",
+      "lines": [
+        "北边风暴岭有第二馆主。",
+        "站在 H 地砖也能回复。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "gym2",
+      "x": 17,
+      "y": 6,
+      "name": "水流馆主·水心",
+      "sprite": "char_water_boss.png",
+      "kind": "gym",
+      "lines_before": [
+        "湖憩镇水流馆主水心。",
+        "潮汐会吞没弱者——来吧！"
+      ],
+      "lines_after": [
+        "清澈的对战……水流徽章给你。",
+        "北方风暴脊有雷鸣馆，南方星港有海风馆。"
+      ],
+      "party": [
+        {
+          "species": "psyduck",
+          "level": 16
+        },
+        {
+          "species": "buizel",
+          "level": 17
+        },
+        {
+          "species": "staryu",
+          "level": 18
+        },
+        {
+          "species": "wartortle",
+          "level": 19
+        }
+      ],
+      "flag": "beat_gym2",
+      "badge": "水流徽章",
+      "money": 1600
+    },
+    {
+      "id": "lake_t1",
+      "x": 8,
+      "y": 10,
+      "name": "钓鱼少年",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "lines_before": [
+        "刚钓到的，来比试！"
+      ],
+      "lines_after": [
+        "放生了……"
+      ],
+      "party": [
+        {
+          "species": "magikarp",
+          "level": 12
+        },
+        {
+          "species": "goldeen",
+          "level": 14
+        }
+      ],
+      "money": 400,
+      "flag": "beat_lake_t1"
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_hospital.png",
+      "x": 24,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_house_large_alt.png",
+      "x": 14,
+      "y": 5,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_teal_tree.png",
+      "x": 5,
+      "y": 6,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_teal_tree.png",
+      "x": 30,
+      "y": 16,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_arena_water.png",
+      "x": 18,
+      "y": 10,
+      "s": 0.25
+    }
+  ],
+  "spots": [
+    {
+      "id": "lake_haven_fish",
+      "x": 16,
+      "y": 13,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 5,
+      "max_lv": 20
+    },
+    {
+      "id": "lake_haven_fish2",
+      "x": 20,
+      "y": 13,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 5,
+      "max_lv": 20
+    },
+    {
+      "id": "lake_haven_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_lake_haven_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "lake_haven_item2",
+      "x": 28,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_lake_haven_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

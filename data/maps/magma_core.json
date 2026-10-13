@@ -1,0 +1,348 @@
+{
+  "name": "熔心洞窟",
+  "bgm": "cave",
+  "floor": [
+    0.45,
+    0.25,
+    0.18
+  ],
+  "path": [
+    0.55,
+    0.35,
+    0.25
+  ],
+  "tiles": [
+    "#################>>>>#################",
+    "#................====................#",
+    "#..................=.................#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..................=..GGGGGGGGGGGGG..#",
+    "#..................=.................#",
+    "#.==================================.#",
+    "#..................=.................#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#..................=.................#",
+    "#................====................#",
+    "#################>>>>#################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    14
+  ],
+  "encounter_rate": 0.2,
+  "encounters": {
+    "G": [
+      {
+        "species": "growlithe",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "ponyta",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 14
+      },
+      {
+        "species": "vulpix",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "magmar",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 6
+      },
+      {
+        "species": "slugma",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "magcargo",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "numel",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "torkoal",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "darumaka",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "larvesta",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 3
+      },
+      {
+        "species": "heatmor",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "litwick",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "houndour",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 10
+      },
+      {
+        "species": "charmeleon",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 2
+      },
+      {
+        "species": "camerupt",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 4
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 18,
+      "y": 0,
+      "to": "volcano_path",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑熔岩道"
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "to": "volcano_path",
+      "tx": 20,
+      "ty": 24,
+      "label": "↑熔岩道"
+    },
+    {
+      "x": 18,
+      "y": 27,
+      "to": "ash_trail",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓灰烬小径"
+    },
+    {
+      "x": 19,
+      "y": 27,
+      "to": "ash_trail",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓灰烬小径"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mc_geo",
+      "x": 14,
+      "y": 13,
+      "name": "火山学家",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "核心温度极高。",
+        "火系与部分岩石系。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "mc_t1",
+      "x": 28,
+      "y": 10,
+      "name": "熔岩行者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是熔岩行者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "magmar",
+          "level": 28
+        },
+        {
+          "species": "camerupt",
+          "level": 28
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1700
+    },
+    {
+      "id": "mc_t2",
+      "x": 8,
+      "y": 18,
+      "name": "炎之武者",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是炎之武者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "arcanine",
+          "level": 30
+        },
+        {
+          "species": "typhlosion",
+          "level": 30
+        },
+        {
+          "species": "torkoal",
+          "level": 29
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1900
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 12,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 26,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 32,
+      "y": 9,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 24,
+      "y": 20,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 22,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "mc_i1",
+      "x": 10,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "fire_stone",
+      "count": 1,
+      "flag": "item_mc_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "mc_i2",
+      "x": 30,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "level_stone_m",
+      "count": 1,
+      "flag": "item_mc_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "mc_lg",
+      "x": 18,
+      "y": 14,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "groudon"
+      ],
+      "min_lv": 60,
+      "max_lv": 65,
+      "flag": "legend_mc_lg",
+      "lines": [
+        "大地震颤……",
+        "固拉多！"
+      ]
+    }
+  ],
+  "id": "magma_core"
+}

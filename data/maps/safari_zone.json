@@ -1,0 +1,430 @@
+{
+  "name": "狩猎区",
+  "bgm": "overworld",
+  "floor": [
+    0.3,
+    0.55,
+    0.3
+  ],
+  "path": [
+    0.7,
+    0.65,
+    0.4
+  ],
+  "tiles": [
+    "####################>>>>####################",
+    "#...................====...................#",
+    "#.....................=....................#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    ">=....................=....................#",
+    ">=.GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    ">=.GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    ">==GGGGGGGGGGGG=GGGGGGGGGGGGG=GGGGGGGGGGG=.#",
+    ">=.GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    ">=.GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    ">=.GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG.GGGGGGGGGGGGG.GGGGGGGGGGG..#",
+    "#.....................=....................#",
+    "#.......GGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG....#",
+    "#.......GGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG....#",
+    "#.......GGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG....#",
+    "#.......GGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG....#",
+    "#.......GGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG....#",
+    "#.......GGGGGGGGGGGGG.=.GGGGGGGGGGGGGGG....#",
+    "#..........................................#",
+    "############################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    22,
+    16
+  ],
+  "encounter_rate": 0.28,
+  "encounters": {
+    "G": [
+      {
+        "species": "chansey",
+        "min_lv": 15,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "scyther",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "pinsir",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "kangaskhan",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "tauros",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "exeggcute",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 12
+      },
+      {
+        "species": "rhyhorn",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 10
+      },
+      {
+        "species": "doduo",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 12
+      },
+      {
+        "species": "paras",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "venonat",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 12
+      },
+      {
+        "species": "abra",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "nidorino",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "nidorina",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "nidoran_f",
+        "min_lv": 15,
+        "max_lv": 22,
+        "weight": 10
+      },
+      {
+        "species": "nidoran_m",
+        "min_lv": 15,
+        "max_lv": 22,
+        "weight": 10
+      },
+      {
+        "species": "psyduck",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 15,
+        "max_lv": 22,
+        "weight": 6
+      },
+      {
+        "species": "dratini",
+        "min_lv": 18,
+        "max_lv": 26,
+        "weight": 2
+      },
+      {
+        "species": "girafarig",
+        "min_lv": 16,
+        "max_lv": 24,
+        "weight": 4
+      },
+      {
+        "species": "miltank",
+        "min_lv": 18,
+        "max_lv": 26,
+        "weight": 3
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 15,
+      "to": "desert_oasis",
+      "tx": 37,
+      "ty": 13,
+      "label": "←沙漠绿洲"
+    },
+    {
+      "x": 0,
+      "y": 16,
+      "to": "desert_oasis",
+      "tx": 37,
+      "ty": 13,
+      "label": "←沙漠绿洲"
+    },
+    {
+      "x": 21,
+      "y": 0,
+      "to": "ancient_ruins",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑古代遗迹"
+    },
+    {
+      "x": 22,
+      "y": 0,
+      "to": "ancient_ruins",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑古代遗迹"
+    },
+    {
+      "x": 1,
+      "y": 14,
+      "to": "grassland_station",
+      "tx": 34,
+      "ty": 12,
+      "label": "←草原驿站"
+    },
+    {
+      "x": 1,
+      "y": 18,
+      "to": "labyrinth_ruins",
+      "tx": 42,
+      "ty": 16,
+      "label": "←迷宫遗迹"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sz_warden",
+      "x": 16,
+      "y": 15,
+      "name": "狩猎区管理员",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "这里物种极丰富！",
+        "遭遇率很高，注意队伍状态。",
+        "北门连着古代遗迹后方。"
+      ]
+    },
+    {
+      "id": "sz_healer",
+      "x": 12,
+      "y": 14,
+      "name": "巡回护士",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "随时为你治疗。"
+      ]
+    },
+    {
+      "id": "sz_seller",
+      "x": 22,
+      "y": 15,
+      "name": "探险商店",
+      "sprite": "char_seller.png",
+      "kind": "seller",
+      "lines": [
+        "补充伤药吧。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "sz_t1",
+      "x": 34,
+      "y": 10,
+      "name": "生态研究员",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是生态研究员！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "scyther",
+          "level": 20
+        },
+        {
+          "species": "pinsir",
+          "level": 20
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1200
+    },
+    {
+      "id": "sz_t2",
+      "x": 10,
+      "y": 24,
+      "name": "原野巡护",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是原野巡护！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "kangaskhan",
+          "level": 22
+        },
+        {
+          "species": "rhydon",
+          "level": 21
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1300
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 10,
+      "y": 8,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 18,
+      "y": 4,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 25,
+      "y": 7,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 35,
+      "y": 5,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 38,
+      "y": 9,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 16,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 14,
+      "y": 18,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 22,
+      "y": 16,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 32,
+      "y": 19,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 12,
+      "y": 26,
+      "s": 0.27
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 28,
+      "y": 27,
+      "s": 0.27
+    }
+  ],
+  "id": "safari_zone",
+  "spots": [
+    {
+      "id": "safari_zone_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_safari_zone_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "safari_zone_item2",
+      "x": 36,
+      "y": 24,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_safari_zone_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

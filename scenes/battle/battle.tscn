@@ -1,0 +1,257 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/battle/battle_controller.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/graphics/battle_bg_0.png" id="2"]
+
+[node name="Battle" type="Node2D"]
+script = ExtResource("1")
+
+[node name="BG" type="TextureRect" parent="."]
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="EnemySprite" type="TextureRect" parent="."]
+offset_left = 430.0
+offset_top = 28.0
+offset_right = 590.0
+offset_bottom = 168.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 2
+
+[node name="PlayerSprite" type="TextureRect" parent="."]
+offset_left = 36.0
+offset_top = 88.0
+offset_right = 246.0
+offset_bottom = 248.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 2
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="EnemyPanel" type="PanelContainer" parent="UI"]
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 300.0
+offset_bottom = 64.0
+
+[node name="EVBox" type="VBoxContainer" parent="UI/EnemyPanel"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="EnemyInfo" type="Label" parent="UI/EnemyPanel/EVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+text = "对手"
+autowrap_mode = 3
+
+[node name="EnemyHPRow" type="HBoxContainer" parent="UI/EnemyPanel/EVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="EnemyHP" type="ProgressBar" parent="UI/EnemyPanel/EVBox/EnemyHPRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 12)
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="EnemyHPLabel" type="Label" parent="UI/EnemyPanel/EVBox/EnemyHPRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+text = "0/0"
+horizontal_alignment = 2
+
+[node name="PlayerPanel" type="PanelContainer" parent="UI"]
+offset_left = 326.0
+offset_top = 196.0
+offset_right = 632.0
+offset_bottom = 252.0
+
+[node name="PVBox" type="VBoxContainer" parent="UI/PlayerPanel"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="PlayerInfo" type="Label" parent="UI/PlayerPanel/PVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+text = "我方"
+autowrap_mode = 3
+
+[node name="PlayerHPRow" type="HBoxContainer" parent="UI/PlayerPanel/PVBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="PlayerHP" type="ProgressBar" parent="UI/PlayerPanel/PVBox/PlayerHPRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 12)
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="PlayerHPLabel" type="Label" parent="UI/PlayerPanel/PVBox/PlayerHPRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+text = "0/0"
+horizontal_alignment = 2
+
+[node name="LogPanel" type="PanelContainer" parent="UI"]
+offset_left = 8.0
+offset_top = 258.0
+offset_right = 318.0
+offset_bottom = 352.0
+
+[node name="Log" type="Label" parent="UI/LogPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(1, 1, 0.88, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+text = "战斗开始"
+autowrap_mode = 3
+vertical_alignment = 1
+
+[node name="CommandBox" type="GridContainer" parent="UI"]
+unique_name_in_owner = true
+offset_left = 326.0
+offset_top = 258.0
+offset_right = 632.0
+offset_bottom = 352.0
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
+columns = 2
+
+[node name="Fight" type="Button" parent="UI/CommandBox"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "战斗"
+
+[node name="Bag" type="Button" parent="UI/CommandBox"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "背包"
+
+[node name="Team" type="Button" parent="UI/CommandBox"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "精灵"
+
+[node name="Run" type="Button" parent="UI/CommandBox"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "逃跑"
+
+[node name="MoveBox" type="VBoxContainer" parent="UI"]
+unique_name_in_owner = true
+visible = false
+offset_left = 326.0
+offset_top = 258.0
+offset_right = 632.0
+offset_bottom = 352.0
+theme_override_constants/separation = 4
+
+[node name="MoveGrid" type="GridContainer" parent="UI/MoveBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/h_separation = 4
+theme_override_constants/v_separation = 4
+columns = 2
+
+[node name="Move0" type="Button" parent="UI/MoveBox/MoveGrid"]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "技能1"
+
+[node name="Move1" type="Button" parent="UI/MoveBox/MoveGrid"]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "技能2"
+
+[node name="Move2" type="Button" parent="UI/MoveBox/MoveGrid"]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "技能3"
+
+[node name="Move3" type="Button" parent="UI/MoveBox/MoveGrid"]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "技能4"
+
+[node name="Back" type="Button" parent="UI/MoveBox"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "返回"
+
+[node name="ItemBox" type="VBoxContainer" parent="UI"]
+unique_name_in_owner = true
+visible = false
+offset_left = 326.0
+offset_top = 258.0
+offset_right = 632.0
+offset_bottom = 352.0
+theme_override_constants/separation = 4
+
+[node name="Ball" type="Button" parent="UI/ItemBox"]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+size_flags_vertical = 3
+text = "精灵球"
+
+[node name="Potion" type="Button" parent="UI/ItemBox"]
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+size_flags_vertical = 3
+text = "伤药"
+
+[node name="Back" type="Button" parent="UI/ItemBox"]
+custom_minimum_size = Vector2(0, 24)
+layout_mode = 2
+text = "返回"

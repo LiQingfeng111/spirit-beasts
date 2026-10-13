@@ -1,0 +1,17 @@
+.godot/
+*.apk
+*.apk.idsig
+*.exe
+*.pck
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.save
+accounts.json
+.vscode/
+.idea/
+
+# nested downloads / third-party checkouts
+assets/_download/
+**/Python-Monsters/

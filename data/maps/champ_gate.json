@@ -1,0 +1,383 @@
+{
+  "name": "冠军门前",
+  "bgm": "overworld",
+  "floor": [
+    0.3,
+    0.3,
+    0.35
+  ],
+  "path": [
+    0.55,
+    0.5,
+    0.45
+  ],
+  "tiles": [
+    "###############>>>>###############",
+    "#..............====..............#",
+    "#................=...............#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#..GGGGGGGG......=....GGGGGGGGG..#",
+    "#................=...............#",
+    "#.............H..=...............#",
+    "#................=...............#",
+    "#.==============================.#",
+    "#................=...............#",
+    "#..GGGGGGGGGG....=..GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=..GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=..GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=..GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=..GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=..GGGGGGGGGGG..#",
+    "#..GGGGGGGGGG....=..GGGGGGGGGGG..#",
+    "#................=...............#",
+    "#..............====..............#",
+    "###############>>>>###############"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    16,
+    14
+  ],
+  "encounter_rate": 0.12,
+  "encounters": {
+    "G": [
+      {
+        "species": "dratini",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "dragonair",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 4
+      },
+      {
+        "species": "bagon",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 10
+      },
+      {
+        "species": "shelgon",
+        "min_lv": 22,
+        "max_lv": 28,
+        "weight": 6
+      },
+      {
+        "species": "gible",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 10
+      },
+      {
+        "species": "gabite",
+        "min_lv": 22,
+        "max_lv": 28,
+        "weight": 6
+      },
+      {
+        "species": "axew",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 10
+      },
+      {
+        "species": "fraxure",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "deino",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 8
+      },
+      {
+        "species": "zweilous",
+        "min_lv": 24,
+        "max_lv": 30,
+        "weight": 4
+      },
+      {
+        "species": "goomy",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "sliggoo",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "jangmo_o",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "hakamo_o",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "swablu",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "altaria",
+        "min_lv": 20,
+        "max_lv": 26,
+        "weight": 3
+      },
+      {
+        "species": "drampa",
+        "min_lv": 22,
+        "max_lv": 28,
+        "weight": 2
+      },
+      {
+        "species": "pupitar",
+        "min_lv": 22,
+        "max_lv": 28,
+        "weight": 6
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 16,
+      "y": 0,
+      "to": "victory_road",
+      "tx": 18,
+      "ty": 26,
+      "label": "↑冠军之路"
+    },
+    {
+      "x": 17,
+      "y": 0,
+      "to": "victory_road",
+      "tx": 18,
+      "ty": 26,
+      "label": "↑冠军之路"
+    },
+    {
+      "x": 16,
+      "y": 23,
+      "to": "dragon_spine",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓龙骨山脉"
+    },
+    {
+      "x": 17,
+      "y": 23,
+      "to": "dragon_spine",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓龙骨山脉"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "cg_guard",
+      "x": 12,
+      "y": 11,
+      "name": "门卫",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "前面就是冠军之路。",
+        "没准备好会被打回来。"
+      ]
+    },
+    {
+      "id": "cg_healer",
+      "x": 8,
+      "y": 10,
+      "name": "最后医护",
+      "sprite": "char_healer.png",
+      "kind": "healer",
+      "lines": [
+        "这是进门前最后一次免费恢复。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "cg_t1",
+      "x": 24,
+      "y": 8,
+      "name": "四天王护卫A",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是四天王护卫A！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "tyranitar",
+          "level": 38
+        },
+        {
+          "species": "haxorus",
+          "level": 38
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 2500
+    },
+    {
+      "id": "cg_t2",
+      "x": 24,
+      "y": 16,
+      "name": "四天王护卫B",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是四天王护卫B！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "garchomp",
+          "level": 39
+        },
+        {
+          "species": "metagross",
+          "level": 39
+        },
+        {
+          "species": "salamence",
+          "level": 39
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 2800
+    },
+    {
+      "id": "cg_champ",
+      "x": 16,
+      "y": 8,
+      "name": "冠军门主",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "gym",
+      "lines_before": [
+        "想进冠军之路？先过我这关！"
+      ],
+      "lines_after": [
+        "通行证给你。去创造传说吧！"
+      ],
+      "party": [
+        {
+          "species": "dragonite",
+          "level": 42
+        },
+        {
+          "species": "tyranitar",
+          "level": 42
+        },
+        {
+          "species": "metagross",
+          "level": 42
+        },
+        {
+          "species": "garchomp",
+          "level": 43
+        },
+        {
+          "species": "hydreigon",
+          "level": 43
+        }
+      ],
+      "flag": "beat_champ_gate",
+      "badge": "冠军通行证",
+      "money": 4000
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 16,
+      "y": 12,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "cg_i1",
+      "x": 10,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "level_stone_l",
+      "count": 1,
+      "flag": "item_cg_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "cg_i2",
+      "x": 26,
+      "y": 18,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_l",
+      "count": 2,
+      "flag": "item_cg_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ],
+  "id": "champ_gate"
+}

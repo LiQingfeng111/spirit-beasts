@@ -1,0 +1,351 @@
+{
+  "name": "雷冠峰",
+  "bgm": "overworld",
+  "floor": [
+    0.4,
+    0.4,
+    0.35
+  ],
+  "path": [
+    0.6,
+    0.58,
+    0.4
+  ],
+  "tiles": [
+    "################>>>>################",
+    "#...............====...............#",
+    "#.................=................#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#.................=.GGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#.================================.#",
+    "#.................=................#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGG...=.GGGGGGGGGGGGG..#",
+    "#.................=................#",
+    "#...............====...............#",
+    "################>>>>################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    14
+  ],
+  "encounter_rate": 0.18,
+  "encounters": {
+    "G": [
+      {
+        "species": "pikachu",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "magnemite",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "voltorb",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "electabuzz",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 6
+      },
+      {
+        "species": "chinchou",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 8
+      },
+      {
+        "species": "mareep",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 12
+      },
+      {
+        "species": "flaaffy",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 6
+      },
+      {
+        "species": "electrike",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 12
+      },
+      {
+        "species": "manectric",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 6
+      },
+      {
+        "species": "plusle",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 6
+      },
+      {
+        "species": "minun",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 6
+      },
+      {
+        "species": "shinx",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "luxio",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 5
+      },
+      {
+        "species": "joltik",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "tynamo",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 6
+      },
+      {
+        "species": "helioptile",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 6
+      },
+      {
+        "species": "charjabug",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "togedemaru",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 17,
+      "y": 27,
+      "to": "thunder_plains",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓雷鸣平原"
+    },
+    {
+      "x": 18,
+      "y": 27,
+      "to": "thunder_plains",
+      "tx": 20,
+      "ty": 3,
+      "label": "↓雷鸣平原"
+    },
+    {
+      "x": 17,
+      "y": 0,
+      "to": "sky_cliff",
+      "tx": 20,
+      "ty": 22,
+      "label": "↑云崖"
+    },
+    {
+      "x": 18,
+      "y": 0,
+      "to": "sky_cliff",
+      "tx": 20,
+      "ty": 22,
+      "label": "↑云崖"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tp_scout",
+      "x": 14,
+      "y": 13,
+      "name": "气象员",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "峰顶常年雷暴。",
+        "电系宝可梦的天堂。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "tp_t1",
+      "x": 26,
+      "y": 10,
+      "name": "雷之修士",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是雷之修士！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "electabuzz",
+          "level": 26
+        },
+        {
+          "species": "magneton",
+          "level": 26
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1600
+    },
+    {
+      "id": "tp_t2",
+      "x": 8,
+      "y": 18,
+      "name": "风暴猎手",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是风暴猎手！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "raichu",
+          "level": 28
+        },
+        {
+          "species": "luxray",
+          "level": 28
+        },
+        {
+          "species": "manectric",
+          "level": 29
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1800
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 12,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 24,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 9,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 26,
+      "y": 20,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 31,
+      "y": 22,
+      "s": 0.26
+    }
+  ],
+  "spots": [
+    {
+      "id": "tp_i1",
+      "x": 10,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "thunder_stone",
+      "count": 1,
+      "flag": "item_tp_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "tp_lg",
+      "x": 18,
+      "y": 12,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "zapdos"
+      ],
+      "min_lv": 55,
+      "max_lv": 60,
+      "flag": "legend_tp_lg",
+      "lines": [
+        "雷光凝聚……",
+        "闪电鸟！"
+      ]
+    }
+  ],
+  "id": "thunder_peak"
+}

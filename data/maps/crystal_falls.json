@@ -1,0 +1,679 @@
+{
+  "id": "crystal_falls",
+  "name": "晶瀑谷",
+  "bgm": "overworld",
+  "floor": [
+    0.35,
+    0.5,
+    0.55
+  ],
+  "path": [
+    0.7,
+    0.72,
+    0.78
+  ],
+  "water": [
+    0.35,
+    0.65,
+    0.9
+  ],
+  "tile_size": 16,
+  "player_start": [
+    15,
+    26
+  ],
+  "encounter_rate": 0.17,
+  "encounters": {
+    "G": [
+      {
+        "species": "goldeen",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 18
+      },
+      {
+        "species": "seaking",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 10
+      },
+      {
+        "species": "psyduck",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 15
+      },
+      {
+        "species": "slowpoke",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 12
+      },
+      {
+        "species": "staryu",
+        "min_lv": 15,
+        "max_lv": 22,
+        "weight": 12
+      },
+      {
+        "species": "seel",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 12
+      },
+      {
+        "species": "horsea",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 11
+      },
+      {
+        "species": "dratini",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 10
+      },
+      {
+        "species": "lotad",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "surskit",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "feebas",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 4
+      },
+      {
+        "species": "zubat",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 22
+      },
+      {
+        "species": "geodude",
+        "min_lv": 6,
+        "max_lv": 12,
+        "weight": 20
+      },
+      {
+        "species": "onix",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "machop",
+        "min_lv": 7,
+        "max_lv": 13,
+        "weight": 10
+      },
+      {
+        "species": "cubone",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 8
+      },
+      {
+        "species": "rhyhorn",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 6
+      },
+      {
+        "species": "aron",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "mawile",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 5
+      },
+      {
+        "species": "sableye",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 5
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 15,
+      "y": 28,
+      "to": "lake_haven",
+      "tx": 18,
+      "ty": 4,
+      "label": "↓湖畔镇"
+    },
+    {
+      "x": 15,
+      "y": 1,
+      "to": "ash_trail",
+      "tx": 12,
+      "ty": 22,
+      "label": "↑灰烬小径"
+    },
+    {
+      "x": 0,
+      "y": 15,
+      "to": "waterfall_cave",
+      "tx": 31,
+      "ty": 11,
+      "label": "←飞瀑洞"
+    },
+    {
+      "x": 0,
+      "y": 16,
+      "to": "waterfall_cave",
+      "tx": 31,
+      "ty": 11,
+      "label": "←飞瀑洞"
+    },
+    {
+      "x": 35,
+      "y": 15,
+      "to": "snow_town",
+      "tx": 2,
+      "ty": 12,
+      "label": "→雪镇"
+    },
+    {
+      "x": 35,
+      "y": 16,
+      "to": "snow_town",
+      "tx": 2,
+      "ty": 12,
+      "label": "→雪镇"
+    },
+    {
+      "x": 18,
+      "y": 1,
+      "to": "crystal_mine",
+      "tx": 19,
+      "ty": 24,
+      "label": "↑晶矿坑道"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "geo",
+      "x": 18,
+      "y": 15,
+      "name": "地质学者",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "瀑布晶体反射月光。",
+        "北边灰烬小径更强。"
+      ]
+    },
+    {
+      "id": "pc",
+      "x": 14,
+      "y": 15,
+      "name": "谷地终端",
+      "sprite": "char_young_girl.png",
+      "kind": "pc",
+      "lines": [
+        "晶瀑谷仓库节点。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "fall1",
+      "x": 10,
+      "y": 20,
+      "name": "瀑旁修行者",
+      "sprite": "char_grass_boss.png",
+      "kind": "trainer",
+      "lines_before": [
+        "听瀑声，然后开战！"
+      ],
+      "lines_after": [
+        "你的节奏很稳。"
+      ],
+      "party": [
+        {
+          "species": "gastly",
+          "level": 12
+        },
+        {
+          "species": "seel",
+          "level": 13
+        },
+        {
+          "species": "ivysaur",
+          "level": 14
+        }
+      ],
+      "flag": "beat_fall1",
+      "money": 480
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_ice_tree.png",
+      "x": 6,
+      "y": 12,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_ice_tree.png",
+      "x": 24,
+      "y": 12,
+      "s": 0.28
+    },
+    {
+      "tex": "obj_ruin_gate.png",
+      "x": 14,
+      "y": 8,
+      "s": 0.245
+    },
+    {
+      "tex": "obj_icerock1.png",
+      "x": 8,
+      "y": 22,
+      "s": 0.32,
+      "block": false
+    },
+    {
+      "tex": "obj_icerock2.png",
+      "x": 25,
+      "y": 22,
+      "s": 0.32,
+      "block": false
+    },
+    {
+      "tex": "obj_teal_tree.png",
+      "x": 19,
+      "y": 15,
+      "s": 0.266
+    }
+  ],
+  "tiles": [
+    "##############>>>>>>################",
+    "#.............======..=............#",
+    "#.............=.WWWWW.=............#",
+    "#.GGGGGGG.....=.WWWWW.=...GGGGGGGG.#",
+    "#.GGGGGGG.....=.WWWWW.=...GGGGGGGG.#",
+    "#.GGGGGGG.....=.WWWWW.=...GGGGGGGG.#",
+    "#.GGGGGGG.....=.WWWWW.=...GGGGGGGG.#",
+    "#.GGGGGGG.....=.WWWWW.=...GGGGGGGG.#",
+    "#.GGGGGGG.....=.WWWWW.=...GGGGGGGG.#",
+    "#.GGGGGGG.....=.WWWWW.=...GGGGGGGG.#",
+    "#.............=.WWWWW.=...GGGGGGGG.#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    ">=..........H.=.WWWWW.=...........=>",
+    ">===========H======================>",
+    ">=............=.WWWWW.=...........=>",
+    ">=............=.WWWWW.=...........=>",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............=.WWWWW.=............#",
+    "#.............===.=...=............#",
+    "##############>>>###################"
+  ],
+  "spots": [
+    {
+      "id": "crystal_falls_fish",
+      "x": 16,
+      "y": 15,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 5,
+      "max_lv": 20
+    },
+    {
+      "id": "crystal_falls_fish2",
+      "x": 20,
+      "y": 15,
+      "kind": "fish",
+      "label": "钓鱼点",
+      "lines": [
+        "这里可以钓鱼。",
+        "按交互键甩竿！"
+      ],
+      "species": [
+        {
+          "species": "magikarp",
+          "weight": 40
+        },
+        {
+          "species": "goldeen",
+          "weight": 18
+        },
+        {
+          "species": "tentacool",
+          "weight": 14
+        },
+        {
+          "species": "psyduck",
+          "weight": 10
+        },
+        {
+          "species": "slowpoke",
+          "weight": 8
+        },
+        {
+          "species": "staryu",
+          "weight": 8
+        },
+        {
+          "species": "chinchou",
+          "weight": 8
+        },
+        {
+          "species": "carvanha",
+          "weight": 6
+        },
+        {
+          "species": "barboach",
+          "weight": 8
+        },
+        {
+          "species": "corphish",
+          "weight": 6
+        },
+        {
+          "species": "finneon",
+          "weight": 6
+        },
+        {
+          "species": "basculin",
+          "weight": 5
+        },
+        {
+          "species": "wishiwashi",
+          "weight": 4
+        },
+        {
+          "species": "feebas",
+          "weight": 2
+        },
+        {
+          "species": "dratini",
+          "weight": 2
+        },
+        {
+          "species": "qwilfish",
+          "weight": 5
+        },
+        {
+          "species": "remoraid",
+          "weight": 6
+        },
+        {
+          "species": "mantine",
+          "weight": 3
+        },
+        {
+          "species": "wailmer",
+          "weight": 4
+        },
+        {
+          "species": "clamperl",
+          "weight": 4
+        },
+        {
+          "species": "relicanth",
+          "weight": 2
+        },
+        {
+          "species": "luvdisc",
+          "weight": 5
+        },
+        {
+          "species": "buizel",
+          "weight": 6
+        },
+        {
+          "species": "shellos",
+          "weight": 5
+        },
+        {
+          "species": "alomomola",
+          "weight": 3
+        },
+        {
+          "species": "tynamo",
+          "weight": 3
+        },
+        {
+          "species": "stunfisk",
+          "weight": 3
+        },
+        {
+          "species": "clauncher",
+          "weight": 4
+        },
+        {
+          "species": "skrelp",
+          "weight": 4
+        },
+        {
+          "species": "pyukumuku",
+          "weight": 3
+        },
+        {
+          "species": "bruxish",
+          "weight": 3
+        },
+        {
+          "species": "dhelmise",
+          "weight": 2
+        },
+        {
+          "species": "mareanie",
+          "weight": 3
+        },
+        {
+          "species": "dewpider",
+          "weight": 4
+        },
+        {
+          "species": "wimpod",
+          "weight": 3
+        }
+      ],
+      "min_lv": 5,
+      "max_lv": 20
+    },
+    {
+      "id": "crystal_falls_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_crystal_falls_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "crystal_falls_item2",
+      "x": 28,
+      "y": 22,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_crystal_falls_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

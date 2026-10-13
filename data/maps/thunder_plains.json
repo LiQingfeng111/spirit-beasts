@@ -1,0 +1,386 @@
+{
+  "name": "雷鸣平原",
+  "bgm": "overworld",
+  "floor": [
+    0.45,
+    0.48,
+    0.28
+  ],
+  "path": [
+    0.7,
+    0.65,
+    0.35
+  ],
+  "tiles": [
+    "###################>>>>###################",
+    "#..................====..................#",
+    "#....................=...................#",
+    "#..GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG..#",
+    ">=.GGGGGGGGGGGG......=..GGGGGGGGGGGGGGG.=>",
+    ">=...................=..................=>",
+    ">========================================>",
+    ">=...................=..................=>",
+    "#...GGGGGGGGGGGGGGG..=GGGGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG..=GGGGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG..=GGGGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG..=GGGGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG..=GGGGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG..=GGGGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG..=GGGGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG..=GGGGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGGGG..=GGGGGGGGGGGGGGGGG..#",
+    "#....................=...................#",
+    "#........................................#",
+    "##########################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    21,
+    14
+  ],
+  "encounter_rate": 0.18,
+  "encounters": {
+    "G": [
+      {
+        "species": "mareep",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 22
+      },
+      {
+        "species": "electrike",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 20
+      },
+      {
+        "species": "voltorb",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "magnemite",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 14
+      },
+      {
+        "species": "pichu",
+        "min_lv": 6,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "plusle",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 8
+      },
+      {
+        "species": "minun",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 8
+      },
+      {
+        "species": "jolteon",
+        "min_lv": 12,
+        "max_lv": 16,
+        "weight": 4
+      },
+      {
+        "species": "pikachu",
+        "min_lv": 8,
+        "max_lv": 14,
+        "weight": 10
+      },
+      {
+        "species": "electabuzz",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 5
+      },
+      {
+        "species": "chinchou",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 8
+      },
+      {
+        "species": "flaaffy",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 6
+      },
+      {
+        "species": "manectric",
+        "min_lv": 15,
+        "max_lv": 21,
+        "weight": 4
+      },
+      {
+        "species": "shinx",
+        "min_lv": 9,
+        "max_lv": 15,
+        "weight": 10
+      },
+      {
+        "species": "luxio",
+        "min_lv": 13,
+        "max_lv": 19,
+        "weight": 5
+      },
+      {
+        "species": "joltik",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "tynamo",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 6
+      },
+      {
+        "species": "helioptile",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 6
+      },
+      {
+        "species": "charjabug",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 5
+      },
+      {
+        "species": "togedemaru",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 4
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 13,
+      "to": "windmill_farm",
+      "tx": 35,
+      "ty": 12,
+      "label": "←风车牧场"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "windmill_farm",
+      "tx": 35,
+      "ty": 12,
+      "label": "←风车牧场"
+    },
+    {
+      "x": 41,
+      "y": 13,
+      "to": "power_plant",
+      "tx": 2,
+      "ty": 12,
+      "label": "→发电厂"
+    },
+    {
+      "x": 41,
+      "y": 14,
+      "to": "power_plant",
+      "tx": 2,
+      "ty": 12,
+      "label": "→发电厂"
+    },
+    {
+      "x": 20,
+      "y": 0,
+      "to": "sky_cliff",
+      "tx": 18,
+      "ty": 22,
+      "label": "↑云崖"
+    },
+    {
+      "x": 21,
+      "y": 0,
+      "to": "sky_cliff",
+      "tx": 18,
+      "ty": 22,
+      "label": "↑云崖"
+    },
+    {
+      "x": 20,
+      "y": 1,
+      "to": "thunder_peak",
+      "tx": 18,
+      "ty": 26,
+      "label": "↑雷冠峰"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tp_scout",
+      "x": 16,
+      "y": 14,
+      "name": "气象员",
+      "sprite": "char_npc_sheet.png",
+      "kind": "talk",
+      "lines": [
+        "这里常打雷。",
+        "电系宝可梦特别活跃。",
+        "东边是发电厂旧址。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "tp_t1",
+      "x": 30,
+      "y": 10,
+      "name": "电系爱好者",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是电系爱好者！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "pikachu",
+          "level": 14
+        },
+        {
+          "species": "electrike",
+          "level": 15
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 800
+    },
+    {
+      "id": "tp_gym",
+      "x": 34,
+      "y": 14,
+      "name": "电光馆主·雷牙",
+      "sprite": "char_gym_leader_sheet.png",
+      "kind": "gym",
+      "lines_before": [
+        "雷鸣平原的主人是我。",
+        "感受电击吧！"
+      ],
+      "lines_after": [
+        "电光徽章给你。继续向前！"
+      ],
+      "party": [
+        {
+          "species": "magneton",
+          "level": 22
+        },
+        {
+          "species": "manectric",
+          "level": 23
+        },
+        {
+          "species": "jolteon",
+          "level": 24
+        }
+      ],
+      "flag": "beat_gym7",
+      "badge": "电光徽章",
+      "money": 1800
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 8,
+      "y": 6,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 12,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 28,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 35,
+      "y": 9,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 10,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 26,
+      "y": 20,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 33,
+      "y": 22,
+      "s": 0.26
+    }
+  ],
+  "id": "thunder_plains",
+  "spots": [
+    {
+      "id": "thunder_plains_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_thunder_plains_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "thunder_plains_item2",
+      "x": 34,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_thunder_plains_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}

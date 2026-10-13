@@ -1,0 +1,396 @@
+{
+  "name": "月光岭",
+  "bgm": "cave",
+  "floor": [
+    0.2,
+    0.22,
+    0.35
+  ],
+  "path": [
+    0.4,
+    0.4,
+    0.5
+  ],
+  "tiles": [
+    "#################>>>>#################",
+    "#................====................#",
+    "#..................=.................#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    "#..GGGGGGGGGGGG....=..GGGGGGGGGGGGG..#",
+    ">=.................=..GGGGGGGGGGGGG..#",
+    ">=.................=.................#",
+    ">===================================.#",
+    ">=.................=.................#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#...GGGGGGGGGGGGG..=GGGGGGGGGGGGGGG..#",
+    "#..................=.................#",
+    "#................====................#",
+    "#################>>>>#################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    18,
+    14
+  ],
+  "encounter_rate": 0.16,
+  "encounters": {
+    "G": [
+      {
+        "species": "gastly",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 18
+      },
+      {
+        "species": "haunter",
+        "min_lv": 14,
+        "max_lv": 20,
+        "weight": 8
+      },
+      {
+        "species": "misdreavus",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "shuppet",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "banette",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "duskull",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 12
+      },
+      {
+        "species": "dusclops",
+        "min_lv": 16,
+        "max_lv": 22,
+        "weight": 4
+      },
+      {
+        "species": "drifloon",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "spiritomb",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "yamask",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "litwick",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 10
+      },
+      {
+        "species": "phantump",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "pumpkaboo",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "mimikyu",
+        "min_lv": 18,
+        "max_lv": 24,
+        "weight": 2
+      },
+      {
+        "species": "sableye",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "clefairy",
+        "min_lv": 12,
+        "max_lv": 18,
+        "weight": 8
+      },
+      {
+        "species": "jigglypuff",
+        "min_lv": 10,
+        "max_lv": 16,
+        "weight": 8
+      },
+      {
+        "species": "natu",
+        "min_lv": 11,
+        "max_lv": 17,
+        "weight": 8
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 18,
+      "y": 0,
+      "to": "spirit_shrine",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑圣灵祠"
+    },
+    {
+      "x": 19,
+      "y": 0,
+      "to": "spirit_shrine",
+      "tx": 18,
+      "ty": 24,
+      "label": "↑圣灵祠"
+    },
+    {
+      "x": 18,
+      "y": 27,
+      "to": "haunted_mansion",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓鬼屋庭院"
+    },
+    {
+      "x": 19,
+      "y": 27,
+      "to": "haunted_mansion",
+      "tx": 18,
+      "ty": 3,
+      "label": "↓鬼屋庭院"
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "to": "dark_woods",
+      "tx": 34,
+      "ty": 14,
+      "label": "←暗影林"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "dark_woods",
+      "tx": 34,
+      "ty": 14,
+      "label": "←暗影林"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "mr_seer",
+      "x": 14,
+      "y": 13,
+      "name": "观月人",
+      "sprite": "char_prof.png",
+      "kind": "talk",
+      "lines": [
+        "满月时妖精与幽灵更活跃。",
+        "南接鬼屋，北接圣灵祠。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "mr_t1",
+      "x": 28,
+      "y": 10,
+      "name": "夜行女巫",
+      "sprite": "char_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是夜行女巫！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "haunter",
+          "level": 22
+        },
+        {
+          "species": "misdreavus",
+          "level": 21
+        },
+        {
+          "species": "kirlia",
+          "level": 22
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1200
+    },
+    {
+      "id": "mr_t2",
+      "x": 8,
+      "y": 18,
+      "name": "星象师",
+      "sprite": "char_npc_sheet.png",
+      "kind": "trainer",
+      "lines_before": [
+        "我是星象师！",
+        "来对战吧！"
+      ],
+      "lines_after": [
+        "你很强……"
+      ],
+      "party": [
+        {
+          "species": "lunatone",
+          "level": 23
+        },
+        {
+          "species": "solrock",
+          "level": 23
+        }
+      ],
+      "flag": "",
+      "badge": "",
+      "money": 1250
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_rock.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 12,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 26,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 32,
+      "y": 9,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 7,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 24,
+      "y": 19,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_rock.png",
+      "x": 30,
+      "y": 22,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 16,
+      "y": 14,
+      "s": 0.2,
+      "block": false
+    },
+    {
+      "tex": "obj_flower.png",
+      "x": 18,
+      "y": 15,
+      "s": 0.2,
+      "block": false
+    }
+  ],
+  "spots": [
+    {
+      "id": "mr_i1",
+      "x": 10,
+      "y": 8,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "moon_stone",
+      "count": 1,
+      "flag": "item_mr_i1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "mr_i2",
+      "x": 30,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "dusk_stone",
+      "count": 1,
+      "flag": "item_mr_i2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "mr_lg",
+      "x": 18,
+      "y": 12,
+      "kind": "legend",
+      "label": "异样气息",
+      "species": [
+        "cresselia"
+      ],
+      "min_lv": 55,
+      "max_lv": 60,
+      "flag": "legend_mr_lg",
+      "lines": [
+        "新月之夜……",
+        "克雷色利亚展开了翼！"
+      ]
+    }
+  ],
+  "id": "moonlight_ridge"
+}

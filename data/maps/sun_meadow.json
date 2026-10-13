@@ -1,0 +1,407 @@
+{
+  "name": "阳光草甸",
+  "bgm": "overworld",
+  "floor": [
+    0.45,
+    0.7,
+    0.32
+  ],
+  "path": [
+    0.85,
+    0.75,
+    0.4
+  ],
+  "tiles": [
+    "##################>>>>##################",
+    "#.................====.................#",
+    "#...........=...............=..........#",
+    "#..GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG.#",
+    "#..GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG.#",
+    "#..GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG.#",
+    "#..GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG.#",
+    "#..GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG.#",
+    "#..GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG.#",
+    "#..GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG.#",
+    "#..GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG.#",
+    "#..GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG.#",
+    ">=.GGGGGGGG.=.GGGGGGGGGGGGG.=.GGGGGGGG=>",
+    ">=..........=...............=.........=>",
+    ">======================================>",
+    ">=..........=...............=.........=>",
+    ">=.GGGGGGGGGGGGGGGG...GGGGGGGGGGGGGGGG=>",
+    "#..GGGGGGGGGGGGGGGG...GGGGGGGGGGGGGGGG.#",
+    "#..GGGGGGGGGGGGGGGG...GGGGGGGGGGGGGGGG.#",
+    "#..GGGGGGGGGGGGGGGG...GGGGGGGGGGGGGGGG.#",
+    "#..GGGGGGGGGGGGGGGG...GGGGGGGGGGGGGGGG.#",
+    "#..GGGGGGGGGGGGGGGG...GGGGGGGGGGGGGGGG.#",
+    "#..GGGGGGGGGGGGGGGG...GGGGGGGGGGGGGGGG.#",
+    "#..GGGGGGGGGGGGGGGG...GGGGGGGGGGGGGGGG.#",
+    "#..GGGGGGGGGGGGGGGG...GGGGGGGGGGGGGGGG.#",
+    "#...........=...............=..........#",
+    "#......................................#",
+    "########################################"
+  ],
+  "tile_size": 16,
+  "player_start": [
+    6,
+    14
+  ],
+  "encounter_rate": 0.17,
+  "encounters": {
+    "G": [
+      {
+        "species": "pidgey",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 26
+      },
+      {
+        "species": "rattata",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 20
+      },
+      {
+        "species": "mareep",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 18
+      },
+      {
+        "species": "flabb",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 16
+      },
+      {
+        "species": "cutiefly",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 12
+      },
+      {
+        "species": "spearow",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 14
+      },
+      {
+        "species": "ekans",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "sandshrew",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "mankey",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "growlithe",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "meowth",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 8
+      },
+      {
+        "species": "abra",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 4
+      },
+      {
+        "species": "machop",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "magnemite",
+        "min_lv": 7,
+        "max_lv": 12,
+        "weight": 6
+      },
+      {
+        "species": "doduo",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 8
+      },
+      {
+        "species": "eevee",
+        "min_lv": 8,
+        "max_lv": 12,
+        "weight": 3
+      },
+      {
+        "species": "snubbull",
+        "min_lv": 6,
+        "max_lv": 11,
+        "weight": 6
+      },
+      {
+        "species": "houndour",
+        "min_lv": 8,
+        "max_lv": 13,
+        "weight": 5
+      },
+      {
+        "species": "poochyena",
+        "min_lv": 5,
+        "max_lv": 10,
+        "weight": 10
+      },
+      {
+        "species": "zigzagoon",
+        "min_lv": 4,
+        "max_lv": 9,
+        "weight": 12
+      }
+    ]
+  },
+  "warps": [
+    {
+      "x": 0,
+      "y": 13,
+      "to": "lake_haven",
+      "tx": 33,
+      "ty": 12,
+      "label": "→湖憩镇"
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "to": "lake_haven",
+      "tx": 33,
+      "ty": 13,
+      "label": "→湖憩镇"
+    },
+    {
+      "x": 0,
+      "y": 15,
+      "to": "lake_haven",
+      "tx": 33,
+      "ty": 14,
+      "label": "→湖憩镇"
+    },
+    {
+      "x": 39,
+      "y": 13,
+      "to": "ancient_ruins",
+      "tx": 2,
+      "ty": 12,
+      "label": "→古代遗迹"
+    },
+    {
+      "x": 39,
+      "y": 14,
+      "to": "ancient_ruins",
+      "tx": 2,
+      "ty": 13,
+      "label": "→古代遗迹"
+    },
+    {
+      "x": 39,
+      "y": 15,
+      "to": "ancient_ruins",
+      "tx": 2,
+      "ty": 14,
+      "label": "→古代遗迹"
+    },
+    {
+      "x": 20,
+      "y": 1,
+      "to": "battle_arena",
+      "tx": 17,
+      "ty": 22,
+      "label": "↑对战竞技场"
+    },
+    {
+      "x": 39,
+      "y": 14,
+      "to": "grassland_station",
+      "tx": 2,
+      "ty": 12,
+      "label": "→草原驿站"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "shepherd",
+      "x": 20,
+      "y": 13,
+      "name": "牧羊人",
+      "sprite": "npc.png",
+      "kind": "talk",
+      "lines": [
+        "草甸一望无际，电系咩利羊常在此出没。",
+        "东边遗迹有点阴森，小心。"
+      ]
+    }
+  ],
+  "trainers": [
+    {
+      "id": "meadow_t1",
+      "x": 25,
+      "y": 10,
+      "name": "野餐少女",
+      "sprite": "char_young_girl.png",
+      "kind": "trainer",
+      "lines_before": [
+        "阳光正好，来决斗吧！"
+      ],
+      "lines_after": [
+        "野餐篮归你了……开玩笑的。"
+      ],
+      "party": [
+        {
+          "species": "flabb",
+          "level": 11
+        },
+        {
+          "species": "mareep",
+          "level": 12
+        }
+      ],
+      "money": 480
+    },
+    {
+      "id": "meadow_t2",
+      "x": 8,
+      "y": 20,
+      "name": "徒步旅行者",
+      "sprite": "npc.png",
+      "kind": "trainer",
+      "flag": "beat_meadow_t2",
+      "money": 480,
+      "lines_before": [
+        "草甸竞走！"
+      ],
+      "lines_after": [
+        "你更快。"
+      ],
+      "party": [
+        {
+          "species": "pidgey",
+          "level": 12
+        },
+        {
+          "species": "mareep",
+          "level": 13
+        }
+      ]
+    }
+  ],
+  "decors": [
+    {
+      "tex": "obj_green_tree.png",
+      "x": 5,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 8,
+      "y": 8,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 16,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 22,
+      "y": 7,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 32,
+      "y": 5,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 35,
+      "y": 9,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 6,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 15,
+      "y": 20,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 26,
+      "y": 18,
+      "s": 0.26
+    },
+    {
+      "tex": "obj_green_tree.png",
+      "x": 34,
+      "y": 21,
+      "s": 0.26
+    }
+  ],
+  "region": "东境",
+  "world_pos": [
+    34,
+    12
+  ],
+  "id": "sun_meadow",
+  "spots": [
+    {
+      "id": "sun_meadow_item1",
+      "x": 6,
+      "y": 6,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "potion",
+      "count": 2,
+      "flag": "item_sun_meadow_item1",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    },
+    {
+      "id": "sun_meadow_item2",
+      "x": 32,
+      "y": 20,
+      "kind": "item",
+      "label": "闪光点",
+      "item": "exp_candy_s",
+      "count": 1,
+      "flag": "item_sun_meadow_item2",
+      "money": 0,
+      "lines": [
+        "草丛里闪着光……",
+        "捡起来看看！"
+      ]
+    }
+  ]
+}
